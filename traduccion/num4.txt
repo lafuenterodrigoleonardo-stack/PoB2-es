@@ -1,0 +1,483 @@
+1551|Estadísticas por tipo de habilidad
+1552|Explosiones pequeñas
+1553|Coste de alma
+1554|Prevenc. ganancia alma
+1555|Origen caos
+1556|Origen frío
+1557|Origen fuego
+1558|Origen rayo
+1559|Origen físico
+1560|Orígenes
+1561|Aliado espectro
+1562|Prob. esquivar hechizo
+1563|Prob. evadir hechizo
+1564|Prob. evadir proy. hechizo
+1565|Gastable
+1566|Coste % de espíritu
+1567|Coste de espíritu
+1568|Modif. reserva espíritu
+1569|Nº de divisiones
+1570|Potencial de acum.
+1571|Acum. en el enemigo
+1572|Daño almacenado
+1573|Usos almacenados
+1574|Fue. requerida
+1575|Objetivos de golpe
+1576|Prob. evitar aturdimiento
+1577|Acum. de aturdimiento
+1578|Prob. de aturdir
+1579|Duración de aturdimiento
+1580|Umbral de aturdimiento
+1581|Supergolpes/lanz.
+1582|Prob. de supresión
+1583|Efecto de supresión
+1584|Modif. de rodeado
+1585|Radio de rodeado
+1586|Trauma sostenible
+1587|Recibido como
+1588|Recibido al bloquear
+1589|Recibido como caos
+1590|Recibido como frío
+1591|Recibido como fuego
+1592|Recibido como rayo
+1593|Recibido como físico
+1594|Cadena en terreno
+1595|Duración terciaria
+1596|Radio terciario
+1597|Actividad terciaria
+1598|Tiempo antes de morir
+1599|Base total
+1600|Daño continuo total
+1601|Tiempo total de disparo
+1602|Total aumentado
+1603|Total \"más\"
+1604|Multiplicador total
+1605|Recuperación neta total
+1606|Reserva total
+1607|Total recuperable
+1608|Abrasar total
+1609|Electrocución total
+1610|Aliado tótem
+1611|Armadura de tótem
+1612|Bloqueo de tótem
+1613|Res. caos de tótem
+1614|Res. frío de tótem
+1615|Modif. duración tótem
+1616|Duración de tótem
+1617|Escudo de tótem
+1618|Res. fuego de tótem
+1619|Modif. vida de tótem
+1620|Res. rayo de tótem
+1621|Tiempo colocar tótem
+1622|Modificadores de tótem
+1623|Enfriamiento de trampa
+1624|Ritmo lanz. trampas
+1625|Tiempo lanz. trampa
+1626|Radio activación trampa
+1627|Tope ritmo activación
+1628|Forzar valor T (ms)
+1629|% sin mitigar
+1630|Actividad
+1631|Cargas frasco útil/s
+1632|Frascos de utilidad
+1633|Tótem rejuv. vaal
+1634|Modif. grito de guerra
+1635|Ritmo de pulsos
+1636|Vel. cambio de arma
+1637|Alcance del arma
+1638|Modif. requisitos arma
+1639|Efecto de marchitar
+1665|{0:output:MaxExplosiveArrowFuseCalculated} mechas
+1699|% armadura del árbol
+1700|% escudo del árbol
+1701|% evasión del árbol
+1702|% maná del árbol
+1704|Activaciones por marca
+1705|Radio de área
+1706|Prob. esquivar ataques
+1707|El DPS de sangrado supera el límite del juego
+1708|DPS de suelo ardiente
+1709|El DPS de suelo ardiente supera el límite del juego
+1710|DPS de suelo cáustico
+1711|El DPS de suelo cáustico supera el límite del juego
+1712|Tiempo de canalización
+1713|Res. caos sobre el máx.
+1714|Res. frío sobre el máx.
+1715|Daño total combinado
+1716|DPS de sangre corruptora
+1717|El DPS de sangre corruptora supera el límite del juego
+1718|Prob. bifurcar crítico
+1719|DPS con golpe de gracia
+1720|Daño incl. empalar
+1721|Destreza requerida
+1722|El DPS en el tiempo supera el límite del juego
+1723|Coste escudo por seg.
+1724|Absorción/ganancia escudo por golpe
+1725|Ritmo absorción escudo
+1726|Regen. de escudo
+1727|Ritmo de activación efectivo
+1728|Vida enemiga equivalente
+1729|Coste de escudo
+1730|Res. fuego sobre el máx.
+1731|DPS en el tiempo total
+1732|El DPS total en el tiempo supera el límite del juego
+1733|El DPS de ignición supera el límite del juego
+1734|Inteligencia requerida
+1735|Coste vida por seg.
+1736|Absorción/ganancia vida por golpe
+1737|Ritmo absorción vida
+1738|Vida recuperable
+1739|Res. rayo sobre el máx.
+1740|Coste maná por seg.
+1741|Absorción/ganancia maná por golpe
+1742|Ritmo absorción maná
+1743|Nº máx. de sellos
+1744|Prob. evadir c. a c.
+1745|Tiempo lanz. de mina
+1746|El DPS de sangrado de esbirros supera el límite del juego
+1747|El DPS en el tiempo de esbirros supera el límite del juego
+1748|El DPS de ignición de esbirros supera el límite del juego
+1749|El DPS de veneno de esbirros supera el límite del juego
+1750|DPS suelo ardiente (espejismo)
+1751|El DPS de suelo ardiente del espejismo supera el límite
+1752|DPS suelo cáustico (espejismo)
+1753|El DPS de suelo cáustico del espejismo supera el límite
+1754|Nombres
+1755|Recup. neta de custodia
+1756|El DPS de veneno supera el límite del juego
+1757|Nº divisiones de proy.
+1758|Prob. evadir proyectil
+1759|Daño medio JcJ
+1760|DPS de golpe JcJ
+1761|Golpe JcJ recibido
+1762|Coste furia por seg.
+1763|Escudo recuperable
+1764|DPS de reserva
+1765|Coste custodia / s
+1766|Regen. de custodia
+1767|Frecuencia de sellos
+1768|Vel. mov. al usar habilidad
+1769|Prob. evadir hechizos
+1770|Prob. evadir proy. hechizo
+1771|Fuerza requerida
+1772|Tiempo hasta sellos máx.
+1773|DPS total con sangrado
+1774|DPS total con DoT
+1775|DPS total con ignición
+1776|DPS total con empalar
+1777|DPS total con veneno
+1778|Daño total por sangrado
+1779|Daño total por ignición
+1780|Daño total por veneno
+1781|Oscuridad total
+1782|DPS en el tiempo total
+1783|Prob. total de explotar
+1784|DPS total de espejismos
+1785|DPS total de fuegos fatuos
+1786|Tiempo colocar tótem
+1787|Tiempo lanz. de trampa
+1788|Tributo
+1789|Prob. de acierto sin tope
+1790|Espíritu sin reservar
+1791|No tienes suficiente precisión para Técnica precisa
+1792|No cumples el requisito de Destreza de
+1793|No cumples el requisito de Destreza de %s
+1794|No cumples el requisito de Inteligencia de
+1795|No cumples el requisito de Inteligencia de %s
+1796|No cumples el requisito de Fuerza de
+1797|No cumples el requisito de Fuerza de %s
+1798|Tu vida sin reservar es menor que 1
+1799|Tu maná sin reservar es negativo
+1800|Tu espíritu sin reservar es negativo
+1801|tus gemas de apoyo de Destreza.
+1802|tus gemas de apoyo de Inteligencia.
+1803|tus gemas de apoyo de Fuerza.
+1804|Añadir mod
+1805|Añadir grupo de mods
+1806|Configuración:
+1807|Ocultar opciones no aplicables
+1808|Gestionar configuraciones
+1809|Elegir esta opción te dará:
+1810|Ver todo
+1811|Ver todas las opciones
+1812|Ordenar
+1813|Esta opción depende de un origen que falta y no es válida.
+1814|Esta opción es específica de '%s'.
+1815|Cambiar esta opción te dará:
+1816|build:
+1817|piedras angulares
+1818|Minas activas
+1819|Habilidad activa
+1820|Auras y beneficios
+1821|Con beneficios
+1822|Modo de cálculo
+1823|Beneficios de combate
+1824|Maldiciones y perjuicios
+1825|Conjunto de stats del esbirro
+1826|Ver stats de esbirros
+1827|Parte de habilidad
+1828|Etapas de habilidad
+1829|Grupo de huecos
+1830|Grupo de huecos: ambos
+1831|Conjunto de stats
+1832|Sin beneficios
+1833|Ver detalles
+1834|Amazona
+1835|Vel. de ataque antes del aumento
+1836|Auras
+1837|Tipo base
+1838|Categoría
+1839|Multiplicador DoT:
+1840|Precisión efectiva contra el enemigo
+1841|Modificador de DPS efectivo:
+1842|Ritmo de recarga efectivo:
+1843|Equipar
+1844|Exportar
+1845|Tipo final
+1846|Frecuencia de ganancia:
+1847|Índice de gema
+1848|Conservar
+1849|Linaje
+1850|Desglose del golpe máximo
+1851|Explosión de monstruos al matar
+1852|Espada a una mano
+1853|Velocidad de colocación:
+1854|Puntos
+1855|Ritmo de recarga:
+1856|Regeneración:
+1857|Efecto de estado resultante
+1858|Nombre de habilidad
+1859|Ranura
+1860|Nombre del origen
+1861|Tejedor de tormentas
+1862|Táctico
+1863|Porcentaje recibido como
+1864|Ritmo de lanzamiento:
+1865|Tiempo de lanzamiento:
+1866|Degeneración total de escudo
+1867|Degeneración total de vida
+1868|Degeneración total de maná
+1869|Daño total del enemigo
+1870|Daño total recibido tras mitigar
+1871|Daño total del enemigo tras \"recibido como\"
+1872|Trauma por segundo antes del aumento
+1873|Árbol:
+1874|Custodia:
+1875|Guerrero
+1876|asignando
+1877|de %s
+1878|protegido:
+1879|+1 al nivel de gema
+1880|-1 al nivel de gema
+1881|Habilidad principal del esbirro de la activa nº%d:
+1882|Habilidad activa nº%d:
+1883|Máximo despertado
+1884|Los ataques básicos solo se usan en el set de armas que los otorga.
+1885|Etiqueta:
+1887|Sin linaje
+1888|Nota: el valor `count` multiplica el DPS de la habilidad asociada.
+1889|Ponerla a calidad 20 te dará:
+1890|Las habilidades de objetos en ranuras de arma solo se usan en el set de ese objeto.
+1891|Origen: %s
+1892|Invocar espectro
+1893|Compañero domado
+1894|Esta habilidad reserva espíritu en todos los sets y debe activarse en ambos.
+1895|Para usar con tótems, esbirros, proyectiles que impactan a la vez (p. ej. VD, orbes de magma),
+1896|No puedes eliminar este grupo, pero desaparecerá si pierdes los orígenes anteriores.
+1897|proyectiles de varios golpes (p. ej. relámpago globular), trampas, minas.
+1898| (%s usos)
+1899|%+d de nivel por corrupción
+1900|%+d niveles por modificadores globales
+1901|%+d niveles por apoyos
+1902|%d niveles de la gema%s
+1903|(Máx.)
+1904|<Sin resultados>
+1905|Efectos adicionales por calidad:
+1906|Reserva adicional: ^7%d de espíritu
+1907|Daño de ataque: ^7%d%%
+1908|Daño de ataque: ^7%s%% del base
+1909|Vel. de ataque: ^7%s%% de la base
+1910|Tiempo de ataque: ^7%s s
+1911|Puede almacenar ^7%d ^x7F7F7Fuso (%d almas)
+1912|Tiempo de lanzamiento: ^7%.2f s
+1913|Tiempo de lanzamiento: ^7instantáneo
+1914|Categoría:
+1915|Categoría: ^7%s
+1916|Enfriamiento: ^7%s s
+1917|Multiplicador de coste y reserva: ^7%d%%
+1918|Multiplicador de coste: ^7%d%%
+1919|Coste: ^7%s
+1920|Probabilidad de crítico: ^7%.2f%%
+1921|Probabilidad de crítico: ^7%s%%
+1922|Fuente
+1923|La gema solo existe en la liga Estándar
+1924|Gema antigua
+1925|Nivel: ^7%d%s
+1926|Nivel: ^7%s%d
+1927|Solo gemas activas
+1928|Solo gemas de apoyo
+1929|Empieza las etiquetas con dos puntos y excluye con guion. P. ej. :fire:lightning:-cold:area
+1930|Requiere: ^7%s
+1931|Multiplicador de reserva: ^7%d%%
+1932|Reserva: ^7%s de espíritu
+1933|Reserva: ^7%s%% de espíritu
+1934|Elegir esta gema te dará:
+1935|Mayús + clic derecho para añadir una nota (exportación .build de PoE2)
+1936|Ordenando
+1937|Ordenando %s
+1938|Prevención de ganancia de alma: ^7%s s
+1939|Nivel: ^7%d
+1940| en el conjunto '%s'
+1941|%s %s no cambia nada porque este nodo ya está asignado en el árbol.
+1942|%s %s no cambia nada porque este nodo ya está ungido.
+1943|%s %s no cambia nada.
+1944|%s %s te dará:
+1945|%s puede aparecer en:
+1946|%s está equipado en %s%s.\n¿Seguro que quieres eliminarlo?
+1947|%s está equipado en un hueco%s.\n¿Seguro que quieres eliminarlo?
+1948|%s está equipado en el árbol '%s'.\n¿Seguro que quieres eliminarlo?
+1949|Quitar %s te dará:
+1950|'.\n¿Seguro que quieres eliminarlo?
+1951|(sustituye %s%s^7)
+1952|) (Profanado)
+1953|.\n¿Seguro que quieres eliminarlo?
+1954|Activar este amuleto menor.
+1955|Activar este frasco.
+1956|Añadir este mod dará:
+1957|Afijo: %s
+1958|Afijo: nivel %d (%s)
+1959|Asignar %s te dará:
+1960|Cualquier liga
+1961|Cualquier requisito
+1962|Cualquier ranura
+1963|Cualquier origen
+1964|Cualquier tipo
+1965|En cualquier parte
+1966|Añadir al final
+1967|¿Seguro que quieres eliminar '
+1968|¿Seguro que quieres eliminar todos los objetos de esta build?
+1969|Bloqueo:
+1970|Objeto de jefe
+1971|Comprar
+1972|Daño caótico: %s%d-%d %s(%.1f DPS)
+1973|Consume %s%d ^x7F7F7Fde %s%d ^x7F7F7Fcargas al usar
+1974|Contiene búsquedas de la web oficial de comercio para encontrar
+1975|Copiar conjunto
+1976|Crear conjunto
+1977|Atributos actuales
+1978|Nivel actual
+1979|Usables ahora
+1980|Borrar todo
+1981|Borrar sin usar
+1982|Eliminar todo
+1983|Eliminar objeto
+1984|Eliminar conjunto de objetos
+1985|Profanado
+1986|Diferencia
+1987|Nombre del nuevo conjunto:
+1988|Nombre del conjunto:
+1989|Equipar este objeto en %s te dará:
+1990|En objetos normales y mágicos, la base debe estar en la primera línea. P. ej.:
+1991|En objetos raros y únicos, las 2 primeras líneas deben ser el título y la base. P. ej.:
+1992|Nivel de objeto:
+1993|Joyería
+1994|Liche
+1995|Cargando...
+1996|Artista marcial
+1997|Nuevo conjunto
+1998|Ningún objeto coincide con esos filtros.
+1999|Sin liga
+2000|Obtenible
+2001|C. a c. a una mano
+2002|Ver precio
+2003|Recupera %s%d ^x7F7F7Fde vida en %s%.1f0 ^x7F7F7Fsegundos
+2004|Recupera %s%d ^x7F7F7Fde maná en %s%.1f0 ^x7F7F7Fsegundos
+2005|Renombrar conjunto
+2006|Rangos de tirada
+2007|Runa nº
+2008|Influido por runas
+2009|Custodia rúnica: %s%d
+2010|Santificado
+2011|Nombre del conjunto
+2012|Hueco nº
+2013|Ordenar por
+2014|Ordenando... (
+2015|Etiquetas:
+2016|Nivel de talismán ^xFFFFFF%s
+2017|Lista de objetos añadidos a esta build.\nPuedes añadirlos arrastrándolos desde\notra lista o pulsando 'Añadir a la build' al\nver un objeto.
+2018|Consejo: pulsa Ctrl+D en Objetos para ocultar las diferencias.
+2019|Consejo: pulsa Ctrl+D en Objetos para mostrar las diferencias.
+2020|DPS total:
+2021|Comercio
+2022|C. a c. a dos manos
+2023|No obtenible
+2024|Sin usar
+2025|Mejorado
+2026|Usado en '%s'
+2027|Receta de vendedor
+2028|Custodia: %s%d
+2029|está equipado en
+2030|está equipado en un hueco
+2031|está equipado en el árbol '
+2032|huecos de joya
+2033|objetos similares o mejores para esta build
+2034| ^8(Se puede asignar sin crear ruta)
+2035| o los nodos que llevan a él
+2036|Nº de huecos vacíos:
+2037|%d ^x7F7F7F(%.1fs)
+2038|%d nodos en la ruta
+2039|%d puntos recuperados al quitar estos nodos
+2040|%d puntos hasta el nodo%s
+2041|%s  solo %s:
+2042|%s  (falta un nodo asignado en el árbol)
+2043|%s %s se añadió a tu build.
+2044|%s (mejor hueco)
+2045|%s de oro ^7necesario para cambiar a este árbol.
+2046|%s de oro ^7necesario para quitar estos nodos
+2047|%s de oro ^7necesario para quitar este nodo
+2048|%sJefes: ^7%s
+2049|%sNivel %d %s
+2050|%sRequiere asignar el nodo: %s
+2051|' a '
+2052|(Activo)
+2053|(Forzado activo)
+2054|(DPS total)
+2055|(p. ej. class:invoker miarchivo)
+2056|(vacío)
+2057|(coincide)
+2058|-- Joyas --
+2059|-- Elige métrica --
+2060|.\nAlgunas o todas las pasivas pueden haberse quitado por cambios en el árbol.\n\nPuedes volver al árbol anterior con el selector de abajo a la izquierda.
+2061|<< Buscar
+2062|APS:
+2063|APS: %s%.2f
+2064|El rango aceptado es: 1 a 10
+2065|Estadísticas adicionales
+2066|Ajustar pesos de búsqueda
+2067|Tras elegir una fila puedes hacer Mayús+clic en otra para buscar en un rango.
+2070|ModoAsig: %d
+2071|Asignando en modo set de armas %d
+2072|Asignar este nodo y todos los que llevan a él te dará:
+2073|Asignar este nodo te dará:
+2074|Ángulo: %f
+2075|Al ungir:
+2076|Cualquiera (incluye desconectados)
+2077|Los cambios manuales en los nodos alternativos se pierden al pulsar generar, porque los reemplaza por completo.
+2078|¿Seguro que quieres eliminar '%s' de la lista de conjuntos compartidos?
+2079|¿Seguro que quieres eliminar '%s'?
+2080|¿Seguro que quieres eliminar todos los grupos de esta build?
+2081|¿Seguro que quieres eliminar la build:
+2082|¿Seguro que quieres eliminar la build:\n%s\nNo se puede deshacer.
+2083|¿Seguro que quieres quitar '%s' de la lista de objetos compartidos?
+2084|Nivel de área: %d
+2085|Multiplicador de armadura: x%.2f
+2087|Habilidades de aura/beneficio
+2088|Objetos disponibles:
+2091|Vel. de ataque base: %.2f
+2092|Daño base: x%.2f
+2093|Vel. de movimiento base: %.2f
+2094|Bioma: %s
+2096|El archivo de build está vacío o no se puede leer.
+2097|Construyendo árbol...
+2098|Comprar similar
+2100|Modo de cálculo

@@ -1,0 +1,400 @@
+401|Otorga la habilidad: Avatar desatado
+402|Otorga la habilidad: Barrera virtuosa
+403|Otorga la habilidad: Estampida vívida
+404|Otorga la habilidad: Ilusión del vacío
+405|Otorga la habilidad: Protector salvaje
+406|Otorga Dinamismo taumatúrgico
+407|Otorga Desentrañamiento
+408|Otorga {0} ranuras de habilidad adicionales
+409|Verde: {0}% menos penalización de movimiento al usar habilidades en movimiento
+410|Las habilidades de granada disparan un proyectil adicional
+411|Las habilidades de granada tienen {0} usos de enfriamiento
+412|Las granadas tienen {0}% de probabilidad de activarse una segunda vez
+413|Los peligros tienen {0}% de probabilidad de rearmarse tras activarse
+414|{0} hueco en el casco
+415|Las habilidades de heraldo infligen {0}% de aumento de daño
+416|Las habilidades de heraldo tienen {0}% de aumento de área de efecto
+417|El daño de golpe se resta del maná antes que de la vida si tu maná actual es mayor que tu vida actual
+418|Los golpes rompen {0}% de aumento de armadura en objetivos con estados
+419|Los golpes contra ti tienen {0}% de reducción de bonificación de daño crítico
+420|Los golpes tienen {0}% de probabilidad de tratar las resistencias elementales enemigas como invertidas
+421|Los golpes tienen {0}% de reducción de probabilidad de crítico contra ti
+422|Los golpes ignoran las resistencias elementales no negativas de enemigos congelados
+423|Los golpes que aturden mucho tienen Golpe de gracia
+424|Si fueras a ganar una carga, la ganan los aliados en tu presencia
+425|La ignición de hechizos de fuego inflige daño de caos en vez de fuego
+426|Las igniciones que causas se reflejan en ti
+427|Las igniciones que infliges hacen daño {0}% más rápido
+428|Ignoras los requisitos de atributo para equipar guantes
+429|Ignoras los enfriamientos de los gritos de guerra
+430|Ignoras las penalizaciones de movimiento de la armadura
+431|Inmune al sangrado si el casco tiene más armadura que evasión
+432|Inmune al sangrado mientras estás transformado
+433|Inmune al sangrado bajo un beneficio de Arconte
+434|Inmune al daño de caos y al sangrado
+435|Inmune al enfriamiento si la mayoría de tus apoyos son azules
+436|Inmune a la sangre corrupta
+437|Inmune a la exposición
+438|Inmune a congelación y enfriamiento bajo un beneficio de Arconte
+439|Inmune a entorpecer
+440|Inmune a la ignición si la mayoría de tus apoyos son rojos
+441|Inmune a mutilar
+442|Inmune a mutilar mientras estás transformado
+443|Inmune al veneno
+444|Inmune al veneno si el casco tiene más evasión que armadura
+445|Inmune a la electrocución si la mayoría de tus apoyos son verdes
+446|Inmune a la electrocución bajo un beneficio de Arconte
+447|Los aumentos y reducciones del daño de compañeros también se aplican a ti
+448|Los aumentos y reducciones de regeneración de maná se aplican también a la de furia
+449|Los aumentos y reducciones de velocidad de proyectil se aplican también al daño con arcos
+450|Golpes críticos inevitables
+451|La vida inherente que da la fuerza se reduce a la mitad
+452|La pérdida inherente de furia empieza {0} segundo más tarde
+453|Las bonificaciones inherentes de los atributos se duplican
+454|La pérdida inherente de furia es {0}% más lenta
+455|Los hechizos invocados infligen {0}% de aumento de daño
+456|Los hechizos invocados tienen {0}% de probabilidad de consumir la mitad de energía
+457|Los hechizos invocados tienen {0}% de aumento de probabilidad de crítico
+458|Las habilidades invocadas tienen {0}% de aumento de energía máxima
+459|Las habilidades de invocación no ganan energía mientras desencadenan hechizos
+460|Las habilidades de invocación desencadenan hechizos cada {0} segundos
+461|Los hechizos de invocación tienen {0}% de aumento de bonificación de daño crítico
+462|Los hechizos invocados consumen {0}% menos de energía
+463|Haces retroceder a los enemigos al hacer un crítico con bastón de combate
+464|Absorbes vida {0}% más rápido
+465|Absorbes vida {0}% menos rápido
+466|Absorbes vida {0}% más lento
+467|La absorción recupera según el daño de caos además del físico
+468|Al absorber vida con tus golpes, tu compañero absorbe la misma cantidad
+469|Los efectos de frasco de vida no se quitan al llenarse la vida sin reservar
+470|Los efectos de frasco de vida no se ponen en cola
+471|Los frascos de vida recuperan también maná
+472|Tus frascos de vida otorgan Guardia durante {0} segundos igual al {1}% de la vida recuperada por segundo
+473|Los frascos de vida ganan {0} cargas por segundo
+474|La absorción de vida no se quita al llenarse la vida sin reservar
+475|La absorción de vida recupera según el daño elemental además del físico
+476|Se recarga la vida en vez del escudo de energía
+477|La recuperación de vida de tus frascos se aplica también a tus compañeros
+478|{0} de vida al bloquear
+479|{0} de vida por cada {1} de destreza
+480|Pierdes el Arconte elemental al llegar a la llama infernal máxima
+481|Pierdes una Enseñanza de la montaña al recibir un golpe o al usar o mantener un ataque que la aprovecha
+482|Pierdes toda la llama infernal al llegar al máximo
+483|Pierdes todo el viento de cola al ser golpeado
+484|Pierdes {0}% de vida y escudo máximos al usar una habilidad de caos
+485|Pierdes {0}% del maná máximo por segundo
+486|Los costes de maná se duplican
+487|Los frascos de maná recuperan también vida
+488|Los frascos de maná ganan {0} cargas por segundo
+489|{0} de maná al bloquear
+490|Las habilidades de marca tienen {0}% de aumento de duración del efecto
+491|Las habilidades de marca tienen {0}% de aumento de velocidad de uso
+492|La probabilidad máxima de bloqueo es {0}%
+493|La probabilidad máxima de evadir es {0}%
+494|La vida máxima es {0}
+495|El maná máximo se sustituye por el doble de llama infernal máxima
+496|La reducción máxima de daño físico es {0}%
+497|La volatilidad máxima es {0}
+498|Las habilidades de ataque c. a c. tienen {0} al máximo de tótems invocados
+499|Las metahabilidades ganan {0}% de aumento de energía
+500|Las metahabilidades ganan {0}% de aumento de energía si has hecho un crítico recientemente
+501|Las metahabilidades ganan {0}% más de energía
+502|Las metahabilidades tienen {0}% de aumento de eficiencia de reserva
+503|Los esbirros rompen armadura equivalente al {0}% del daño físico infligido
+504|Los esbirros ganan {0}% del daño elemental como daño de caos extra
+505|Los esbirros reembolsan {0}% del daño recibido como vida
+506|Los esbirros regeneran {0}% de su vida máxima por segundo
+507|Los esbirros reviven {0}% más rápido
+508|Los esbirros reviven {0}% más rápido si todos son compañeros
+509|Los esbirros causan {0}% de aumento de acumulación de aturdimiento
+510|Los esbirros infligen {0}% de aumento de daño
+511|Los esbirros infligen {0}% de aumento de daño si has golpeado recientemente
+512|Los esbirros infligen {0}% de aumento de daño con habilidades de orden
+513|Los esbirros infligen {0}% de aumento de daño con habilidades de orden por cada tipo de esbirro persistente en tu presencia
+514|Los esbirros ganan {0}% del daño físico como daño de caos
+515|Los esbirros ganan {0}% de su vida máxima como escudo de energía máximo extra
+516|Los esbirros tienen {0}% de reducción de daño físico adicional
+517|Los esbirros tienen {0}% de probabilidad de marchitar al golpear
+518|Los esbirros tienen {0}% de aumento de área de efecto
+519|Los esbirros tienen {0}% de aumento de velocidad de ataque
+520|Los esbirros tienen {0}% de aumento de velocidad de ataque y lanzamiento
+521|Los esbirros tienen {0}% de aumento de recuperación de enfriamiento
+522|Los esbirros tienen {0}% de aumento de recuperación de enfriamiento de habilidades de orden
+523|Los esbirros tienen {0}% de aumento de bonificación de daño crítico
+524|Los esbirros tienen {0}% de aumento de probabilidad de crítico
+525|Los esbirros tienen {0}% de aumento de índice de evasión
+526|Los esbirros tienen {0}% de aumento de velocidad de movimiento
+527|Los esbirros tienen {0}% de aumento de vida máxima
+528|Los esbirros tienen {0}% de reducción de velocidad de ataque
+529|Los esbirros tienen {0}% de reducción de velocidad de lanzamiento
+530|Los esbirros tienen {0}% de reducción de recuperación de vida
+531|Los esbirros tienen {0}% a la resistencia al caos
+532|Los esbirros tienen {0}% a la resistencia al frío
+533|Los esbirros tienen {0}% a la resistencia al fuego
+534|Los esbirros tienen {0}% a la resistencia al rayo
+535|Los esbirros tienen {0}% a la resistencia máxima al frío
+536|Los esbirros tienen {0}% a la resistencia máxima al fuego
+537|Los esbirros tienen {0}% a la resistencia máxima al rayo
+538|Los esbirros tienen {0}% a todas las resistencias elementales
+539|Los esbirros tienen {0}% a todas las resistencias elementales máximas
+540|Los modificadores de resistencia al fuego otorgan también resistencia al frío y rayo al {0}% de su valor
+541|Los modificadores de resistencia máxima al fuego otorgan también la máxima al frío y rayo
+542|Nunca haces golpes críticos
+543|Colocar tótems no requiere cargas
+544|No hay pérdida inherente de furia
+545|La furia no tiene efecto
+546|Sin regeneración inherente de maná
+547|Las pasivas no angulares en radio medio de piedras angulares asignadas pueden asignarse sin conectarse a tu árbol
+548|Las habilidades que no son de esbirros tienen {0}% menos de eficiencia de reserva
+549|Las joyas Perdidas en el tiempo no únicas tienen {0}% de aumento de radio
+550|Las habilidades de ofrenda tienen {0}% de aumento de área de efecto
+551|Las habilidades de ofrenda tienen {0}% de aumento de efecto del beneficio
+552|Las habilidades de ofrenda tienen {0}% de aumento de duración
+553|Las habilidades de ofrenda tienen {0}% de reducción de duración
+554|Las ofrendas creadas recientemente no pueden recibir daño
+555|Las ofrendas tienen {0}% de aumento de vida máxima
+556|Las ofrendas tienen {0}% de reducción de vida máxima
+557|Al congelar enemigos creas suelo helado
+558|Al golpear con un frasco de vida lleno de cargas, se consume el {0}% de sus cargas
+559|Las habilidades de orbe tienen {0} al límite
+560|Las habilidades de planta crecida rompen {0}% de aumento de armadura
+561|La parada tiene {0}% de aumento de acumulación de aturdimiento
+562|{0} puntos pasivos se convierten en puntos de set de armas
+563|Los beneficios persistentes tienen {0}% menos de reserva
+564|La reducción de daño físico por armadura se basa en armadura más evasión combinadas
+565|Los críticos de hechizos físicos acumulan clavado
+566|Los enemigos clavados no pueden hacer críticos
+567|Los enemigos clavados no pueden actuar
+568|Las plantas tienen {0}% de probabilidad de crecer al instante
+569|Evitas {0}% del daño de críticos desviados
+570|Evitas {0}% del daño de golpes desviados
+571|Los ataques de proyectil tienen {0}% de probabilidad de disparar dos proyectiles más en movimiento
+572|El daño de proyectil acumula clavado
+573|Los proyectiles atraviesan enemigos con la armadura totalmente rota
+574|Los proyectiles infligen {0}% de aumento de daño contra enemigos muy aturdidos
+575|Los proyectiles infligen {0}% de aumento de daño de golpe contra enemigos a más de {1} m
+576|Los proyectiles infligen {0}% de aumento de daño de golpe contra enemigos a menos de {1} m
+577|Los proyectiles infligen {0}% más de daño de golpe en los primeros {1} metros, bajando con la distancia hasta {2}% tras {3} metros
+578|Los proyectiles infligen {0}% más de daño de golpe en los primeros {1} metros, subiendo con la distancia hasta {2}% tras {3} metros
+579|Los proyectiles tienen {0}% de probabilidad de un proyectil adicional al bifurcarse
+580|Los proyectiles tienen {0}% de probabilidad de encadenar una vez más desde el terreno
+581|Los proyectiles tienen {0}% de probabilidad de bifurcarse si has golpeado cuerpo a cuerpo en los últimos ocho segundos
+582|Los proyectiles tienen {0}% de aumento de bonificación de daño crítico contra enemigos a más de {1} m
+583|Los proyectiles tienen {0}% de aumento de bonificación de daño crítico contra enemigos a menos de {1} m
+584|Los proyectiles tienen {0}% de aumento de probabilidad de crítico contra enemigos a más de {1} m
+585|Las habilidades de bastón que consumen cargas de poder cuentan como si consumieran una más
+586|Alzar el escudo inflige Parada durante {0} segundos al golpear
+587|Reembolsas como vida el {0}% del daño que reciben tus tótems
+588|Recuperas {0} de vida al bloquear
+589|Recuperas {0}% de la vida máxima al recoger un remanente
+590|Recuperas {0}% del maná máximo al recoger un remanente
+591|Recuperas {0}% de vida y maná máximos al usar un grito de guerra
+592|Recuperas {0}% de la vida máxima por cada carga de aguante consumida
+593|Recuperas {0}% de la vida máxima al matar
+594|Recuperas {0}% de la vida máxima al matar a un enemigo envenenado
+595|Recuperas {0}% de la vida máxima por gloria consumida
+596|Recuperas {0}% de la vida máxima cuando revive uno de tus esbirros
+597|Recuperas {0}% de la vida máxima al aturdir mucho a un enemigo raro o único
+598|Recuperas {0}% de la vida máxima al crear una ofrenda
+599|Recuperas {0}% de la vida máxima al usar un frasco de maná
+600|Recuperas {0}% del maná máximo al matar
+601|Recuperas {0}% del maná máximo cuando se usa un amuleto menor
+602|Recuperas {0}% del maná máximo al consumir una carga de poder
+603|Rojo: los golpes contra ti no tienen bonificación de daño crítico
+604|Regeneras maná igual al {0}% de la vida máxima por segundo
+605|Regeneras {0} de furia por segundo por cada {1} de furia gastada recientemente
+606|Regeneras {0}% de la vida máxima durante {1} segundo al quedar aturdido
+607|Regeneras {0}% de la vida máxima por segundo si usaste un frasco de vida en los últimos {1} segundos
+608|Regeneras {0}% de la vida máxima por segundo
+609|Regeneras {0}% de la vida máxima por segundo si te han golpeado recientemente
+610|Regeneras {0}% de la vida máxima por segundo mientras estás rodeado
+611|Regeneras {0}% de la vida máxima por segundo bajo un estado dañino
+612|Regeneras {0}% de la vida máxima por segundo con poca vida
+613|Regeneras {0}% de la vida máxima por segundo mientras estás quieto
+614|Regeneras {0}% de la vida máxima por segundo mientras tienes un tótem
+615|Regeneras {0}% de la furia máxima por segundo
+616|Los remanentes pueden recogerse desde {0}% más lejos
+617|Los remanentes que creas tienen {0}% de aumento de efecto
+618|Los remanentes que creas reaparecen una vez, {0} segundos después de recogerlos
+619|Quitas la ignición al usar un grito de guerra
+620|Quitas una maldición tras canalizar {0} segundos
+621|Quitas una maldición al usar un frasco de maná
+622|Los hechizos repetibles tienen {0}% de probabilidad de repetirse
+623|Reserva {0}% de la vida
+624|Revelas debilidades contra enemigos raros y únicos
+625|{0} ranura de anillo
+626|Sacrificas {0}% del escudo de energía máximo al lanzar un hechizo
+627|Sacrificar escudo de energía no interrumpe la recarga
+628|Las habilidades selladas tienen {0}% de aumento de frecuencia de sellos
+629|Las habilidades de transformación tienen {0}% de aumento de duración del efecto
+630|Los golpes que electrocutan tienen {0}% de probabilidad de electrocutar también a enemigos en un radio de {1} m
+631|Hueco de joya siniestra
+632|Los costes de maná de habilidades se convierten en costes de vida
+633|Las habilidades acumulan y conservan combo sin importar el set de armas
+634|Las habilidades infligen {0}% de aumento de daño por combo consumido, hasta {1}%
+635|Las habilidades infligen {0}% de aumento de daño por gema de apoyo roja conectada
+636|Las habilidades disparan un proyectil adicional
+637|Las habilidades ganan {0} de gloria cada {1} segundos por cada monstruo raro o único en tu presencia
+638|Las habilidades ganan un coste base de vida igual a su coste base de maná
+639|Las habilidades tienen {0}% de probabilidad de no consumir gloria
+640|Las habilidades tienen {0}% de probabilidad de no quitar cargas pero contarlas como consumidas
+641|Las habilidades tienen {0}% de probabilidad de no quitar infusiones elementales pero contarlas como consumidas
+642|Las habilidades tienen {0}% de aumento de probabilidad de crítico por apoyo azul conectado
+643|Las habilidades tienen {0}% de aumento de velocidad de habilidad por apoyo verde conectado
+644|Las habilidades tienen {0} al coste de furia
+645|Las habilidades pierden combo {0}% más lento
+646|Las habilidades usadas por tótems tienen {0}% más de velocidad de habilidad
+647|Las habilidades que crean fisuras tienen {0}% de probabilidad de crear una adicional
+648|Las habilidades de golpetazo tienen {0}% de aumento de área de efecto
+649|Las habilidades de golpetazo que usas tienen {0}% de aumento de área de réplicas
+650|La barrera de Custodia de hechicería puede absorber también daño físico y de caos de golpes
+651|Las habilidades de hechizo tienen {0}% de aumento de área de efecto
+652|Las habilidades de hechizo tienen {0}% de reducción de área de efecto
+653|Los hechizos de tótems tienen {0}% de aumento de velocidad de lanzamiento
+654|Los hechizos de tótems tienen {0}% de aumento de velocidad de lanzamiento por tótem invocado
+655|Los hechizos ganan {0}% del daño como daño de caos extra
+656|Los hechizos consumen una carga de poder si pueden infligir {0}% más de daño
+657|Los hechizos con el Sacrificio completo infligen {0}% más de daño
+658|Los ciervos infligen {0}% más de daño por salto
+659|Los ciervos tienen {0}% más de magnitud de electrocución por salto
+660|Hechizos de tormenta y planta:
+661|Las habilidades de golpe con mazas que usas tienen {0}% de probabilidad de infligir daño de salpicadura
+662|Los golpes infligen daño de salpicadura
+663|El umbral de aturdimiento se basa en el {0}% del escudo de energía en vez de la vida
+664|Parar con éxito un golpe c. a c. otorga {0}% de aumento de daño a tu siguiente ataque a distancia
+665|Parar con éxito un proyectil otorga {0}% de aumento de daño a tu siguiente ataque c. a c.
+666|{0}% de probabilidad excedente de ganar una acumulación de Titiritero al usar una habilidad de orden
+667|{0}% de probabilidad excedente por poder del enemigo de ganar Enseñanzas de la montaña al inmovilizarlo, hasta {1}
+668|{0}% de probabilidad excedente de disparar una flecha adicional
+669|{0}% de probabilidad excedente de disparar un proyectil adicional
+670|Recibes {0}% menos de daño
+671|Recibes {0}% menos de daño de golpes mientras ruedas
+672|Recibes {0}% menos de daño en el tiempo si empezaste a recibirlo en el último segundo
+673|Recibes tu vida y escudo máximos como daño de fuego al llegar a la llama infernal máxima
+674|Recibes {0}% más de daño en el tiempo si no empezaste a recibirlo en el último segundo
+675|No recibes daño de la volatilidad
+676|Domar bestia puede capturar bestias únicas
+677|Los objetivos que maldices tienen al menos {0}% de la vida reservada
+678|Los objetivos que maldices tienen {0}% de reducción de regeneración de vida
+679|Los objetivos pueden sufrir {0} de tus venenos a la vez
+680|Los objetivos pueden sufrir dos de tus enfriamientos a la vez
+681|Los objetivos pueden sufrir dos de tus electrocuciones a la vez
+682|Las habilidades de esbirros temporales tienen {0} al límite de esbirros
+683|Tu siguiente ataque en los {0} segundos tras aturdir mucho a un enemigo raro o único está potenciado por ancestros
+684|El siguiente hechizo de fuego que lances tras un grito de guerra está potenciado por ancestros
+685|No hay límite de estandartes que puedes colocar
+686|El daño de espinas tiene {0}% de probabilidad de ignorar la armadura enemiga
+687|Los tótems regeneran {0}% de la vida máxima por segundo
+688|Los tótems mueren {0} segundos después de que su vida baje a {1}
+689|Los tótems ganan {0}% a todas las resistencias elementales
+690|Los tótems ganan {0}% a todas las resistencias elementales máximas
+691|Los tótems tienen {0}% de reducción de daño físico adicional
+692|Los tótems solo usan habilidades cuando disparas un proyectil de ataque
+693|Cada tótem reserva {0} de espíritu
+694|Los tótems que colocas otorgan auras de terraplén
+695|Desencadenas Espíritus ancestrales al invocar un tótem
+696|Desencadenas Expresión elemental al hacer un crítico c. a c.
+697|Desencadenas Tormenta elemental al hacer un crítico con hechizos
+698|Los hechizos desencadenados infligen {0}% de aumento de daño de hechizos
+699|Se triplican los requisitos de atributo de las armas marciales
+700|No te afecta el enfriamiento mientras ruedas
+701|No te afecta el enfriamiento mientras absorbes maná
+702|Los ataques sin armas que usarían el daño de un bastón de combate equipado tienen:
+703|Las bestias domadas únicas son poseídas por espíritus azmeri al azar, que cambian cada {0} segundos
+704|Las bestias domadas únicas tienen {0}% de aumento de velocidad de movimiento
+705|Los enemigos sin marchitar quedan marchitos {0} segundos al entrar en tu presencia
+706|Los ciervos vívidos saltan hacia los enemigos
+707|El poder volátil otorga además {0}% de aumento de probabilidad de crítico por volatilidad explotada
+708|Recorre los caminos no tomados
+709|Los gritos de guerra debilitan a los enemigos
+710|Los gritos de guerra potencian un ataque adicional
+711|Los gritos de guerra explotan cadáveres infligiendo {0}% de su vida como daño físico
+712|Los gritos de guerra tienen un poder mínimo de {0}
+713|Los gritos de guerra tienen {0}% de probabilidad de potenciar {1} ataques adicionales
+714|Los gritos de guerra infligen {0} de debilidad crítica a los enemigos
+715|Las habilidades de grito de guerra tienen {0}% de aumento de área de efecto
+716|Cuando expira un estandarte, recuperas {0}% de la gloria que requiere
+717|Al recoger una infusión elemental, ganas otra distinta
+718|Al consumir una carga, desencadenas Oleada elemental y ganas {0} Oleadas de frío
+719|Al consumir una carga, desencadenas Oleada elemental y ganas {0} Oleadas de fuego
+720|Al consumir una carga, desencadenas Oleada elemental y ganas {0} Oleadas de rayo
+721|Al volver a forma humana, ganas {0}% de aumento de daño de hechizos por segundo transformado, hasta {1}%, durante {2} segundos
+722|Al ganar combo, ganas un combo adicional
+723|Si no tienes poco maná, tú y los aliados en tu presencia tenéis Poderío impío
+724|Marchitar hace además que los enemigos inflijan {0}% de reducción de daño
+725|Puedes romper la armadura enemiga por debajo de {0}
+726|Puedes aplicar una maldición adicional
+727|Puedes equipar un foco mientras empuñas un báculo
+728|Puedes equipar un cetro no único mientras empuñas un talismán
+729|Puedes tener dos compañeros de distinto tipo
+730|Puedes empuñar hachas, mazas y espadas a dos manos con una mano
+731|No puedes recuperar escudo de energía por regeneración
+732|No puedes recuperar escudo de energía por encima de la armadura
+733|No puedes ser electrocutado
+734|No puedes quedar levemente aturdido si te han aturdido recientemente
+735|Tienes Oleada arcana
+736|No tienes maná
+737|No tienes espíritu
+738|Recibes {0}% del daño de golpes bloqueados
+739|Tus beneficios de aura no afectan a los aliados
+740|Tus enfriamientos pueden ralentizar hasta un máximo de {0}%
+741|Tus maldiciones tienen {0}% de aumento de magnitud si ha expirado el {1}% de su duración
+742|Tu acumulación de aturdimiento fuerte se vacía {0}% más rápido
+743|Tu acumulación de aturdimiento fuerte se vacía {0}% más rápido si has parado con éxito recientemente
+744|Tus golpes son golpes aplastantes
+745|Los enemigos muy aturdidos no pueden evadir tus golpes
+746|Los enemigos clavados no pueden evadir tus golpes
+747|Tu vida no puede cambiar mientras tengas escudo de energía
+748|Tus esbirros son gigantescos
+749|Tu límite de tótems se duplica
+750|Las ralentizaciones no afectan a tu velocidad
+751|un arma marcial a una mano equipada en tu mano principal
+752|infusión elemental adicional del mismo tipo
+753|huecos adicionales solo para runas:
+754|estar transformado al menos {0} segundos
+755|por ningún estado elemental
+756|{0}% de probabilidad de que los golpes de ataque apliquen incisión
+757|{0}% de probabilidad de que los golpes de ataque apliquen diez incisiones
+758|{0}% de probabilidad de mutilar con ataques a enemigos envenenados
+759|{0}% de probabilidad de agravar el sangrado infligido a enemigos en suelo dentado
+760|{0}% de probabilidad de que tus amuletos menores no consuman cargas
+761|{0}% de probabilidad de que el daño de quienes te golpean no tenga suerte
+762|{0}% de probabilidad de que el daño de golpes tenga suerte
+763|{0}% de probabilidad de que los enemigos que matas exploten, infligiendo {1}%
+764|{0}% de probabilidad de que tus frascos no consuman cargas
+765|{0}% de probabilidad de que el daño de rayo de golpes tenga suerte
+766|{0}% de probabilidad de que las habilidades de rayo encadenen una vez más
+767|{0}% de probabilidad de una réplica adicional con golpetazos de maza que uses
+768|{0}% de probabilidad de que los proyectiles atraviesen enemigos a menos de {1} m de ti
+769|{0}% de probabilidad de que tus remanentes otorguen su efecto dos veces
+770|{0}% de probabilidad de una réplica adicional con golpetazos de transformación que uses
+771|{0}% de probabilidad de que los golpetazos causen una réplica adicional
+772|{0}% de probabilidad de que los golpetazos que uses causen una réplica adicional
+773|{0}% de probabilidad de que las habilidades de hechizo disparen {1} proyectiles más
+774|{0}% de probabilidad de que las habilidades desencadenadas devuelvan la mitad de la energía gastada
+775|{0}% de probabilidad de reaplicar la electrocución al consumirla
+776|{0}% de probabilidad de crear suelo electrificado al electrocutar
+777|{0}% de probabilidad de ganar todas las cargas de aguante al ir a ganar alguna
+778|{0}% de probabilidad de ganar todas las cargas de frenesí al ir a ganar alguna
+779|{0}% de probabilidad de que, al ir a ganar cargas de poder, ganes hasta
+780|{0}% de probabilidad de ganar toda la furia al ir a ganarla por golpe
+781|{0}% de probabilidad de recuperar la volatilidad cuando explota
+782|{0}% de probabilidad de agravar el sangrado al hacer críticos con ataques
+783|{0}% de probabilidad de agravar el sangrado al golpear con ataques
+784|{0}% de probabilidad de agravar el sangrado con ataques potenciados
+785|{0}% de probabilidad de evitar la muerte por golpes
+786|{0}% de probabilidad de cegar al golpear
+787|{0}% de probabilidad de cegar al golpear con ataques
+788|{0}% de probabilidad de atontar a enemigos cuyos golpes bloqueas con el escudo alzado
+789|{0}% de probabilidad de atontar al golpear
+790|{0}% de probabilidad de defender con {1}% de la armadura
+791|{0}% de probabilidad de ganar Oleada arcana al hacer un crítico
+792|{0}% de probabilidad de entorpecer al golpear con hechizos
+793|{0}% de probabilidad de empalar con golpes de hechizo
+794|{0}% de probabilidad de hacer retroceder a enemigos sangrando
+795|{0}% de probabilidad de hacer retroceder con golpes a corta distancia
+796|{0}% de probabilidad de atravesar a un enemigo
+797|{0}% de probabilidad de envenenar al golpear
+798|{0}% de probabilidad de envenenar a enemigos no envenenados
+799|{0}% de probabilidad de recuperar toda la vida al matar
+800|{0}% de probabilidad de crear un remanente adicional

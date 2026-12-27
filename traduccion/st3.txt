@@ -1,0 +1,400 @@
+801|{0}% de probabilidad de ganar Arconte de la no muerte al usar una habilidad de orden
+802|{0}% de probabilidad de ganar Embestida al rematar con hachas
+803|{0}% de probabilidad de ganar volatilidad al matar
+804|{0}% de probabilidad de ganar volatilidad al quedar aturdido
+805|{0}% de probabilidad de infligir sangrado al hacer un crítico
+806|{0}% de probabilidad de infligir sangrado al hacer un crítico con ataques
+807|{0}% de probabilidad de infligir sangrado al golpear
+808|{0}% de probabilidad de atontar con golpes a enemigos a más de {1} m
+809|{0}% de probabilidad de no destruir los cadáveres al consumirlos
+810|{0}% de probabilidad de usar otro amuleto menor sin gastar cargas al usar uno
+811|{0}% de probabilidad, al recoger una infusión elemental, de ganar una
+812|{0}% de probabilidad de que la recarga de ballesta sea inmediata
+813|{0}% de probabilidad de ganar una carga de frenesí adicional
+814|{0}% de probabilidad de ganar una carga de poder adicional
+815|{0}% de probabilidad de ganar una carga de aguante adicional
+816|contribuye a las magnitudes de inflamabilidad e ignición
+817|cuestan {0}% menos
+818|infligen {0}% más de daño
+819|al determinar tu reducción de daño físico por armadura
+820|cada granada distinta disparada en los últimos {0} segundos
+821|gasta munición si has recargado recientemente
+822|Activación de maldiciones {0}% más rápida
+823|La recarga de escudo de energía empieza {0}% antes
+824|La recarga de escudo de energía empieza {0}% antes si te han aturdido recientemente
+825|La recarga de escudo de energía empieza {0}% antes sin la vida al máximo
+826|La recarga de escudo de energía empieza {0}% antes mientras estás transformado
+827|La recarga de escudo de energía empieza {0}% antes bajo un beneficio de Arconte
+828|La pérdida inherente de furia empieza {0}% antes
+829|tienen {0}% menos de duración
+830|{0}% de aumento de índice de precisión
+831|{0}% de aumento de índice de precisión contra enemigos raros o únicos
+832|{0}% de aumento de índice de precisión a corta distancia
+833|{0}% de aumento de índice de precisión con dos armas
+834|{0}% de aumento de índice de precisión mientras estás transformado
+835|{0}% de aumento de índice de precisión en movimiento
+836|{0}% de aumento de índice de precisión con arcos
+837|{0}% de aumento de índice de precisión con armas c. a c. a una mano
+838|{0}% de aumento de índice de precisión con bastones de combate
+839|{0}% de aumento de índice de precisión con lanzas
+840|{0}% de aumento de índice de precisión con armas c. a c. a dos manos
+841|{0}% de aumento de umbral de estados y aturdimiento mientras estás rodeado
+842|{0}% de aumento de duración de beneficios de Arconte
+843|{0}% de aumento de daño de área
+844|{0}% de aumento de área de efecto
+845|{0}% de aumento de área de efecto de ataques
+846|{0}% de aumento de área de ataques por enemigo incendiado en los últimos {1} segundos, hasta {2}%
+847|{0}% de aumento de área de efecto de habilidades de tótems
+848|{0}% de aumento de área de efecto si has aturdido recientemente
+849|{0}% de aumento de área de efecto si has matado recientemente
+850|{0}% de aumento de área de efecto si has aturdido recientemente con arma c. a c. a dos manos
+851|{0}% de aumento de área de ataques potenciados por ancestros
+852|{0}% de aumento de área de efecto de maldiciones
+853|{0}% de aumento de área de efecto mientras tienes Oleada arcana
+854|{0}% de aumento de área de efecto mientras tienes un tótem
+855|{0}% de aumento de armadura
+856|{0}% de aumento de duración de rotura de armadura
+857|{0}% de aumento de armadura e índice de evasión
+858|{0}% de aumento de armadura y evasión por tótem invocado en tu presencia
+859|{0}% de aumento de armadura y evasión con poca vida
+860|{0}% de aumento de armadura y evasión mientras absorbes
+861|{0}% de aumento de armadura de la pechera equipada
+862|{0}% de aumento de armadura si te han golpeado recientemente
+863|{0}% de aumento de armadura si no te han golpeado recientemente
+864|{0}% de aumento de armadura si has golpeado c. a c. recientemente
+865|{0}% de aumento de armadura si has consumido una carga de aguante recientemente
+866|{0}% de aumento de armadura mientras sangras
+867|{0}% de aumento de armadura mientras ardes
+868|{0}% de aumento de armadura mientras estás transformado
+869|{0}% de aumento de armadura mientras estás rodeado
+870|{0}% de aumento de armadura mientras estás quieto
+871|{0}% de aumento de armadura, evasión y escudo de energía
+872|{0}% de aumento de armadura, evasión y escudo de energía del escudo equipado
+873|{0}% de aumento de armadura, evasión y escudo de energía mientras canalizas
+874|{0}% de aumento de armadura, evasión y escudo de energía con bastón de combate
+875|{0}% de aumento de armadura, evasión y escudo de energía con tu compañero en tu presencia
+876|{0}% de aumento de daño de área de ataques
+877|{0}% de aumento de daño de frío de ataques
+878|{0}% de aumento de probabilidad de crítico de ataques con dos armas
+879|{0}% de aumento de daño de ataque
+880|{0}% de aumento de daño de ataque contra enemigos sangrando
+881|{0}% de aumento de daño de ataque contra enemigos mutilados
+882|{0}% de aumento de daño de ataque contra enemigos raros o únicos
+883|{0}% de aumento de daño de ataque por esbirro en tu presencia, hasta {1}%
+884|{0}% de aumento de daño de ataque por cada hechizo no instantáneo distinto usado en los últimos {1} segundos
+885|{0}% de aumento de daño de ataque si te has transformado en animal recientemente
+886|{0}% de aumento de daño de ataque si te han aturdido mucho recientemente
+887|{0}% de aumento de daño de ataque si has lanzado un hechizo recientemente
+888|{0}% de aumento de daño de ataque por cada {1} de armadura y evasión del escudo equipado
+889|{0}% de aumento de daño de ataque por tótem invocado en tu presencia
+890|{0}% de aumento de daño de ataque con dos armas
+891|{0}% de aumento de daño de ataque mientras estás rodeado
+892|{0}% de aumento de daño de ataque en movimiento
+893|{0}% de aumento de daño de ataque con la vida al máximo
+894|{0}% de aumento de daño de ataque con poca vida
+895|{0}% de aumento de daño de ataque con un aliado en tu presencia
+896|{0}% de aumento de daño de ataque sin usos de frasco de vida
+897|{0}% de aumento de daño físico de ataques
+898|{0}% de aumento de velocidad de ataque
+899|{0}% de aumento de velocidad de ataque durante cualquier efecto de frasco
+900|{0}% de aumento de velocidad de ataque si no has atacado recientemente
+901|{0}% de aumento de velocidad de ataque si te han golpeado recientemente
+902|{0}% de aumento de velocidad de ataque si has hecho un crítico recientemente
+903|{0}% de aumento de velocidad de ataque si has matado recientemente
+904|{0}% de aumento de velocidad de ataque si has parado con éxito recientemente
+905|{0}% de aumento de velocidad de ataque por cada {1} de precisión, hasta {2}%
+906|{0}% de aumento de velocidad de ataque por cada {1} de destreza
+907|{0}% de aumento de velocidad de ataque por enemigo cercano
+908|{0}% de aumento de velocidad de ataque con dos armas
+909|{0}% de aumento de velocidad de ataque mientras absorbes
+910|{0}% de aumento de velocidad de ataque mientras estás rodeado
+911|{0}% de aumento de velocidad de ataque con un enemigo raro o único en tu presencia
+912|{0}% de aumento de velocidad de ataque mientras llevas escudo
+913|{0}% de aumento de velocidad de ataque si no tienes poco maná
+914|{0}% de aumento de velocidad de ataque con tu compañero en tu presencia
+915|{0}% de aumento de velocidad de ataque con hachas
+916|{0}% de aumento de velocidad de ataque con arcos
+917|{0}% de aumento de velocidad de ataque con dagas
+918|{0}% de aumento de velocidad de ataque con mayales
+919|{0}% de aumento de velocidad de ataque con armas c. a c. a una mano
+920|{0}% de aumento de velocidad de ataque con armas a una mano
+921|{0}% de aumento de velocidad de ataque con bastones de combate
+922|{0}% de aumento de velocidad de ataque con lanzas
+923|{0}% de aumento de velocidad de ataque con espadas
+924|{0}% de aumento de velocidad de ataque y lanzamiento
+925|{0}% de aumento de velocidad de ataque y lanzamiento durante un frasco de maná
+926|{0}% de aumento de velocidad de ataque y lanzamiento si has invocado un tótem recientemente
+927|{0}% de aumento de velocidad de ataque y lanzamiento con habilidades elementales
+928|{0}% de aumento de velocidad de ataque y lanzamiento con habilidades de rayo
+929|{0}% de aumento de atributos
+930|{0}% de aumento de bonificación de daño crítico de balistas
+931|{0}% de aumento de probabilidad de crítico de balistas
+932|{0}% de aumento de acumulación de inmovilización de balistas
+933|{0}% de aumento de daño de balistas
+934|{0}% de aumento de duración del sangrado
+935|{0}% de aumento de efecto de ceguera
+936|{0}% de aumento de duración de ceguera
+937|{0}% de aumento de recuperación de bloqueo
+938|{0}% de aumento de probabilidad de bloqueo
+939|{0}% de aumento de probabilidad de bloqueo mientras estás rodeado
+940|{0}% de aumento de velocidad de virotes
+941|{0}% de aumento de velocidad de lanzamiento
+942|{0}% de aumento de velocidad de lanzamiento por cada hechizo distinto lanzado en los últimos ocho segundos
+943|{0}% de aumento de velocidad de lanzamiento si has atacado recientemente
+944|{0}% de aumento de velocidad de lanzamiento si has hecho un crítico recientemente
+945|{0}% de aumento de velocidad de lanzamiento si has usado un frasco de maná recientemente
+946|{0}% de aumento de velocidad de lanzamiento por hechizo resonado recientemente, hasta {1}%
+947|{0}% de aumento de velocidad de lanzamiento con la vida al máximo
+948|{0}% de aumento de velocidad de lanzamiento con poca vida
+949|{0}% de aumento de velocidad de lanzamiento mientras estás enfriado
+950|{0}% de aumento de velocidad de lanzamiento mientras ardes
+951|{0}% de aumento de velocidad de lanzamiento con el maná al máximo
+952|{0}% de aumento de velocidad de lanzamiento con habilidades de frío
+953|{0}% de aumento de probabilidad de bloqueo si has bloqueado con el escudo alzado recientemente
+954|{0}% de aumento de daño de caos
+955|{0}% de aumento de daño de caos en el tiempo por volatilidad
+956|{0}% de aumento de daño de caos con Heraldo de la plaga
+957|{0}% de aumento de cargas de amuleto menor ganadas
+958|{0}% de aumento de duración del efecto de amuletos menores
+959|{0}% de aumento de duración del enfriamiento en enemigos
+960|{0}% de aumento de duración de enfriamiento y congelación en enemigos
+961|{0}% de aumento de daño de frío
+962|{0}% de aumento de daño de frío con Heraldo del hielo
+963|{0}% de aumento de recuperación de enfriamiento
+964|{0}% de aumento de recuperación de enfriamiento de granadas
+965|{0}% de aumento de eficiencia de coste
+966|{0}% de aumento de eficiencia de coste de ataques
+967|{0}% de aumento de bonificación de daño crítico
+968|{0}% de aumento de bonificación de daño crítico contra enemigos con la vida al máximo
+969|{0}% de aumento de bonificación de daño crítico contra enemigos que salieron de tu presencia recientemente
+970|{0}% de aumento de bonificación de daño crítico del daño de ataque
+971|{0}% de aumento de bonificación de daño crítico si no has hecho un crítico recientemente
+972|{0}% de aumento de bonificación de daño crítico si has consumido una carga de poder recientemente
+973|{0}% de aumento de bonificación de daño crítico si has hecho un golpe no crítico recientemente
+974|{0}% de aumento de bonificación de daño crítico si has ganado una carga de poder recientemente
+975|{0}% de aumento de bonificación de daño crítico por cada {1} de vida actual
+976|{0}% de aumento de bonificación de daño crítico con arcos
+977|{0}% de aumento de bonificación de daño crítico con ballestas
+978|{0}% de aumento de bonificación de daño crítico con dagas
+979|{0}% de aumento de bonificación de daño crítico con mayales
+980|{0}% de aumento de bonificación de daño crítico con armas c. a c. a una mano
+981|{0}% de aumento de bonificación de daño crítico con bastones de combate
+982|{0}% de aumento de bonificación de daño crítico con lanzas
+983|{0}% de aumento de probabilidad de crítico
+984|{0}% de aumento de probabilidad de crítico a partir de {1} metros
+985|{0}% de aumento de probabilidad de crítico contra enemigos sangrando
+986|{0}% de aumento de probabilidad de crítico contra enemigos cegados
+987|{0}% de aumento de probabilidad de crítico contra enemigos atontados
+988|{0}% de aumento de probabilidad de crítico contra enemigos afectados
+989|{0}% de aumento de probabilidad de crítico contra enemigos con la vida al máximo
+990|{0}% de aumento de probabilidad de crítico contra enemigos que entraron en tu presencia recientemente
+991|{0}% de aumento de probabilidad de crítico contra humanoides
+992|{0}% de aumento de probabilidad de crítico contra enemigos inmovilizados
+993|{0}% de aumento de probabilidad de crítico contra enemigos marcados
+994|{0}% de aumento de probabilidad de crítico contra enemigos electrocutados
+995|{0}% de aumento de probabilidad de crítico contra enemigos con exposición
+996|{0}% de aumento de probabilidad de crítico de ataques
+997|{0}% de aumento de probabilidad de crítico de hechizos
+998|{0}% de aumento de probabilidad de crítico si has matado recientemente
+999|{0}% de aumento de probabilidad de crítico si te has transformado en animal recientemente
+1000|{0}% de aumento de probabilidad de crítico si no has hecho un crítico recientemente
+1001|{0}% de aumento de probabilidad de crítico si has desencadenado una habilidad recientemente
+1002|{0}% de aumento de probabilidad de crítico mientras estás transformado
+1003|{0}% de aumento de probabilidad de crítico con ballestas
+1004|{0}% de aumento de probabilidad de crítico con dagas
+1005|{0}% de aumento de probabilidad de crítico con mayales
+1006|{0}% de aumento de probabilidad de crítico con armas c. a c. a una mano
+1007|{0}% de aumento de probabilidad de crítico con bastones de combate
+1008|{0}% de aumento de probabilidad de crítico con lanzas
+1009|{0}% de aumento de probabilidad de crítico con trampas
+1010|{0}% de aumento de bonificación de daño crítico de hechizos
+1011|{0}% de aumento de velocidad de recarga de ballesta
+1012|{0}% de aumento de umbral de Golpe de gracia
+1013|{0}% de aumento de umbral de Golpe de gracia contra enemigos inmovilizados
+1014|{0}% de aumento de umbral de Golpe de gracia contra enemigos raros o únicos
+1015|{0}% de aumento de duración de maldiciones
+1016|{0}% de aumento de magnitud de maldiciones
+1017|{0}% de aumento de daño
+1018|{0}% de aumento de daño contra enemigos atontados
+1019|{0}% de aumento de daño contra demonios
+1020|{0}% de aumento de daño contra enemigos con la armadura totalmente rota
+1021|{0}% de aumento de daño contra enemigos inmovilizados
+1022|{0}% de aumento de daño contra enemigos inmovilizados mientras estás transformado
+1023|{0}% de aumento de daño durante cualquier efecto de frasco
+1024|{0}% de aumento de daño por peligro activado recientemente, hasta {1}%
+1025|{0}% de aumento de daño por cada grito de guerra distinto usado recientemente
+1026|{0}% de aumento de daño por cada grito de guerra reciente
+1027|{0}% de aumento de daño por cada tipo de estado elemental en el enemigo
+1028|{0}% de aumento de daño si has consumido un cadáver recientemente
+1029|{0}% de aumento de daño si has desencadenado una habilidad recientemente
+1030|{0}% de aumento de daño si has consumido una carga de frenesí recientemente
+1031|{0}% de aumento de daño si has hecho un crítico recientemente
+1032|{0}% de aumento de daño si has hecho un crítico en los últimos {1} segundos
+1033|{0}% de aumento de daño por cada {1}% de probabilidad de bloqueo
+1034|{0}% de aumento de daño por maldición sobre ti
+1035|{0}% de aumento de daño por cada {1} de fuerza
+1036|{0}% de aumento de daño por cada {1} de tu atributo más bajo
+1037|{0}% de aumento de daño recibido con poca vida
+1038|{0}% de aumento de daño mientras absorbes
+1039|{0}% de aumento de daño mientras absorbes vida
+1040|{0}% de aumento de daño mientras estás transformado
+1041|{0}% de aumento de daño bajo un heraldo
+1042|{0}% de aumento de daño mientras tienes un tótem
+1043|{0}% de aumento de daño con un amuleto menor activo
+1044|{0}% de aumento de daño con tu compañero en tu presencia
+1045|{0}% de aumento de daño con hachas
+1046|{0}% de aumento de daño con arcos
+1047|{0}% de aumento de daño con ballestas
+1048|{0}% de aumento de daño con ballestas por cada tipo de munición disparada en los últimos {1} segundos
+1049|{0}% de aumento de daño con dagas
+1050|{0}% de aumento de daño con mayales
+1051|{0}% de aumento de daño de golpes contra enemigos cegados
+1052|{0}% de aumento de daño de golpes contra enemigos ardiendo
+1053|{0}% de aumento de daño de golpes contra enemigos enfriados
+1054|{0}% de aumento de daño de golpes contra enemigos con estados
+1055|{0}% de aumento de daño de golpes contra enemigos con estados elementales
+1056|{0}% de aumento de daño de golpes contra enemigos con la vida al máximo
+1057|{0}% de aumento de daño de golpes contra enemigos con poca vida
+1058|{0}% de aumento de daño de golpes contra enemigos congelados
+1059|{0}% de aumento de daño de golpes contra enemigos entorpecidos
+1060|{0}% de aumento de daño de golpes contra enemigos incendiados
+1061|{0}% de aumento de daño de golpes contra enemigos raros y únicos
+1062|{0}% de aumento de daño de golpes contra enemigos electrocutados
+1063|{0}% de aumento de daño con mazas
+1064|{0}% de aumento de daño con armas a una mano
+1065|{0}% de aumento de daño con habilidades de planta
+1066|{0}% de aumento de daño con lanzas
+1067|{0}% de aumento de daño con espadas
+1068|{0}% de aumento de daño con armas a dos manos
+1069|{0}% de aumento de daño con gritos de guerra
+1070|{0}% de aumento de duración del atontamiento
+1071|{0}% de aumento de índice de desvío
+1072|{0}% de aumento de índice de desvío mientras estás rodeado
+1073|{0}% de aumento de índice de desvío en movimiento
+1074|{0}% de aumento de destreza
+1075|{0}% de aumento de duración de estados contra enemigos con exposición
+1076|{0}% de aumento de duración de estados en bestias
+1077|{0}% de aumento de duración de estados dañinos en enemigos
+1078|{0}% de aumento de duración de estados elementales en enemigos
+1079|{0}% de aumento de duración de ignición, electrocución y enfriamiento en enemigos
+1080|{0}% de aumento de duración de tus venenos contra enemigos ralentizados
+1081|{0}% de aumento de duración de cada acumulación de Titiritero
+1082|{0}% de aumento de efecto de Oleada arcana sobre ti por cada diez por ciento de maná que falte
+1083|{0}% de aumento de efecto de Titiritero
+1084|{0}% de aumento de efecto de las bonificaciones de la joya engarzada
+1085|{0}% de aumento de efecto de tus habilidades de marca
+1086|{0}% de aumento de acumulación de electrocución
+1087|{0}% de aumento de acumulación de electrocución contra enemigos electrocutados
+1088|{0}% de aumento de aplicación de estados elementales si te has transformado en animal recientemente
+1089|{0}% de aumento de umbral de estados elementales
+1090|{0}% de aumento de daño elemental
+1091|{0}% de aumento de daño elemental si has enfriado a un enemigo recientemente
+1092|{0}% de aumento de daño elemental si has incendiado a un enemigo recientemente
+1093|{0}% de aumento de daño elemental si has electrocutado a un enemigo recientemente
+1094|{0}% de aumento de daño elemental mientras estás transformado
+1095|{0}% de aumento de daño elemental con habilidades de ataque durante un frasco
+1096|{0}% de aumento de daño elemental con ataques
+1097|{0}% de aumento de duración de infusiones elementales
+1098|{0}% de aumento de duración de cargas de aguante
+1099|{0}% de aumento de duración de cargas de aguante, frenesí y poder
+1100|{0}% de aumento de ritmo de recarga del escudo de energía
+1101|{0}% de aumento de ritmo de recarga del escudo de energía mientras estás transformado
+1102|{0}% de aumento de escudo de energía de la pechera equipada
+1103|{0}% de aumento de escudo de energía del foco equipado
+1104|{0}% de aumento de escudo de energía del casco equipado
+1105|{0}% de aumento de índice de evasión
+1106|{0}% de aumento de índice de evasión de la pechera equipada
+1107|{0}% de aumento de índice de evasión si la recarga de escudo empezó en los últimos {1} segundos
+1108|{0}% de aumento de índice de evasión si has golpeado recientemente
+1109|{0}% de aumento de índice de evasión si te han golpeado recientemente
+1110|{0}% de aumento de índice de evasión si no te han golpeado recientemente
+1111|{0}% de aumento de índice de evasión si has rodado recientemente
+1112|{0}% de aumento de índice de evasión si has consumido una carga de frenesí recientemente
+1113|{0}% de aumento de índice de evasión por cada {1} de inteligencia
+1114|{0}% de aumento de índice de evasión con la vida al máximo
+1115|{0}% de aumento de índice de evasión mientras paras
+1116|{0}% de aumento de índice de evasión mientras esprintas
+1117|{0}% de aumento de índice de evasión mientras estás rodeado
+1118|{0}% de aumento de índice de evasión en movimiento
+1119|{0}% de aumento de índice de evasión mientras tienes escudo de energía
+1120|{0}% de aumento de efecto de exposición
+1121|{0}% de aumento de daño de fuego
+1122|{0}% de aumento de daño de fuego por carga de aguante consumida recientemente
+1123|{0}% de aumento de daño de fuego mientras ardes
+1124|{0}% de aumento de daño de fuego con Heraldo de las cenizas
+1125|{0}% de aumento de magnitud de inflamabilidad
+1126|{0}% de aumento de cargas de frasco ganadas
+1127|{0}% de aumento de duración del efecto de frascos
+1128|{0}% de aumento de ritmo de recuperación de vida de frascos
+1129|{0}% de aumento de cargas de frasco y amuleto ganadas
+1130|{0}% de aumento de acumulación de congelación
+1131|{0}% de aumento de acumulación de congelación con ataques potenciados
+1132|{0}% de aumento de acumulación de congelación con bastones de combate
+1133|{0}% de aumento de duración de congelación en enemigos
+1134|{0}% de aumento de umbral de congelación
+1135|{0}% de aumento de duración de cargas de frenesí
+1136|{0}% de aumento de generación de gloria
+1137|{0}% de aumento de generación de gloria para estandartes
+1138|{0}% de aumento de área de efecto de granadas
+1139|{0}% de aumento de daño de granadas
+1140|{0}% de aumento de tiempo de detonación de granadas
+1141|{0}% de aumento de área de efecto de peligros
+1142|{0}% de aumento de daño de peligros
+1143|{0}% de aumento de duración de peligros
+1144|{0}% de aumento de acumulación de inmovilización de peligros
+1145|{0}% de aumento de duración de entorpecimiento
+1146|{0}% de aumento de vida de cristales de hielo
+1147|{0}% de aumento de duración de ignición en enemigos
+1148|{0}% de aumento de magnitud de ignición
+1149|{0}% de aumento de acumulación de inmovilización
+1150|{0}% de aumento de acumulación de inmovilización contra autómatas
+1151|{0}% de aumento de inteligencia
+1152|{0}% de aumento de duración de suelo dentado
+1153|{0}% de aumento de distancia de retroceso
+1154|{0}% de aumento de coste de vida de habilidades
+1155|{0}% de aumento de cargas de frasco de vida ganadas
+1156|{0}% de aumento de recuperación de vida con tu compañero en tu presencia
+1157|{0}% de aumento de vida recuperada de frascos
+1158|{0}% de aumento de vida recuperada de frascos usados con poca vida
+1159|{0}% de aumento de ritmo de recuperación de vida
+1160|{0}% de aumento de recuperación de vida por cada {1}% de vida sin reservar que falte
+1161|{0}% de aumento de regeneración de vida en movimiento
+1162|{0}% de aumento de regeneración de vida con poca vida
+1163|{0}% de aumento de regeneración de vida mientras estás quieto
+1164|{0}% de aumento de regeneración de vida
+1165|{0}% de aumento de regeneración de vida durante un frasco de vida
+1166|{0}% de aumento de regeneración de vida mientras ardes
+1167|{0}% de aumento de regeneración de vida mientras estás transformado
+1168|{0}% de aumento de vida y maná recuperados de frascos
+1169|{0}% de aumento de vida y maná recuperados de frascos con un amuleto menor activo
+1170|{0}% de aumento de regeneración de vida y maná por esbirro en tu presencia, hasta {1}%
+1171|{0}% de aumento de radio de luz
+1172|{0}% de aumento de daño de rayo
+1173|{0}% de aumento de daño de rayo con Heraldo del trueno
+1174|{0}% de aumento de magnitud de los estados que infliges
+1175|{0}% de aumento de magnitud de los estados que infliges a enemigos marcados
+1176|{0}% de aumento de magnitud del sangrado que infliges
+1177|{0}% de aumento de magnitud del sangrado contra enemigos con incisión
+1178|{0}% de aumento de magnitud del sangrado contra enemigos clavados
+1179|{0}% de aumento de magnitud del sangrado infligido con críticos
+1180|{0}% de aumento de magnitud del enfriamiento que infliges
+1181|{0}% de aumento de magnitud de los estados dañinos que infliges
+1182|{0}% de aumento de magnitud de los estados dañinos infligidos con críticos
+1183|{0}% de aumento de magnitud del atontamiento
+1184|{0}% de aumento de magnitud de la ignición contra enemigos envenenados
+1185|{0}% de aumento de magnitud de empalamientos con hechizos
+1186|{0}% de aumento de magnitud del suelo dentado que creas
+1187|{0}% de aumento de magnitud de los estados no dañinos que infliges
+1188|{0}% de aumento de magnitud de los estados no dañinos infligidos con críticos
+1189|{0}% de aumento de magnitud del veneno que infliges
+1190|{0}% de aumento de magnitud del veneno en objetivos no envenenados
+1191|{0}% de aumento de magnitud de la electrocución que infliges
+1192|{0}% de aumento de magnitud de la electrocución infligida con críticos
+1193|{0}% de aumento de magnitud de Poderío impío que otorgas por cada {1} de maná máximo
+1194|{0}% de aumento de eficiencia de coste de maná
+1195|{0}% de aumento de eficiencia de maná de ataques durante un frasco de maná
+1196|{0}% de aumento de eficiencia de maná de habilidades de orden
+1197|{0}% de aumento de eficiencia de maná de marcas
+1198|{0}% de aumento de eficiencia de coste de maná con poco maná
+1199|{0}% de aumento de coste de maná de habilidades
+1200|{0}% de aumento de cargas de frasco de maná ganadas

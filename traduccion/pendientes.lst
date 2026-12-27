@@ -1,0 +1,2622 @@
+# Carrion Golem = # Chaos Golem:
+# Chaos Golem = # Stone Golem:
+# Stone Golem = # Carrion Golem:
+# bolts reloaded past 6 seconds
+# bolts reloaded past 8 seconds
+# different Ammo Types Shot past 10s
+# different Grenade Types Shot past 10s
+# of Active Arrows:
+# of Active Mist Ravens:
+# of Active Spectral Wolves:
+# of Bleeds on enemy (if not average):
+# of Blitz Charges (if not maximum):
+# of Blood Charges (if not maximum):
+# of Boss's Faces Broken:
+# of Brands attached to the enemy:
+# of Broken Armour (if not maximum):
+# of Casts currently waiting:
+# of Challenger Charges (if not maximum):
+# of Corpses Consumed Recently:
+# of Corrosion Stacks:
+# of Corrupted Blood stacks:
+# of Crab Barriers (if not maximum):
+# of Endurance Charges (if not maximum):
+# of Endurance Charges lost Recently:
+# of Enemies Killed Recently:
+# of Enemies Killed by Minions Recently:
+# of Enemies Killed by Totems Recently:
+# of Enemies affected:
+# of Ensnare Stacks:
+# of Faerie Fire Stacks:
+# of Fortification Stacks (if not maximum):
+# of Fragile Regrowth Stacks:
+# of Frenzy Charges (if not maximum):
+# of Ghost Shrouds (if not maximum):
+# of Grasping Vines affecting enemy:
+# of Hazards triggered recently:
+# of Hits Suppressed Recently:
+# of Impales on enemy (if not maximum):
+# of Incision Stacks:
+# of Incisions consumed recently:
+# of Inspiration Charges (if not maximum):
+# of Intensity:
+# of Mines Detonated Recently:
+# of Mines per throw:
+# of Minions in your Presence:
+# of Nearby Allies:
+# of Nearby Bleeding Enemies:
+# of Nearby Corpses:
+# of Nearby Non-Golem Minions:
+# of Non-Instant Spells Cast Recently:
+# of Non-^xADAA47Shocked ^7Enemies ^xADAA47Shocked ^7 Recently:
+# of Overlapping Beams:
+# of Overlapping Pods:
+# of Overlapping Spikes:
+# of Poison on You:
+# of Poisons applied Recently:
+# of Poisons on enemy (if not average):
+# of Power Charges (if not maximum):
+# of Rampage Kills:
+# of Recently Applied Ailments:
+# of Rupture stacks?
+# of Scavenged Plating Stacks:
+# of Shotgunning Projectiles:
+# of Siphoning Charges (if not maximum):
+# of Skills Used Recently:
+# of Soul Eater Stacks:
+# of Spider's Web Stacks:
+# of Spiders:
+# of Spirit Charges:
+# of Summoned Minions (if not maximum):
+# of Summoned Totems (if not maximum):
+# of Tailwind Stacks:
+# of Traps Triggered Recently:
+# of Traps per throw:
+# of Trauma Stacks:
+# of Virulence Stacks:
+# of Warcries Used Recently:
+# of Whirlwind Stages:
+# of Wind Dancer Stacks:
+# of Withered Stacks on you:
+# of Withered Stacks:
+# of ^x7070FFMana ^7spent Recently:
+# of ^xADAA47Shocked ^7Enemies Killed Recently:
+# of ^xB97123Ignites ^7applied Recently:
+# of ^xB97123Ignites^7 on enemy (if not average):
+# of ^xE05030Life ^7spent Recently:
+# of ^xE05030Life ^7spent in past 8s:
+# of active Brands:
+# of linked Targets:
+# of nearby Enemies:
+# of nearby Rare or Unique Enemies:
+# of seconds Affected by a Warcry Buff:
+# of seconds since Inevitable Crit:
+# of times Skill has Chained:
+# of times Skill has Forked:
+# of times Skill has Pierced:
+# of times Stunned Recently:
+# of times you have been Hit Recently:
+#% of Curse Expired on enemy:
+% Wave of Conviction duration expired:
+% chance for second proj to hit:
+'Changing Stance' occurs by activating a Stance skill while it's toggled on
+10 units equals 1 metre\nPlayer and Minion Attacks incur an Accuracy penalty based on distance from the origin of the damage to the target,\nwith no penalty for targets within 2 metres and up to 90% less Accuracy for targets further than 12 metres away-
+100% Delirious
+20% Delirious
+40% Delirious
+60% Delirious
+80% Delirious
+A target is Isolated if none of its allies are within 6m of it.
+A target is immobilised if it cannot move, for example due to being Frozen, Pinned, Heavy Stunned, or Electrocuted.
+Absolution: Count skill damage once
+Accuracy
+Acolyte's Unravelling:
+Act 1 (0%)
+Act 2 (-10%)
+Act 3 (-20%)
+Act 4 (-30%)
+Act 5 (-40%)
+Act 6 (-50%)
+Added Max
+Aegis
+Affects the DPS of Perforate in Blood Stance.\nMaximum is limited by the number of Spikes of Perforate.
+Ailment calculation mode:
+Allies on your Fungal Ground gain +25% ^xD02090Chaos ^7Resistance.
+Also implies you've crit recently if the value is 3s or below
+Amount of ^xFF9922Rage ^7Sacrificed (if not maximum):
+Amount of stacks of ^x3F6DB3Hoarfrost ^7applied to the enemy.
+Amount of stacks of ^xADAA47Chill ^7applied to the enemy.
+Amount of stacks of ^xADAA47Shock ^7applied to the enemy.
+Amount of stacks of ^xB97123Scorch ^7applied to the enemy.
+Animate Weapon
+Arc:
+Arcane Cloak
+Arcane Cloak:
+Arcanist Brand
+Are you Bleeding?
+Are you Blinded?
+Are you Channelling Cyclone?
+Are you Channelling?
+Are you Elusive?
+Are you Focused?
+Are you Immune to Curses?
+Are you Insane?
+Are you Leeching ^x7070FFMana?
+Are you Leeching ^x88FFFFEnergy Shield?
+Are you Leeching ^xE05030Life?
+Are you Leeching?
+Are you Poisoned?
+Are you Sacrificing?
+Are you Sprinting?
+Are you Unbound?
+Are you ^x3F6DB3Brittle?
+Are you ^x3F6DB3Chilled?
+Are you ^x3F6DB3Frozen?
+Are you ^xADAA47Sapped?
+Are you ^xADAA47Shocked?
+Are you ^xB97123Burning?
+Are you ^xB97123Ignited?
+Are you ^xB97123Scorched?
+Are you always moving?
+Are you always on Full ^x7070FFMana?
+Are you always on Full ^x88FFFFEnergy Shield?
+Are you always on Full ^xE05030Life?
+Are you always on Low ^x7070FFMana?
+Are you always on Low ^x88FFFFEnergy Shield?
+Are you always on Low ^xE05030Life?
+Are you animating Lingering Blades?
+Are you in Demon Form?
+Are you in Her Embrace?
+Are you in a Bloodstorm?
+Are you in a Sandstorm?
+Are you in dodge roll?
+Are you missing ^xFFFF77Runic Ward?
+Are you on Caustic Ground?
+Are you on Consecrated Ground?
+Are you on Fungal Ground?
+Are you on ^x3F6DB3Chilled ^7Ground?
+Are you on ^xADAA47Shocked ^7Ground?
+Are you on ^xB97123Burning ^7Ground?
+Are you on ^xB97123Ignited ^7Ground?
+Are you on a Leyline?
+Are you on low ^xFFFF77Runic Ward?
+Are you out of Life Flask uses?
+Are you surrounded?
+Are your Minions always on Full ^xE05030Life?
+Area of Effect
+Armageddon Brand
+Armour calculation mode:
+Armour:
+Aspect of the Avian
+Aspect of the Avian:
+Aspect of the Cat
+Aspect of the Cat:
+Aspect of the Crab
+Aspect of the Crab:
+Aspect of the Spider
+Aspect of the Spider:
+Augyre rotating buff:
+Average
+Banner Skills:
+Banner Valour:
+Base
+Base Maximum ^xFF9922Rage ^7is 30, and inherently grants 1% More Attack Damage per 1 ^xFF9922Rage^7\nYou lose 5 ^xFF9922Rage ^7every second if you have not been Hit or gained ^xFF9922Rage ^7in the last 4 seconds.
+Blade Vortex blade count:
+Bladestorm:
+Bleed
+Bleeding deals an extra 100% damage while the target is moving, or if the Bleeding is Aggravated
+Block
+Block Chance
+Blocked a Hit from a Unique enemy in the past 10s?
+Blood Sacrament
+Blood Sacrament:
+Blood Stance
+Blood and Sand
+Boosted calc mode:
+Boss Skill Preset
+Boss's Face Broken refers to unique bosses defeated in the campaign that have a skull marker on the World Screen. Rare monster encounters with the skull marker do not count.
+Brand Skills:
+Burst
+Bypass CD?
+Carrion Golem:
+Cast on Frostbolt?
+Causes Damage with Arc Hits to be rolled twice, and the maximum roll used.
+Caustic Ground
+Chance To Ignore PDR Mode:
+Changed Stance in the last 1s?
+Changed Stance recently?
+Channeling for # seconds:
+Chaos
+Chaos Resist
+Charges:
+Chill ^7+ ^xADAA47Shock ^7+ ^xB97123Ignite
+Chill ^7Stacks
+Chilling
+Clash Support:
+Cold Resist
+Cold Skill used Recently:
+Cold Snap
+Cold Snap:
+Combo:
+Configure the radius of an enemy hitbox to calculate some area overlapping (shotgunning) effects.
+Conflux Buff:
+Consecrated Path of Endurance
+Consecrated Path of Endurance:
+Consumed 12 Steel Shards Recently?
+Consumed Freeze
+Consumed Ignite
+Consumed Shock
+Consumed a corpse Recently?
+Consumed a corpse in the past 2s?
+Consumed an Ailment?
+Controls how Defending with Double Armour is calculated:\n\tMinimum: never Defend with Double Armour\n\tAverage: Damage Reduction from Defending with Double Armour is proportional to chance\n\tMaximum: always Defend with Double Armour\nThis setting has no effect if you have 100% chance to Defend with Double Armour.
+Controls how ^xE05030Life ^7regeneration is calculated:\n\tMinimum: does not include burst regen\n\tAverage: includes burst regen, averaged based on uptime\n\tBurst: includes full burst regen
+Controls how ancestrally boosted attacks are calculated:\nAverage: Averages out Boost usage with cast time, attack speed and cooldown.\nMax Hit: Shows maximum hit for lining up all sources of ancestral boost.
+Controls how the base damage for applying Ailments is calculated:\n\tAverage: damage is based on the average application, including both crits and non-crits\n\tCrits Only: damage is based solely on Ailments inflicted with crits
+Controls how the chance on hit to ignore enemy physical damage reduction is calculated:\n\tMinimum: never ignores unless chance is at least 100%\n\tAverage: damage is based on the average application\n\tMax Effect: always ignores if you have any chance
+Controls how the cooldown for skills is calculated:\n\tBase: The cooldown is calculated with normal behavior.\n\tAverage: The cooldown is adjusted to reflect the average time between uses, factoring in effects such as a chance to not consume a cooldown.
+Controls which types of damage the EHP calculation uses:\n\tAverage: uses the Average of all typed damage types (except Damage Over Time and Untyped)\n\nIf a specific damage type is selected, that will be the only type used.
+Cooldown calculation mode:
+Corpse must be the same type as the monster you're fighting.\nThis also implies you have 'Consumed a corpse Recently'
+Corrupting Cry
+Corrupting Cry:
+Count Skill Reservation towards eHP?
+Covered in Ash applies the following to the enemy:\n\t20% increased ^xB97123Fire ^7Damage taken\n\t20% less Movement Speed
+Covered in Frost applies the following to the enemy:\n\t20% increased ^x3F6DB3Cold ^7Damage taken\n\t50% less Critical Strike Chance
+Crackling Lance
+Crit:
+Critical weakness stacks:
+Crits
+Crits Only
+Cruelty is a buff provided by Cruelty Support which grants\nup to 40% more damage over time to the skills it supports.
+Cruelty:
+Crushed enemies have 15% reduced Physical Damage Reduction.
+Culling Strike
+Current
+Current ^x7070FFMana^7 %:
+Current ^x88FFFFEnergy Shield^7 percentage:
+Currently Shapeshifted?
+Curse Duration Expired on enemy:
+Curse Expiration
+Curse Replacement
+Curse overlaps:
+Custom Modifiers
+Custom PvP Damage multiplier percent:
+Cyclone:
+Damage % (if not maximum):
+Damage Over Time
+Damage Taken
+Damage mitigated:
+Damage over Time
+Dark Pact
+Dark Pact:
+Dazed enemies take 50% more stun buildup for 8 seconds.
+Debilitated enemies deal 10% less damage.
+Defiance Banner
+Defiance:
+Delirious Effect:
+Delirium scales enemy 'less Damage Taken' as well as enemy 'increased Damage dealt'\nAt 100% effect:\nEnemies Deal 30% Increased Damage\nEnemies take 80% Less Damage
+Demon Form
+Demon Form:
+Demonflame Stacks
+Destructive Link
+Determines whether modifiers that depend on the highest damage type apply.
+Did you ^x3F6DB3Chill ^7yourself?
+Disable Emperor's Vigilance Bypass
+Disable Slashing Horror's Enrage:
+Distance to enemy:
+Do you always have ^x88FFFFEnergy Shield?
+Do you have Adrenaline?
+Do you have Alchemist's Genius?
+Do you have Arcane Surge?
+Do you have Avatar Of Fire?
+Do you have Chaotic Might?
+Do you have Convergence?
+Do you have Divinity?
+Do you have Everlasting Sacrifice?
+Do you have Fanaticism?
+Do you have Iron Reflexes?
+Do you have Lifetap?
+Do you have Manastorm's Buff?
+Do you have Onslaught?
+Do you have Phasing?
+Do you have Quicksand Hourglass?
+Do you have Soul Gain Prevention?
+Do you have Unholy Might?
+Do you have Vaal Arc's Lucky Buff?
+Do you have a Charm active?
+Do you have a Flask active?
+Do you have a Totem summoned?
+Do you have no ^xFFFF77Runic Ward?
+Do you use Blitz Charges?
+Do you use Challenger Charges?
+Do you use Endurance Charges?
+Do you use Frenzy Charges?
+Do you use Ghost Shrouds?
+Do you use Power Charges?
+Do you use Siphoning Charges?
+Do you wait for Max Seals?
+Do your Minions use Endur. Charges?
+Do your Minions use Frenzy Charges?
+Do your Minions use Power Charges?
+Do your hits always Heavy Stun?
+Do your hits always Stun?
+Do your minions have Chaotic Might?
+Do your minions have Onslaught?
+Do your minions have Unholy Might?
+Dodge
+Dodge Chance
+Does enemy have Open Weakness?
+Does the Enemy have a higher percentage of ^xE05030Life ^7remaining than the player
+Does the enemy have ^x88FFFFEnergy Shield^7?
+Don't disable items
+Doom Blast
+Doom Blast Trigger Source:
+Doom Blast:
+Doom on Hex:
+Drain Ailments
+Drain Ailments:
+Dread Banner
+EHP calc unlucky:
+ES ^7Recharge started past 2 seconds?
+Each Faerie Fire Debuff causes Hits against the affected target to Gain 2% of damage as Extra Damage of a random Element.\nThe Debuff lasts 8 seconds, and up to 10 can be applied to each target.
+Each stack of Corrosion applies -5000 to total Armour and -1000 to total ^x33FF77Evasion Rating ^7to the enemy.\nCorrosion lasts 4 seconds and refreshes the duration of existing Corrosion stacks\nCorrosion has no stack limit
+Each stack of critical weakness applies +0.5% to critical strike chance against the affected target
+Effect of Blind
+Effect of Blind (if not maximum):
+Effect of Elusive
+Effect of Elusive (if not average):
+Effect of ^x3F6DB3Brittle:
+Effect of ^x3F6DB3Chill:
+Effect of ^xADAA47Sap:
+Effect of ^xADAA47Shock^7 (if not maximum):
+Effect of ^xB97123Scorched:
+Effective DPS
+Eldritch Empowerment:
+Elemental Conflux
+Elemental Conflux Element:
+Elemental Discharge
+Elemental Discharge:
+Elemental Overload
+Elemental Resistance penalty:
+Embrace Madness
+Embrace Madness:
+Enable Anger Aura:
+Enable Hatred Aura:
+Enable Holy Relic's Boon Aura:
+Enable Summoned Ursa's Rallying Cry:
+Enable Wrath Aura:
+Enable any buff skills that your Companions have.
+Enable any buff skills that your spectres have.
+Enable any curse skills that your Companions have.
+Enable any curse skills that your spectres have.
+Enable buffs:
+Enable curses:
+Enables additional damage given to Lingering Blades\nThe exact weapon is unknown but should be similar to Glass Shank
+Endgame (-60%)
+Endurance
+Enemies are Pacified after 60% of Pacify's duration has expired
+Enemies on Profane Ground receive the following modifiers:\n\t10% increased Effect of Curses\n\t100% increased chance to be Critically Hit
+Enemies on your Fungal Ground have -10% to all Resistances.
+Enemy Base Armour:
+Enemy Base ^x33FF77Evasion:
+Enemy Block
+Enemy Block Chance:
+Enemy Corpse ^xE05030Life:
+Enemy Damage
+Enemy Damage Type:
+Enemy Level:
+Enemy Max Resistance is always 75%
+Enemy Maximum resistance is increased by the resistance configurations \nThis locks it at the default value
+Enemy Open Weakness Presence?
+Enemy Phys. Damage Reduction:
+Enemy Skill Physical Damage:
+Enemy Skill Physical Overwhelm:
+Enemy Skill Roll Range %:
+Enemy Skill ^x3F6DB3Cold Damage:
+Enemy Skill ^x3F6DB3Cold Pen:
+Enemy Skill ^xADAA47Lightning Damage:
+Enemy Skill ^xADAA47Lightning Pen:
+Enemy Skill ^xB97123Fire Damage:
+Enemy Skill ^xB97123Fire Pen:
+Enemy Skill ^xD02090Chaos Damage:
+Enemy Stats
+Enemy ^x3F6DB3Cold Resistance:
+Enemy ^xADAA47Lightning Resistance:
+Enemy ^xB97123Fire Resistance:
+Enemy ^xD02090Chaos Resistance:
+Enemy ^xE05030Life ^7% higher than Player?
+Enemy affected by Hazard recently?
+Enemy critical strike chance:
+Enemy critical strike multiplier:
+Enemy entered Presence Recently?
+Enemy exited Presence Recently?
+Enemy has Parry Debuff
+Enemy has entered your Presence recently
+Enemy has exited your Presence recently
+Enemy hit you with ^x3F6DB3Cold Damage^7?
+Enemy hit you with ^xADAA47Light. Damage^7?
+Enemy hit you with ^xB97123Fire Damage^7?
+Enemy in Your Presence Duration
+Enemy radius:
+Enemy size preset:
+Enemy was Hit by ^x3F6DB3Cold ^7Damage?
+Enemy was Hit by ^xADAA47Light. ^7Damage?
+Enemy was Hit by ^xB97123Fire ^7Damage?
+Energy Shield ^7Recharge started Recently?
+Ensnaring Arrow
+Evasion:
+Explosive Trap
+Eye of Winter
+Eye of Winter gained ^x3F6DB3Cold^7 Damage:
+Eye of Winter gained ^xADAA47Lightning^7 Damage:
+Eye of Winter gained ^xB97123Fire^7 Damage:
+Eye of Winter has passed over ^x3F6DB3Cold^7 Ground Effect or Orb.
+Eye of Winter has passed over ^xADAA47Lightning^7 Ground Effect or Orb.
+Eye of Winter has passed over ^xB97123Fire^7 Ground Effect or Orb.
+Eye of Winter:
+Final (all hits use final)
+Final only
+Fire Resist
+Fire Skill used Recently:
+Flame Link
+Flame Wall
+Flame Wall:
+Flasks
+Flesh and Stone
+Flicker Strike
+Flicker Strike:
+For Effective DPS
+Frenzy
+Fresh Clip I
+Fresh Clip II
+Fresh Meat
+Fresh Meat:
+Frost Shield
+Frost Shield:
+Gained a Frenzy Charge Recently?
+Gained a Power Charge Recently?
+Gamblesprint Movement Speed
+General
+Generic Brand:
+Glorious Madness Stacks
+Greater Harbinger of Time Slipstream buff grants:\n10% increased Action Speed\nBuff affects the player and allies\nBuff has a base duration of 8s with a 10s Cooldown
+Greater Harbinger of Time:
+Guard
+Harbinger of Time Slipstream buff grants:\n10% increased Action Speed\nBuff affects the player, allies and enemies in a small radius\nBuff has a base duration of 8s with a 20s Cooldown
+Harbinger of Time:
+Has Ravenous consumed a corpse?
+Has a Minion Died Recently?
+Have you Active Blocked Recently?
+Have you Attacked Recently?
+Have you Blocked Recently?
+Have you Blocked a Spell Recently?
+Have you Blocked an Attack Recently?
+Have you Cast a Spell Recently?
+Have you Cast a Spell in the last second?
+Have you Crit Recently?
+Have you Crit in the past 8s?
+Have you Cursed an enemy Recently?
+Have you Detonated a Mine Recently
+Have you Dodge Rolled Recently?
+Have you Hit Recently with Your Weapon?
+Have you Hit Recently?
+Have you Hit with a Proj. Att. Recently?
+Have you Hit with a Spell Recently?
+Have you Killed Recently?
+Have you Killed in the last 3 Seconds?
+Have you Linked recently?
+Have you Melee Hit Recently?
+Have you Parried Recently?
+Have you Pinned an enemy Recently?
+Have you Reloaded Recently?
+Have you Stunned an enemy Recently?
+Have you Summoned a Totem Recently?
+Have you Suppressed Recently?
+Have you Triggered a Trap Recently?
+Have you Triggered a skill Recently?
+Have you ^x3F6DB3Chilled ^7an enemy Recently?
+Have you ^x3F6DB3Frozen ^7an enemy Recently?
+Have you ^x3F6DB3Shattered ^7an enemy Recently?
+Have you ^xADAA47Shocked ^7an enemy Recently?
+Have you ^xB97123Ignited ^7an enemy Recently?
+Have you been Crit Recently?
+Have you been Hit Recently?
+Have you been Hit by an Attack Recently?
+Have you been Stunned Recently?
+Have you been hit by ^x3F6DB3Cold ^7Recently?
+Have you been hit by ^xADAA47Light. ^7Recently?
+Have you been hit by ^xB97123Fire ^7Recently?
+Have you cast Dash Recently?
+Have you dealt a Non-Crit Recently?
+Have you stopped taking DoT recently?
+Have you taken Spell Damage Recently?
+Have you taken a Savage Hit Recently?
+Have you thrown a Trap or Mine Recently?
+Have you used a Brand Skill recently?
+Have you used a Mark Recently?
+Have you used a Minion Skill Recently?
+Have you used a Movement Skill Recently?
+Have you used a Skill Recently?
+Have you used a Travel Skill Recently?
+Have you used a Vaal Skill Recently?
+Have you used a Warcry Recently?
+Have you used a ^x3F6DB3Cold ^7Skill Recently?
+Have you used a ^xB97123Fire ^7Skill Recently?
+Have your Herald Skills Crit Recently?
+Have your Minions Killed Recently?
+Have your Minions been created Recently?
+Have your Skills Crit Recently?
+Have your Totems Hit Recently?
+Have your Totems Hit with a Spell Recently?
+Have your Totems Killed Recently?
+Heartstopper Mode:
+Herald of Agony
+Herald of Agony:
+Herald of Ash
+Herald of Ash's base ^xB97123Burning ^7damage is equal to 25% of Overkill damage.
+Herald of Ash:
+Hex:
+Hexblast Replacement
+Highest damage type Override:
+Hit
+Hits against Critically Weak enemies have up to +10% Critical Strike Chance.\nThis option will also allow you to input the effect of Critical Weakness.
+Hits against ^x3F6DB3Brittle ^7enemies have up to +6% Critical Strike Chance.\nThis option will also allow you to input the effect of ^x3F6DB3Brittle.
+Hoarfrost ^7Stacks
+How many spells cast in the last 8 seconds?
+Huge
+Ice Nova of Frostbolts
+Ice Nova:
+If you have a guaranteed source of Blind, the strongest one will apply.
+If you have a guaranteed source of Elusive, the strongest one will apply. \nYou can change this to see various buff values
+If you have a guaranteed source of ^xADAA47Sap^7,\nthe strongest one will apply instead unless this option would apply a stronger ^xADAA47Sap.
+If you have a guaranteed source of ^xADAA47Shock^7,\nthe strongest one will apply instead unless this option would apply a stronger ^xADAA47Shock.
+Ignite
+Igniting
+Ignore Jewel Limits
+Ignore Skill Hit Damage?
+Ignore the effects of things which disable items, like Bringer of Rain
+Ignore the limits on jewels
+Ignores values outside the 0-100 range, defaults to 100% if not specified. \nA more realistic value would be to match your Arcane Cloak spend %.
+Impale
+Impaled an enemy recently?
+In Combat
+In addition to allowing 'against Blinded Enemies' modifiers to apply,\n Blind applies the following effects.\n -20% Less Accuracy \n -20% Less ^x33FF77Evasion
+In addition to allowing 'against Maimed Enemies' modifiers to apply,\n Maim applies the following effects.\n -30% Reduced Movement Speed \n -15% Reduced ^x33FF77Evasion
+In addition to allowing any 'against ^xADAA47Shocked ^7Enemies' modifiers to apply,\nthis will allow you to input the effect of the ^xADAA47Shock ^7applied to the enemy.
+In addition to allowing any 'while Elusive' modifiers to apply,\nthis will enable the Elusive buff itself:\n\t15% Chance to Avoid all Damage from Hits\n\t30% increased Movement Speed\nThe effect of Elusive decays over time.
+In addition to allowing any 'while on Consecrated Ground' modifiers to apply,\nConsecrated Ground grants 5% ^xE05030Life ^7Regeneration to players and allies.
+In addition to allowing any 'while you have Arcane Surge' modifiers to apply,\nthis will enable the Arcane Surge buff itself. (Grants 15% increased Cast Speed and 20% more Mana Regeneration rate)
+In addition to allowing any 'while you have Onslaught' modifiers to apply,\nthis will enable the Onslaught buff itself. (Grants 20% increased Attack, Cast, and Movement Speed)
+In addition to allowing any 'while your minions have Onslaught' modifiers to apply,\nthis will enable the Onslaught buff itself. (Grants 20% increased Attack, Cast, and Movement Speed)
+Incision Support:
+Incision applies 10% chance to Bleed the enemy, up to 10 stacks.
+Include in ^x7070FFMana ^7spent Recently?
+Incubating
+Inexorable Critical I
+Inexorable Critical II
+Inexorable Critical Support:
+Infecting
+Infused Channelling
+Infusion consumed recently?
+Infusion:
+Initial effect
+Intensify:
+Intimidate is a Debuff that inflicts 10% increased damage taken and 10% reduced damage dealt.
+Into the Breach
+Into the Breach:
+Intuitive Link
+Is Avian's Flight active?
+Is Avian's Might active?
+Is Banner Planted?
+Is Bastion of Hope active?
+Is Cat's Agility active?
+Is Cat's Stealth active?
+Is Champion's Intimidate active?
+Is Embrace Madness active?
+Is Fresh Meat active?
+Is Infusion active?
+Is Magmatic Strikes active?
+Is Pendulum of Destruction active?
+Is Physical Aegis depleted?
+Is Slipstream active?:
+Is a Companion in your Presence?
+Is enemy Armour Broken?
+Is the Bleed Aggravated?
+Is the enemy Bleeding?
+Is the enemy Blinded?
+Is the enemy Critically Weak
+Is the enemy Crushed?
+Is the enemy Cursed?
+Is the enemy Dazed?
+Is the enemy Debilitated?
+Is the enemy Exposed to ^x3F6DB3Cold?
+Is the enemy Exposed to ^xADAA47Lightning?
+Is the enemy Exposed to ^xB97123Fire?
+Is the enemy Heavy Stunned?
+Is the enemy Hindered?
+Is the enemy Immobilised?
+Is the enemy Intimidated?
+Is the enemy Isolated?
+Is the enemy Maimed?
+Is the enemy Moving?
+Is the enemy Pacified?
+Is the enemy Pinned?
+Is the enemy Poisoned?
+Is the enemy Rare?
+Is the enemy Stunned?
+Is the enemy Taunted?
+Is the enemy Unnerved?
+Is the enemy ^x3F6DB3Brittle?
+Is the enemy ^x3F6DB3Chilled ^7by your Hits?
+Is the enemy ^x3F6DB3Chilled?
+Is the enemy ^x3F6DB3Frozen?
+Is the enemy ^xADAA47Electrocuted?
+Is the enemy ^xADAA47Sapped?
+Is the enemy ^xADAA47Shocked?
+Is the enemy ^xB97123Burning?
+Is the enemy ^xB97123Ignited?
+Is the enemy ^xB97123Scorched?
+Is the enemy a Boss?
+Is the enemy at Close Range?
+Is the enemy covered in Ash?
+Is the enemy covered in Frost?
+Is the enemy in RF or Scorching Ray:
+Is the enemy in a ^x3F6DB3Chilling ^7area?
+Is the enemy in the Frost Shield area?
+Is the enemy in your Link beams?
+Is the enemy marked with Signal Prey?
+Is the enemy near you Linked target?
+Is the enemy near you?
+Is the enemy on Consecrated Ground?
+Is the enemy on Full ^xE05030Life?
+Is the enemy on Fungal Ground?
+Is the enemy on Low ^xE05030Life?
+Is the enemy on Profane Ground?
+Is the enemy on ^x3F6DB3Chilled ^7Ground?
+Is the enemy on ^xADAA47Brittle ^7Ground?
+Is the enemy on ^xADAA47Sapped ^7Ground?
+Is the enemy on ^xADAA47Shocked ^7Ground?
+Is the enemy on ^xB97123Scorched ^7Ground?
+Is the skill Empowered?
+Killed a Rare or Unique enemy Recently?
+Killed a ^xADAA47Shocked ^7enemy in the last 3 Seconds?
+Killed a poisoned enemy in the last 2 Seconds?
+Killed a taunted enemy recently?
+Killed enemy affected by your DoT Recently?
+Lancing Steel
+Last 25% of attached duration?
+Last 50% of attached duration?
+Leylines:
+Life ^7regen calculation mode:
+Life:
+Lightning Infused?
+Lightning Resist
+Lightning Skill used Recently:
+Lightning Spire Trap
+Link Skills
+Link Skills:
+Linked To Minion?
+Lost a Non-Vaal Guard Skill buff recently?
+Lost an Endurance Charge in the past 8s?
+Manabond:
+Max Effect
+Max Hit
+Maximum Rage
+Maximum effect
+Maximum is limited by the number of Projectiles.
+Maximum is limited by the number of Projectiles., default of 1, if Arrow nova then default of maximum projectiles
+Meat Shield
+Meat Shield:
+Melee
+Minimum
+Minion Skill
+Minion ^xFF9922Rage:
+Minion is Leeching ^x88FFFFEnergy Shield?
+Minion is always on Full ^x88FFFFEnergy Shield?
+Missing Unreserved ^x7070FFMana^7 %:
+Modifiers
+Molten Shell
+Molten Shell reflects damage to the enemy,\nbased on the amount of damage it has mitigated.
+Molten Shell:
+Momentum:
+Moved 2m during Skill use?
+Movement Speed
+Multi-part area skills:
+No
+No summoned Totems in the past 2 seconds?
+Nothing^7
+Number of Purple Flames of Chayula collected (max 10).
+Number of different Ammunition types used in tha past 10s
+Number of different Grenade types used in tha past 10s
+Number of recently applied ailments
+Number of seconds the enemy has been in your presence.
+Number of times you've Blocked in the past 10s
+Offerings created by culling enemies gain 1% increased effect per Power.\nUnique enemies always have 20 Power.
+Only non-instant spells you cast count
+Only the number of different spells you cast count
+Overkill damage:
+Override
+Override number of bolts reloaded in the past 6 seconds.\nUsed to calculate damage bonus from Fresh Clip I support.\nAssumes calculated average if no value is specified.
+Override number of bolts reloaded in the past 8 seconds.\nUsed to calculate damage bonus from Fresh Clip II support.\nAssumes calculated average if no value is specified.
+Override to the percent chance for the secondary projectiles to hit, default of 60% or 80% with helm enchant. (20% per secondary projectile)
+Overrides the automatically calculated total Life of your damageable Companions\nthat can be taken before yours (e.g. Starkonja's Head, Loyalty)
+Overrides the automatically calculated total Life of your damageable Spectres that can be taken before yours
+Parry:
+Penance Brand
+Perforate of Duality
+Perforate:
+Physical
+Physical Aegis
+Physical Aegis:
+Pinned enemies cannot move and cannot evade 4 seconds.\n They are also Light Stunned when they become pinned.
+Plague Bearer
+Plague Bearer:
+Players need a minimum of 2 ^xE05030Life ^7to enter Demon Form, so you cannot use it with Chaos Inoculation
+Poison
+Power
+Power determines how strong your Warcry buffs will be, and is based on the total strength of nearby enemies.\nPower is assumed to be 20 if your target is a Boss, but you can override it here if necessary.\n\tEach Normal enemy grants 1 Power\n\tEach Magic enemy grants 2 Power\n\tEach Rare enemy grants 10 Power\n\tEach Unique enemy grants 20 Power
+Power of Culled Enemy?
+Predator:
+Pride Aura Effect:
+Pride:
+Projectile
+Projectile Spell
+Projectile Travelled through?
+Protective Link
+Purple Flames collected:
+PvP Tvalue override (ms):
+Quest Rewards
+Rage Vortex
+Rage Vortex:
+Rage:
+Raise Spectre
+Raise Spectre:
+Raise Spiders
+Raise Spiders:
+Raise Zombie
+Raise Zombie:
+Rallying Cry
+Rampage grants the following, up to 1000 stacks:\n\t1% increased Movement Speed per 20 Rampage\n\t2% increased Damage per 20 Rampage\nYou lose Rampage if you do not get a Kill within 5 seconds.
+Random element mode:
+Reaper Consumed recently?
+Repeat Mode:
+Reserved
+Reserved Darkness
+Reserved Darkness:
+Resolute Technique
+Resource gain calculation mode:
+Righteous Fire
+Rising Tempest
+Rising Tempest:
+Runic Ward
+Rupture applies more bleed damage and faster bleeds for 3 seconds, up to 3 stacks
+Ruthless Support Mode:
+Sacrifice 5% ^x88FFFFEnergy Shield^7 when you cast a Spell to give that Spell 30% more Damage.
+Sand Stance
+Sanguimancer Demon not on Low Life:
+Sapped ^7enemies deal less damage, up to 20%.
+Scavenged Plating
+Scavenged Plating:
+Scorch ^7Stacks
+Scorched ^7enemies have lowered elemental resistances, up to -30%.\nThis option will also allow you to input the effect of ^xB97123Scorched.
+Scorching Ray
+Scorching Ray Totem stage count:
+Seconds building Stoicism:
+Seconds of chill on enemy?
+Seconds of freeze on enemy?
+Seismic Trap
+Set
+Sets the EHP calc to not apply gain on block and suppress effects
+Sets the Minion's current Rage.\nRage is capped at Minion's Maximum Rage.
+Sets the blade count for Blade Vortex skills used by spectres.\nDefault is 1; maximum is 5.
+Sets the maximum ^xE05030Life ^7of the Skeleton that is being targeted.
+Sets the maximum ^xE05030life ^7of the target corpse for Detonate Dead and similar skills.\nFor reference, a level 70 monster has
+Sets the number of active Spectral Wolves.\nThe maximum number of Spectral Wolves is 10.
+Sets the number of active Spiraling Conspiracy.\nThe maximum number of Spiraling Conspiracy is 30.
+Sets the number of enemies affected by Siphoning Trap.
+Sets the total Resonance Count.
+Shapeshifted to animal recently?
+Shapeshifted to human recently?
+Shattering Steel of Ammunition
+Shock ^7Stacks
+Shocking
+Shrapnel Ballista
+Shrapnel Ballista of Steel
+Shrapnel Ballista:
+Sigil of Power
+Sigil of Power:
+Siphoning Trap
+Siphoning Trap:
+Skeleton ^xE05030Life:
+Skill Hit Damage
+Skill Options
+Skill is targeting the Branded enemy
+Skills can be temporarily Empowered by certain buff skills.
+Some Skills, Items, Support Gems and other effects can Break Armour, which lowers a target's Armour by a specified amount.\nIf this brings the target's Armour value to 0, their Armour is Fully Broken for 12 seconds.
+Some skills and effects require a certain Combo count to use.\nCombo is built by successfully Striking Enemies.
+Soul Eater grants the following, up to a base of 45 stacks:\n\t5% increased Attack Speed\n\t5% increased Cast Speed\n\t1% increased character size per stack.
+Soul Link
+Source
+Source rate for Intuitive Link
+Spawned a corpse Recently?
+Spear older than 0.5s?
+Spearfield:
+Spectral Wolf:
+Spell
+Spell Block Chance
+Spell Dodge Chance
+Spell Suppression
+Spell Suppression Chance
+Spiraling Conspiracy
+Spiraling Conspiracy:
+Spirit
+Split
+Splitting Steel of Ammunition
+Stages
+Stance Skills:
+Stance:
+Standard Boss
+State:
+Steel Shards consumed:
+Steel Skills:
+Steel Wards are gained from using Shattering Steel of Ammunition with at least 2 Steel Shards.\nYou can have up to 6 Steel Wards, and each grants +8% chance to Block Projectile Attack Damage.
+Steel Wards:
+Stoicism I
+Stoicism II
+Stoicism:
+Storm Brand
+Storm Rain
+Storm Rain of the Conduit
+Storm Rain of the Conduit:
+Storm Rain:
+Stunned while Casting Recently?
+Summon Carrion Golem
+Summon Chaos Golem
+Summon Companion:
+Summon Elemental Relic
+Summon Elemental Relic:
+Summon Greater Harbinger of Time
+Summon Harbinger of Time
+Summon Holy Relic
+Summon Holy Relic:
+Summon Lightning Golem
+Summon Lightning Golem:
+Summon Reaper
+Summon Reaper:
+Summon Spectral Wolf
+Summon Stone Golem
+Summoned Golem in past 10 Seconds?
+Summoned Golem in past 8 Seconds?
+Summoned Spectre in past 8 Seconds?
+Summoned Zombie in past 8 Seconds?
+Support Gems
+Tailwind grants the following, up to a base of 10 stacks:\n\t1% increased movement speed\n\t3% increased Skill Speed\n\t15% increased Evasion Rating
+Taken ^xB97123Fire ^7Damage from enemy Hit Recently?
+Taunted an enemy Recently?
+The Parry debuff grants:\n\tEnemies take 50% more Attack Damage
+The amount of valour consumed for the placed banner
+The enemy will automatically be considered to be Cursed if you have at least one curse enabled,\nbut you can use this option to force it if necessary.
+The enemy will automatically be considered to be Unique if they are a Boss.\nUsed to set base Culling Strike Threshold.
+The percentage of the roll range the enemy hits for \n eg at 100% the enemy deals its maximum damage
+The total life of your Totems (excluding Vaal Rejuvenation Totem) that can be taken before yours (used by totem mastery)
+The total life of your Vaal Rejuvenation Totems that can be taken before yours
+Thirst for Blood
+Thirst for Blood:
+This also implies that the enemy is ^x3F6DB3Chilled.
+This also implies that the enemy is ^xADAA47Brittle.
+This also implies that the enemy is ^xADAA47Sapped.
+This also implies that the enemy is ^xADAA47Shocked.
+This also implies that the enemy is ^xB97123Burning.
+This also implies that the enemy is ^xB97123Scorched.
+This also implies that the enemy is stunned.
+This also implies that you Totems have Hit Recently.
+This also implies that you are Poisoned.
+This also implies that you are ^x3F6DB3Chilled.
+This also implies that you are ^xADAA47Shocked.
+This also implies that you are ^xB97123Burning.
+This also implies that you are ^xB97123Ignited.
+This also implies that you are channelling
+This also implies that you have Blocked Recently.
+This also implies that you have Hit Recently.
+This also implies that you have Killed Recently.
+This also implies that you have Suppressed Recently.
+This also implies that you have a Totem summoned.\nThis will affect all 'per Summoned Totem' modifiers, even for non-Totem skills.
+This also implies that you have been Hit Recently.
+This also implies that you have killed and taunted recently.
+This also implies that you have used a Skill Recently.
+This also implies that you have used a Skill Recently.\nYou will automatically be considered to have Attacked Recently if your main skill is an attack,\nbut you can use this option to force it if necessary.
+This also implies that you have used a Skill Recently.\nYou will automatically be considered to have Cast a Spell Recently if your main skill is a spell,\nbut you can use this option to force it if necessary.
+This also implies that you have used a Skill Recently.\nYou will automatically be considered to have used a Minion skill Recently if your main skill is a Minion skill,\nbut you can use this option to force it if necessary.
+This also implies that you have used a Skill Recently.\nYou will automatically be considered to have used a Movement skill Recently if your main skill is a movement skill,\nbut you can use this option to force it if necessary.
+This also implies that you have used a Skill Recently.\nYou will automatically be considered to have used a Vaal skill Recently if your main skill is a Vaal skill,\nbut you can use this option to force it if necessary.
+This also implies that you have used a Skill Recently..
+This also implies that your Minions have Killed Recently.
+This also implies that your Skills have Crit Recently.
+This also implies that your Totems have Killed Recently.
+This also implies you have 'Consumed a corpse Recently'
+This applies -20% ^x3F6DB3Cold Resistance ^7to the enemy.
+This applies -20% ^xADAA47Lightning Resistance ^7to the enemy.
+This applies -20% ^xB97123Fire Resistance ^7to the enemy.
+This effect will only be applied while you can inflict ^x3F6DB3Brittle.
+This effect will only be applied while you can inflict ^xB97123Scorched.
+This is automatically enabled if you have a charm active,\nbut you can use this option to force it if necessary.
+This is automatically enabled if you have a flask active,\nbut you can use this option to force it if necessary.
+This multiplies the damage of a given skill in pvp, for instance any with damage multiplier specific to pvp (from skill or support or item like sire of shards)
+This option enables Manastorm's ^xADAA47Lightning ^7Damage Buff.\n(When you cast a Spell, Sacrifice all ^x7070FFMana ^7to gain Added Maximum ^xADAA47Lightning ^7Damage\nequal to 50% of Sacrificed ^x7070FFMana ^7for 4 seconds)
+This option enables the Everlasting Sacrifice buff that grants +5% to all maximum resists.
+This option is specific to Arborix.
+This option is specific to Augyre.
+This option is specific to Oni-Goroshi.
+This option is specific to Vulconus.
+This option prevents EE from being reset by the hit damage of your main skill.
+This option sets the Movement Speed from Gamblesprint boots.
+This option sets whether an enemy is between you and your linked target.
+This option sets whether or not the enemy has hit you with ^x3F6DB3Cold Damage^7 in the last 4 seconds.
+This option sets whether or not the enemy has hit you with ^xADAA47Lightning Damage^7 in the last 4 seconds.
+This option sets whether or not the enemy has hit you with ^xB97123Fire Damage^7 in the last 4 seconds.
+This overrides the default damage amount used to estimate your damage reduction from armour.\nThe default is 1.5 times the enemy's base damage, which is the same value\nused in-game to calculate the estimate shown on the character sheet.
+This overrides the default enemy level used to estimate your hit, ^x33FF77evade ^7chance, and damage reduction.\n\nThe maximum level for normal enemies and all bosses is 85.\n\nThe default level of normal enemies and bosses scales with player level unless manually set.\n\nThe default and minimum level for pinnacle bosses and uber pinnacle bosses is 82.
+This will enable the Adrenaline buff, which grants:\n\t100% increased Damage\n\t25% increased Attack, Cast and Movement Speed\n\t10% additional Physical Damage Reduction
+This will enable the Alchemist's Genius buff:\n20% increased Flask Charges gained\n10% increased effect of Flasks
+This will enable the Chaotic Might buff on your minions.\n(Grants 30% of Physical Damage as Extra ^xD02090Chaos ^7Damage)
+This will enable the Chaotic Might buff.\n(Grants 30% of Physical Damage as Extra ^xD02090Chaos ^7Damage)
+This will enable the Divinity buff, which grants:\n\t50% more Elemental Damage\n\t20% less Elemental Damage taken
+This will enable the Fanaticism buff itself. (Grants 75% more cast speed, reduced skill cost, and increased area of effect)
+This will enable the Unholy Might buff on your minions.\n\n(Grants 30% of All Damage as extra ^xD02090Chaos ^7Damage)
+This will enable the Unholy Might buff.\n(Grants 30% of All Damage as extra ^xD02090Chaos ^7Damage)
+This will override the number of Mines per throw
+This will override the number of Traps per throw
+Time spent stationary
+Tornado Shot
+Tornado Shot:
+Total
+Total Companion Life override:
+Total Resonance Count:
+Total Spectre Life override:
+Total Totem Life:
+Total Vaal Rejuvenation Totem Life:
+Total life pool of Sentinel of Radiance
+Totem Life
+Toxic Rain
+Toxic Rain:
+Trauma:
+Trinity:
+Tvalue in milliseconds. This overrides the Tvalue of a given skill, for instance any with fixed Tvalues, or modified Tvalues
+Twister gained ^x3F6DB3Cold^7 Element:
+Twister gained ^xADAA47Lightning^7 Element:
+Twister gained ^xB97123Fire^7 Element:
+Twister has passed over ^x3F6DB3Cold^7 Ground or consumed a ^x3F6DB3Cold^7 Whirlwind.
+Twister has passed over ^xADAA47Lightning^7 Ground or consumed a ^xADAA47Lightning^7 Whirlwind.
+Twister has passed over ^xB97123Fire^7 Ground or consumed a ^xB97123Fire^7 Whirlwind.
+Twister:
+Type
+Type:
+Uber Pinnacle Boss
+Unbound Avatar
+Unbound Avatar:
+Unhinge:
+Unlucky
+Unnerved enemies take 10% increased Spell Damage.
+Unravelling Bolt
+Unravelling Flame
+Unravelling Frost
+Unreserved
+Untyped
+Unwilling Offering:
+Use this field to set a custom Armour Break value.\nIf left empty or set to 0, Fully Broken Armour will be assumed.\nArmour cannot be broken below 0 unless stated otherwise.\nIf so, Armour can be broken up to the inverse of its original value.
+Use this option to disable the skill reservation factoring into eHP calculations
+Use this to override the count if you do not have all your minions summoned
+Used a Warcry in the past 8 seconds?
+Used in calculations for ^xAF6025Silks of Veneration^7 and ^xAF6025The Mutable Star^7.\nOverflowed ^x88FFFFEnergy Shield^7 is allowed, up to 150%.
+Vaal Molten Shell
+Vaal Molten Shell reflects damage to the enemy,\nbased on the amount of damage it has mitigated in the last second.
+Vaal Molten Shell:
+Vaal Rejuvenation Totem
+Value
+Vampiric Link
+Very Unlucky
+Vigilant Strike
+Vigilant Strike:
+Vixen's Curse
+Voltaxic Burst
+Voltaxic Burst:
+Vortex of Projection
+Vortex:
+War Banner
+Warcry Power:
+Warcry Skills
+Warcry Skills:
+When In Combat
+When enabled, the mana spent by Arcane Cloak used at full mana \nwill be added to the value provided in # of ^x7070FFMana ^7spent Recently.
+While affected by Unravelling, your ^xD02090Chaos^7 Damage randomly either also contributes to ^x3F6DB3Freeze^7 buildup,\n^xB97123Ignite^7 chance and magnitude, or ^xADAA47Shock^7 chance - changing which it contributes to every two seconds.
+While ensnared, enemies take increased Projectile Damage from Attack Hits\nEnsnared enemies always count as moving, and have less movement speed while trying to break the snare.
+Whirling Slash
+Whirlwind Buffs:
+Whirlwind Lance
+Whirlwind Stages:
+Whirlwind gained ^x3F6DB3Cold^7 Element:
+Whirlwind gained ^xADAA47Lightning^7 Element:
+Whirlwind gained ^xB97123Fire^7 Element:
+Whirlwind has passed over ^x3F6DB3Cold^7 Ground.
+Whirlwind has passed over ^xADAA47Lightning^7 Ground.
+Whirlwind has passed over ^xB97123Fire^7 Ground.
+Wind Dancer
+Wind Dancer:
+Wintertide Brand
+Withered applies 5% increased ^xD02090Chaos ^7Damage Taken to the enemy, up to 10 stacks.
+Withered applies 5% increased ^xD02090Chaos ^7Damage Taken to the self, up to 10 stacks.
+You are surrounded if there are at least 5 Enemies within 3 metres of you
+You have 1% less damage taken from hits per stack of fortification:\nHas a default cap of 20 stacks.
+You will automatically be considered to be Channeling if your main skill is a channelled skill,\nbut you can use this option to force it if necessary.
+You will automatically be considered to be Leeching if you have '^xE05030Life ^7Leech effects are not removed at Full ^xE05030Life^7',\nbut you can use this option to force it if necessary.
+You will automatically be considered to be on Low ^x7070FFMana ^7if you have at least 50% ^x7070FFmana ^7reserved,\nbut you can use this option to force it if necessary.
+You will automatically be considered to be on Low ^x88FFFFEnergy Shield ^7if you have at least 50% ^x88FFFFES ^7reserved,\nbut you can use this option to force it if necessary.
+You will automatically be considered to have Hit Recently if your main skill Hits and is self-cast,\nbut you can use this option to force it if necessary.
+You will automatically be considered to have Summoned a Totem Recently if your main skill is a Totem,\nbut you can use this option to force it if necessary.
+You will automatically be considered to have a Totem if your main skill is a Totem,\nbut you can use this option to force it if necessary.
+Your Absolution Skill Damage will not be scaled with Count setting.\nBy default it multiplies both minion count and skill hit count which leads to incorrect\nTotal DPS calculation since Absolution cannot inherently shotgun.\nDo not enable if you use Spell Totem support, Spell Cascade support or similar supports
+base ^xE05030life^7, and a level 80 monster has
+this will enable the Quicksand Hourglass buff itself.
+% to not Consume
+2 Add. Proj. Chance
+Active Brand Limit
+Active Mine Limit
+Active Minion Limit
+Active Totem Limit
+Active Trap Limit
+Added Min
+Ailment Threshold
+Ailment modifiers
+All Types:
+Anc. Empowerment
+Ancestral Call
+Ancestral Cry
+AncestralEmpower+
+Area of Effect Mod
+Area of Effect modifiers
+Arm. as Deflection
+Armour Break / hit
+Armour Defense
+Attachment Range
+Attack time
+Attacks per second
+Attributes
+Aura Duration
+Aura Effect Mod
+Aura Uptime
+Average Bleed Roll
+Average Ignite Roll
+Average Poison Roll
+Avg. Active Traps
+Avg. Mines per Throw
+Avg. Traps per Throw
+Avoid All Dmg Ch.
+Avoid Chaos Chance
+Avoid Cold Chance
+Avoid Fire Chance
+Avoid Lightning Ch.
+Avoid Physical Ch.
+Avoid Proj Ch.
+Base from Armours
+Base from Gear
+Battlemage's Cry
+Bleed Avoid Ch.
+Bleed Duration
+Bleed Effect
+Blind Avoid Ch.
+Blind Duration
+Block Chance Reduction
+Block Stun Duration
+Bolt Count
+Boosted Attacks
+Bounces Count
+Brittle Avoid Ch.
+Brittle Duration
+Brittle Effect
+Brittle Effect Mod
+Burning Ground
+CWDT Threshold
+Cast Time
+Cast time
+Casts per second
+Chance to Bleed
+Chance to Blind
+Chance to Brittle
+Chance to Daze
+Chance to Explode
+Chance to Freeze
+Chance to Ignite
+Chance to Poison
+Chance to Rearm
+Chance to Sap
+Chance to Scorch
+Chance to Shock
+Channel time
+Chaos Dmg. Reduct
+Chaos Gain/Flame
+Chaos Recoup
+Chaos Taken as
+Chaos:
+Charge on crit %
+Charges/s
+Charm Limit
+Charms
+Chill Avoid Ch.
+Chill Duration
+Chill Effect
+Chill Effect Mod
+Cold Dmg. Reduct
+Cold Recoup
+Cold Taken as
+Cold:
+Companion Ally
+Configured Brittle
+Configured Chill
+Configured Sap
+Configured Scorch
+Configured Shock
+Conversion
+Conversions
+Corpse Level
+Corpse Life
+Corr Blood Immune
+Crit Effect Mod
+Crit Impale Chance
+Crit Reduction
+Current Brittle
+Current Chill
+Current Sap
+Current Scorch
+Current Shock
+Curse Avoid Ch.
+Curse Delay
+Curse Effect Mod
+Curse Effect on You
+Curse Limit
+DPS Multiplier
+Damage Avoidance
+Damage Mod.
+Damaging Hits
+Debuff Dur. Mult.
+Debuff Effect
+Decay
+Decay DPS
+Decay Duration
+Deflect Chance
+Deflect Effect
+Deflection
+Deflection Rating
+Degens
+Detonation Time
+Dex. Required
+Dmg. Mit. Regen
+Dmg. of all Bleeds
+Dmg. of all Ignites
+Dmg. of all Poisons
+DoT taken
+Dots and Build Degens
+Duration Mod
+ES % per second
+ES Bypass %
+ES Cost
+ES Gain Rate
+ES Gain on Kill
+ES Gain per Hit
+ES Leech Cap
+ES Leech Rate
+ES Leech per Hit
+ES Recovery
+ES on Block
+ES on Spell Block
+ES on Suppression
+ES per second
+Eff. Bolt Count
+Eff. Reload Time
+Eff. Source Rate
+Effect of Chill
+Effective \"Health\" Pool
+Effective DPS Mod
+Effective DoT Pool
+Efficiency
+Ele Recoup
+Electrocute Buildup
+Empowered Attacks
+Empowered Stats
+Enemy Ail. Thresh.
+Enemy Conversion modifiers
+Enemy Degens
+Enemy ES Recovery
+Enemy Evasion modifiers
+Enemy Life Recovery
+Enemy Mana Recovery
+Enemy PvP Multiplier
+Enemy miss chance
+Enemy modifiers
+Energy Shield:
+Eva. as Deflection
+Evade Chance
+Explosions /s
+Exposure Effect
+Faster Recoup
+FasterRecoup
+Fire Dmg. Reduct
+Fire Recoup
+Fire Taken as
+Fire:
+Firing Rate
+Fist of War
+Fork Count
+Freeze Avoid Ch.
+Freeze Buildup
+Freeze Duration
+Freeze Effect
+Gem Quality
+Gem Req Mod
+Generic Flask Charges/s
+Generic Flask Effect
+Generic Flask Recovery Rate
+Global Base
+Guaranteed Brittles
+Guaranteed Chills
+Guaranteed Saps
+Guaranteed Scorches
+Guaranteed Shocks
+Hinder Immune
+Hit Over Time Avg.
+Hit Over Time Max.
+Hit Rate
+Hit taken
+Hit taken Mult.
+Hits before death
+IIQ for Normal Mobs
+IIR for Magic Mobs
+Ice Crystal Life
+Ignite Avoid Ch.
+Ignite Duration
+Ignite Effect
+Impale Avoid Ch.
+Impale Chance
+Impale DPS
+Impale Damage
+Inc. Cast Speed
+Inc. Charges Gain
+Inc. Charges Used
+Inc. Crit Chance
+Inc. Duration
+Inc. Effect
+Inc. Item Quantity
+Inc. Item Rarity
+Inc. Magic Effect
+Inc. Quiver Effect
+Inc. Recovery
+Inc. Recovery Rate
+Inc. Reload Speed
+Inc. from Tree
+Increased Energy Shield Recovery
+Increased Energy Shield Regeneration Rate
+Increased Life Recovery
+Increased Life Regeneration Rate
+Increased Mana Recovery
+Increased Rage Regeneration Rate
+Increased Runic Ward Recovery
+Infernal Cry
+Inherent Rage Loss
+Int. Required
+Interrupt Avoid Ch.
+Intimidating Cry
+Item Quantity
+Item Rarity
+Item Req Mod
+Knockback Chance
+Knockback Dist.
+Knockback Immune
+Leech & Gain on Hit
+Leech Conversion
+Life % Cost
+Life % per second
+Life Cost
+Life Flask Charges/s
+Life Flask Recovery Rate
+Life Flasks
+Life Gain Rate
+Life Gain on Kill
+Life Gain per Hit
+Life Leech Cap
+Life Leech Rate
+Life Leech per Hit
+Life Leech/Flame
+Life Recovery
+Life Regen
+Life Reserve Mod
+Life on Block
+Life on Suppression
+Life per Remnant
+Life per second
+Light Radius Mod
+Light Recoup
+Light. Dmg. Reduct
+Lightning Taken as
+Lightning:
+Link Effect Mod
+MH Accuracy
+MH Att. per second
+MH Average Hit
+MH Chance to Hit
+MH Crit Bifurcates
+MH Crit Chance
+MH Crit Effect Mod
+MH Crit Multiplier
+MH DMG Mod.
+MH Eff. DPS Mod
+MH Hit Damage
+MH Impale Chance
+MH Inc. Att. Speed
+MH Inc. Crit Chance
+MH K.B. Chance
+MH K.B. Dist.
+MH More Att. Speed
+MH PvP Average Hit
+MH Source Chaos
+MH Source Cold
+MH Source Fire
+MH Source Lightning
+MH Source Physical
+MH Stored Damage
+MH Stun Duration
+MH Stun Threshold
+MH Total Increased
+MH Total More
+MS While Casting
+Magic Utility Flask Effect
+Magnitude Effect
+Maim Immune
+Main Hand
+Main hand modifiers
+Mana % Cost
+Mana % per second
+Mana Cost
+Mana Flask Charges/s
+Mana Flask Recovery Rate
+Mana Flasks
+Mana Gain Rate
+Mana Gain on Kill
+Mana Gain per Hit
+Mana Leech Cap
+Mana Leech Rate
+Mana Leech per Hit
+Mana Leech/Flame
+Mana Recovery
+Mana Reserve Mod
+Mana on Block
+Mana per Remnant
+Mana per second
+Mana:
+Mark Effect Mod
+Mark Limit
+Max Bleed Stacks
+Max Chain Count
+Max Ignite Stacks
+Max Impale Stacks
+Max Poison Stacks
+Max Sust. Fuses
+Maximum Brittle
+Maximum Chill
+Maximum Hit Taken
+Maximum Sap
+Maximum Scorch
+Maximum Shock
+Melee Evade Ch.
+Mind over Matter %
+Mine Aura Radius
+Mine Deton. Radius
+Mine Throw Rate
+Mine Throw Time
+Minion Revival Time
+Mitigated hits
+More Cast Speed
+More Energy Shield Recovery
+More Energy Shield Regeneration Rate
+More Life Recovery
+More Life Regeneration Rate
+More Mana Recovery
+More Rage Regeneration Rate
+More Recovery
+More Reload Speed
+More Runic Ward Recovery
+Net Avg.
+Net ES Recovery
+Net Life Recovery
+Net Mana Recovery
+Net Max.
+No Ammo Consume
+Non-Damaging Ailments
+Normal Hits/Cast
+OH Accuracy
+OH Att. per second
+OH Average Hit
+OH Chance to Hit
+OH Crit Bifurcates
+OH Crit Chance
+OH Crit Effect Mod
+OH Crit Multiplier
+OH DMG Mod.
+OH Eff. DPS Mod
+OH Hit Damage
+OH Impale Chance
+OH Inc. Att. Speed
+OH Inc. Crit Chance
+OH K.B. Chance
+OH K.B. Dist.
+OH More Att. Speed
+OH PvP Average Hit
+OH Source Chaos
+OH Source Cold
+OH Source Fire
+OH Source Lightning
+OH Source Physical
+OH Stored Damage
+OH Stun Duration
+OH Stun Threshold
+OH Total Increased
+OH Total More
+Off Hand
+Off hand modifiers
+Other Ailment Defences
+Other Avoidance
+Other Defences
+Other Effects
+Overlap Chance
+Parry Duration
+Parry Effect Mod
+Parry Magnitude
+Parry Range
+Parry Range Proj
+Perfect Timing
+Phys Recoup
+Phys. Dmg. Reduct
+Physical Taken as
+Physical:
+Pierce Count
+Pin Buildup
+Player modifiers
+Poison Avoid Ch.
+Poison Duration
+Poison Effect
+Presence Mod
+Prevented Life Loss
+Proj. Evade Ch.
+Proj. Speed Mod
+Projectile Count
+Pulses Per Trap
+PvP Average Dmg
+PvP Average Hit
+PvP Hit taken
+PvP Multiplier
+Quantity Multiplier
+Rage Cost
+Rage Effect
+Rage Loss Delay
+Rage Regen
+Rage per second
+Range modifiers
+Recharge Delay
+Recharge Rate
+Recoup
+Recoup Avg.
+Recoup Max.
+Recoup and Hit Taken Over Time
+Recovery modifiers
+Reflect taken
+Reload Time
+Remnant Effect Mod
+Repeat Count
+Reserve Duration
+Reserve Uptime
+Resists
+Runic Ward % Cost
+Runic Ward / s
+Runic Ward Cost
+Runic Ward Recovery
+Runic Ward on Block
+Sap Avoid Ch.
+Sap Duration
+Sap Effect
+Sap Effect Mod
+Scorch Avoid Ch.
+Scorch Duration
+Scorch Effect
+Scorch Effect Mod
+Seal Gain Rate
+Secondary Duration
+Secondary Radius
+Secondary Uptime
+Seismic Cry
+Self hit Damage
+Shock Avoid Ch.
+Shock Duration
+Shock Effect
+Shock Effect Mod
+Shock Stacks
+Silence Avoid Ch.
+Skill Average Hit
+Skill Cooldown
+Skill DPS
+Skill Damage over Time
+Skill DoT DPS
+Skill Duration
+Skill PvP Average Hit
+Skill PvP DPS
+Skill Trigger Rate
+Skill type-specific Stats
+Small Explosions
+Soul Cost
+Soul Gain Prevent.
+Source Chaos
+Source Cold
+Source Fire
+Source Lightning
+Source Physical
+Sources
+Spectre Ally
+Spell Ddg. Chance
+Spell Evade Ch.
+Spell Proj. Evade Ch.
+Spendable
+Spirit % Cost
+Spirit Cost
+Spirit Reserve Mod
+Split Count
+Stack Potential
+Stacks on Enemy
+Stored Damage
+Stored Uses
+Str. Required
+Strike Targets
+Stun Avoid Chance
+Stun Buildup
+Stun Chance
+Stun Duration
+Stun Threshold
+Super Hits/Cast
+Suppression Ch.
+Suppression Effect
+Surrounded Mod
+Surrounded Radius
+Sustainable Trauma
+Taken As
+Taken From Block
+Taken as Chaos
+Taken as Cold
+Taken as Fire
+Taken as Lightning
+Taken as Physical
+Terrain Chain
+Tertiary Duration
+Tertiary Radius
+Tertiary Uptime
+Time before death
+Total Base
+Total Degen
+Total Firing Time
+Total Increased
+Total More
+Total Multiplier
+Total Net Recovery
+Total Pool
+Total Recoverable
+Total Scorch
+Total Shock
+Totem Ally
+Totem Armour
+Totem Block Chance
+Totem Chaos Res
+Totem Cold Res
+Totem Dur. Mod
+Totem Duration
+Totem ES
+Totem Fire Res
+Totem Life Mod
+Totem Light. Res
+Totem Place Time
+Totem modifiers
+Trap Cooldown
+Trap Throw Rate
+Trap Throw Time
+Trap Trigg. Radius
+Trigger Rate Cap
+Tvalue Override (ms)
+Unmitigated %
+Uptime
+Utility Flask Charges/s
+Utility Flasks
+Vaal Rejuv. Totem
+Warcry Effect Mod
+Wave Pulse Rate
+Weap. Swap Speed
+Weapon Range
+Weapon Req Mod
+Wither Effect
+{0:output:BleedChaosMin} to {0:output:BleedChaosMax}
+{0:output:BleedColdMin} to {0:output:BleedColdMax}
+{0:output:BleedFireMin} to {0:output:BleedFireMax}
+{0:output:BleedLightningMin} to {0:output:BleedLightningMax}
+{0:output:BleedPhysicalMin} to {0:output:BleedPhysicalMax}
+{0:output:IgniteChaosMin} to {0:output:IgniteChaosMax}
+{0:output:IgniteColdMin} to {0:output:IgniteColdMax}
+{0:output:IgniteFireMin} to {0:output:IgniteFireMax}
+{0:output:IgniteLightningMin} to {0:output:IgniteLightningMax}
+{0:output:IgnitePhysicalMin} to {0:output:IgnitePhysicalMax}
+{0:output:MainHand.BleedChaosMin} to {0:output:MainHand.BleedChaosMax}
+{0:output:MainHand.BleedColdMin} to {0:output:MainHand.BleedColdMax}
+{0:output:MainHand.BleedFireMin} to {0:output:MainHand.BleedFireMax}
+{0:output:MainHand.BleedLightningMin} to {0:output:MainHand.BleedLightningMax}
+{0:output:MainHand.BleedPhysicalMin} to {0:output:MainHand.BleedPhysicalMax}
+{0:output:MainHand.IgniteChaosMin} to {0:output:MainHand.IgniteChaosMax}
+{0:output:MainHand.IgniteColdMin} to {0:output:MainHand.IgniteColdMax}
+{0:output:MainHand.IgniteFireMin} to {0:output:MainHand.IgniteFireMax}
+{0:output:MainHand.IgniteLightningMin} to {0:output:MainHand.IgniteLightningMax}
+{0:output:MainHand.IgnitePhysicalMin} to {0:output:MainHand.IgnitePhysicalMax}
+{0:output:MainHand.PoisonChaosMin} to {0:output:MainHand.PoisonChaosMax}
+{0:output:MainHand.PoisonColdMin} to {0:output:MainHand.PoisonColdMax}
+{0:output:MainHand.PoisonFireMin} to {0:output:MainHand.PoisonFireMax}
+{0:output:MainHand.PoisonLightningMin} to {0:output:MainHand.PoisonLightningMax}
+{0:output:MainHand.PoisonPhysicalMin} to {0:output:MainHand.PoisonPhysicalMax}
+{0:output:MaxExplosiveArrowFuseCalculated} Fuses
+{0:output:OffHand.BleedChaosMin} to {0:output:OffHand.BleedChaosMax}
+{0:output:OffHand.BleedColdMin} to {0:output:OffHand.BleedColdMax}
+{0:output:OffHand.BleedFireMin} to {0:output:OffHand.BleedFireMax}
+{0:output:OffHand.BleedLightningMin} to {0:output:OffHand.BleedLightningMax}
+{0:output:OffHand.BleedPhysicalMin} to {0:output:OffHand.BleedPhysicalMax}
+{0:output:OffHand.IgniteChaosMin} to {0:output:OffHand.IgniteChaosMax}
+{0:output:OffHand.IgniteColdMin} to {0:output:OffHand.IgniteColdMax}
+{0:output:OffHand.IgniteFireMin} to {0:output:OffHand.IgniteFireMax}
+{0:output:OffHand.IgniteLightningMin} to {0:output:OffHand.IgniteLightningMax}
+{0:output:OffHand.IgnitePhysicalMin} to {0:output:OffHand.IgnitePhysicalMax}
+{0:output:OffHand.PoisonChaosMin} to {0:output:OffHand.PoisonChaosMax}
+{0:output:OffHand.PoisonColdMin} to {0:output:OffHand.PoisonColdMax}
+{0:output:OffHand.PoisonFireMin} to {0:output:OffHand.PoisonFireMax}
+{0:output:OffHand.PoisonLightningMin} to {0:output:OffHand.PoisonLightningMax}
+{0:output:OffHand.PoisonPhysicalMin} to {0:output:OffHand.PoisonPhysicalMax}
+{0:output:PoisonChaosMin} to {0:output:PoisonChaosMax}
+{0:output:PoisonColdMin} to {0:output:PoisonColdMax}
+{0:output:PoisonFireMin} to {0:output:PoisonFireMax}
+{0:output:PoisonLightningMin} to {0:output:PoisonLightningMax}
+{0:output:PoisonPhysicalMin} to {0:output:PoisonPhysicalMax}
+{0:output:WeaponSwapSpeed} ms
+{1:output:AreaOfEffectRadiusMetres}m
+{1:output:AreaOfEffectRadiusSecondaryMetres}m
+{1:output:AreaOfEffectRadiusTertiaryMetres}m
+{1:output:BrandAttachmentRangeMetre}m
+{1:output:MineAuraRadiusMetre}m
+{1:output:MineDetonationRadiusMetre}m
+{1:output:ParryRangeNonProj}m
+{1:output:ParryRangeProj}m
+{1:output:PresenceRadiusMetres}m
+{1:output:SurroundedRadiusMetres}m
+{1:output:TrapTriggerRadiusMetre}m
+{1:output:WeaponRangeMetre}m
+%Inc Armour from Tree
+%Inc ES from Tree
+%Inc Evasion from Tree
+%Inc Mana from Tree
+.1fm
+Activations per Brand
+AoE Radius
+Attack Dodge Chance
+Bleed DPS exceeds in game limit
+Burning Ground DPS
+Burning Ground DPS exceeds in game limit
+Caustic Ground DPS
+Caustic Ground DPS exceeds in game limit
+Channel Time
+Chaos Res. Over Max
+Cold Res. Over Max
+Combined Total Damage
+Corrupting Blood DPS
+Corrupting Blood DPS exceeds in game limit
+Crit Bifurcate Chance
+Culling DPS
+Damage inc. Impale
+Dexterity Required
+DoT DPS exceeds in game limit
+ES Cost per second
+ES Leech/Gain per Hit
+ES Leech/On Hit Rate
+ES Regen
+Effective Trigger Rate
+Enemy Life Equivalent
+Energy Shield Cost
+Fire Res. Over Max
+Full Dot DPS
+Full Dot DPS exceeds in game limit
+Ignite DPS exceeds in game limit
+Intelligence Required
+Life Cost per second
+Life Leech/Gain per Hit
+Life Leech/On Hit Rate
+Life Recoverable
+Lightning Res. Over Max
+Mana Cost per second
+Mana Leech/Gain per Hit
+Mana Leech/On Hit Rate
+Max Number of Seals
+Melee Evade Chance
+Mine Throwing Time
+Minion Bleed DPS exceeds in game limit
+Minion DoT DPS exceeds in game limit
+Minion Ignite DPS exceeds in game limit
+Minion Poison dps exceeds in game limit
+Mirage Burning Ground DPS
+Mirage Burning Ground DPS exceeds in game limit
+Mirage Caustic Ground DPS
+Mirage Caustic Ground DPS exceeds in game limit
+Names
+Net Runic Ward Recovery
+Poison DPS exceeds in game limit
+Proj, Split Count
+Projectile Evade Chance
+PvP Average Damage
+PvP Hit DPS
+PvP Hit Taken
+Rage Cost per second
+Recoverable ES
+Reservation DPS
+Runic Ward Cost / s
+Runic Ward Regen
+Seal Gain Frequency
+Skill Movement Speed
+Spell Evade Chance
+Spell Proj. Evade Chance
+Strength Required
+Time to Gain Max Seals
+Total DPS inc. Bleed
+Total DPS inc. DoT
+Total DPS inc. Ignite
+Total DPS inc. Impale
+Total DPS inc. Poison
+Total Damage per Bleed
+Total Damage per Ignite
+Total Damage per Poison
+Total Darkness
+Total DoT DPS
+Total Explode Chance
+Total Mirage DPS
+Total Wisp DPS
+Totem Placement Time
+Trap Throwing Time
+Tribute
+Uncap. Hit Chance
+Unreserved Spirit
+You do not have enough Accuracy for Precise Technique
+You do not meet the Dexterity requirement of
+You do not meet the Dexterity requirement of %s
+You do not meet the Intelligence requirement of
+You do not meet the Intelligence requirement of %s
+You do not meet the Strength requirement of
+You do not meet the Strength requirement of %s
+Your unreserved Life is below 1
+Your unreserved Mana is negative
+Your unreserved Spirit is negative
+your total Dexterity support gems.
+your total Intelligence support gems.
+your total Strength support gems.
+Add Mod
+Add Mod Group
+Config set:
+Hide Ineligible Configurations
+Manage Config Sets
+Selecting this option will give you:
+Show All
+Show All Configurations
+Sort
+This config option is conditional with missing source and is invalid.
+This option is specific to '%s'.
+Toggling this option will give you:
+build:
+keystones
+Active Mines
+Active Skill
+Aura and Buff Skills
+Buffed
+Calculation Mode
+Combat Buffs
+Curses and Debuffs
+Minion Skill Stat Set
+Show Minion Stats
+Skill Part
+Skill Stages
+Socket Group
+Socket Group: Both
+Stat Set
+Unbuffed
+View Skill Details
+Amazon
+Attack Speed before increased Attack Speed
+Auras
+Base Type
+Category
+DoT Multiplier:
+Effective Accuracy vs Enemy
+Effective DPS modifier:
+Effective Recharge rate:
+Equip
+Export
+Final Type
+Gain frequency:
+Gem Index
+Keep
+Lineage
+Maximum hit damage breakdown
+On Kill Monster Explosion
+One Hand Sword
+Placement speed:
+Points
+Recharge rate:
+Regeneration:
+Resulting ailment effect
+Skill Name
+Slot Name
+Source Name
+Stormweaver
+Tactician
+Taken As Percent
+Throwing rate:
+Throwing time:
+Total Energy Shield Degen
+Total Life Degen
+Total Mana Degen
+Total damage from the enemy
+Total damage taken after mitigation
+Total damage taken from the enemy after taken as
+Trauma per second before increased Attack Speed
+Tree:
+Ward:
+Warrior
+allocating
+from %s
+protected:
++1 to Gem Level
+-1 to Gem Level
+Active Skill #%d's Main Minion Skill:
+Active Skill #%d:
+Awakened Maximum
+Default attack skills can only be used in the weapon set that grants them.
+Label:
+Label: (%C+)
+Non-Lineage
+Note: `count` numeric value scales the DPS of associated skill by a scalar.
+Setting to 20 quality will give you:
+Skills granted by items in weapon slots can only be used in that item's weapon set.
+Source: %s
+Summon Spectre
+Tamed Companion
+This skill reserves Spirit in all weapon sets and must be enabled in both sets.
+To be used with totems, minions, shot-gunning of projectiles (e.g., VD, magma-orbs),
+You cannot delete this group, but it will disappear if you lose the above sources.
+multi-hit projectiles (e.g. ball-lightning), traps, mines.
+ (%s uses)
+%+d Level from Corruption
+%+d Levels from Global Modifiers
+%+d Levels from Supports
+%d Levels from Gem%s
+(Max)
+<No matches>
+Additional Effects From Quality:
+Additional Reservation: ^7%d Spirit
+Attack Damage: ^7%d%%
+Attack Damage: ^7%s%% of base
+Attack Speed: ^7%s%% of base
+Attack Time: ^7%s sec
+Can Store ^7%d ^x7F7F7FUse (%d Souls)
+Cast Time: ^7%.2f sec
+Cast Time: ^7Instant
+Category:
+Category: ^7%s
+Cooldown Time: ^7%s sec
+Cost & Reservation Multiplier: ^7%d%%
+Cost Multiplier: ^7%d%%
+Cost: ^7%s
+Critical Hit Chance: ^7%.2f%%
+Critical Hit Chance: ^7%s%%
+Font
+Gem only exists in Standard League
+Legacy Gem
+Level: ^7%d%s
+Level: ^7%s%d
+Only show Active gems
+Only show Support gems
+Prefix tag searches with a colon and exclude tags with a dash. e.g. :fire:lightning:-cold:area
+Requires: ^7%s
+Reservation Multiplier: ^7%d%%
+Reservation: ^7%s Spirit
+Reservation: ^7%s%% Spirit
+Selecting this gem will give you:
+Shift + Right-Click to add a build note (PoE2 .build export)
+Sorting
+Sorting %s
+Soul Gain Prevention: ^7%s sec
+Tier: ^7%d
+ in set '%s'
+%s %s changes nothing because this node is already allocated on the tree.
+%s %s changes nothing because this node is already anointed.
+%s %s changes nothing.
+%s %s will give you:
+%s can appear on:
+%s is currently equipped in %s%s.\nAre you sure you want to delete it?
+%s is currently equipped in a Socket%s.\nAre you sure you want to delete it?
+%s is currently equipped in passive tree '%s'.\nAre you sure you want to delete it?
+%s nothing will give you:
+'.\nAre you sure you want to delete it?
+(replacing %s%s^7)
+) (Desecrated)
+.\nAre you sure you want to delete it?
+Activate this charm.
+Activate this flask.
+Adding this mod will give:
+Affix: %s
+Affix: Tier %d (%s)
+Allocating %s will give you:
+Any league
+Any requirements
+Any slot
+Any source
+Any type
+Anywhere
+Append
+Are you sure you want to delete '
+Are you sure you want to delete all items in this build?
+Block:
+Boss Item
+Buy
+Chaos Damage: %s%d-%d %s(%.1f DPS)
+Consumes %s%d ^x7F7F7Fof %s%d ^x7F7F7FCharges on use
+Contains searches from the official trading site to help find
+Copy Item Set
+Create Item Set
+Current attributes
+Current level
+Current useable
+Del All
+Del Unused
+Delete All
+Delete Item
+Delete Item Set
+Desecrated
+Difference
+Enter name for new item set:
+Enter name for this item set:
+Equipping this item in %s will give you:
+For Normal and Magic items, the base name must be somewhere in the first line. E.g.:
+For Rare and Unique items, the first 2 lines must be the title and base name. E.g.:
+Item Level:
+Jewellery
+Lich
+Loading...
+Martial Artist
+New Item Set
+No items found that match those filters.
+No league
+Obtainable
+One Handed Melee
+Price Item
+Recovers %s%d ^x7F7F7FLife over %s%.1f0 ^x7F7F7FSeconds
+Recovers %s%d ^x7F7F7FMana over %s%.1f0 ^x7F7F7FSeconds
+Rename Item Set
+Roll Ranges
+Rune #
+Rune-Influenced
+Runic Ward: %s%d
+Sanctified
+Set Name
+Socket #
+Sort by
+Sorting... (
+Tags:
+Talisman Tier ^xFFFFFF%s
+This is the list of items that have been added to this build.\nYou can add items to this list by dragging them from\none of the other lists, or by clicking 'Add to build' when\nviewing an item.
+Tip: Press Ctrl+D in the Items tab to disable the display of stat differences.
+Tip: Press Ctrl+D in the Items tab to enable the display of stat differences.
+Total DPS:
+Trader
+Two Handed Melee
+Unobtainable
+Unused
+Upgraded
+Used in '%s'
+Vendor Recipe
+Ward: %s%d
+is currently equipped in
+is currently equipped in a Socket
+is currently equipped in passive tree '
+jewel sockets
+similar or better items for this build
+ ^8(Can be allocated without pathing to it)
+ or the nodes leading to it
+# of Empty Sockets:
+%d ^x7F7F7F(%.1fs)
+%d nodes in trace path
+%d points gained from unallocating these nodes
+%d points to node%s
+%s  %s only:
+%s  (tree missing allocated node)
+%s %s was successfully added to your build.
+%s (best socket)
+%s Gold ^7required to switch to this tree.
+%s Gold ^7required to unallocate these nodes
+%s Gold ^7required to unallocate this node
+%sBosses: ^7%s
+%sLevel %d %s
+%sRequires allocation of node: %s
+' to '
+(Active)
+(Forced Active)
+(FullDPS)
+(e.g. class:invoker myfilename)
+(empty)
+(match)
+-- Jewels --
+-- Select Metric --
+.\nNote that some or all of the passives may have been de-allocated due to changes in the tree.\n\nYou can switch back to the old tree using the tree selector at the bottom left.
+<< Search
+APS:
+APS: %s%.2f
+Acceptable Range is: 1 to 10
+Additional Stats
+Adjust search weights
+After selecting a row You can also shift+click on another row to select a range of rows to search.
+Ahuana (Immortal Ambition)
+Akoya (Chainbreaker)
+AllocMode: %d
+Allocating Weapon set %d Mode
+Allocating this node and all nodes leading to it will give you:
+Allocating this node will give you:
+Angle: %f
+Anoint Behaviour:
+Any (includes offline)
+Any manual changes made to your fallback nodes are lost when you click the generate button, as it completely replaces them.
+Are you sure you want to delete '%s' from the shared item set list?
+Are you sure you want to delete '%s'?
+Are you sure you want to delete all socket groups in this build?
+Are you sure you want to delete build:
+Are you sure you want to delete build:\n%s\nThis cannot be undone.
+Are you sure you want to remove '%s' from the shared item list?
+Area Level: %d
+Armour Multiplier: x%.2f
+Asenath (Dance with Death)
+Aura/Buff Skills
+Available Items:
+Avarius (Power of Purpose)
+Balbala (The Traitor)
+Base Attack Speed: %.2f
+Base Damage: x%.2f
+Base Movement Speed: %.2f
+Biome: %s
+Brutal Restraint
+Build file is empty or unreadable.
+Building Tree...
+Buy Similar
+Cadiro (Supreme Decadence)
+Calc Mode
+Calculating Mod Weights...
+Calculating...
+Calculating... %d%%
+Can support %sDexterity ^7threshold jewels
+Can support %sIntelligence ^7threshold jewels
+Can support %sStrength ^7threshold jewels
+Cannot allocate %s - connected to weapon set nodes
+Cannot allocate %s while weapon set %d is selected
+Cannot deallocate global %s from weapon set %d
+Caspiro (Supreme Ostentation)
+Category: %s
+Changing class to
+Chaos DPS:
+Chaos DPS: %s%.1f
+Charges: %s%d/%d
+Clears all the party tab imported data
+Click %sImport...^7 above to import a build to compare against.
+Click this button to generate new fallback node weights, replacing your old ones.
+Click to focus node on tree
+Click to generate and copy a trade URL for searching for jewels in this list.
+Click to modify this stats weight multiplier.
+Cluster node index: %d, size: %d, large index: %d, medium index: %d
+Combined Node Weight:
+Combined Node Weight: %s
+Common:
+Compare Build
+Compare Power Report
+Compare with:
+Compared build:
+Comparison Build
+Config:
+Confirm Delete
+Confirm Folder Delete
+Connection: %d, Orbit: %d
+Control + click to open in web-browser
+Convert all to Version
+Convert to
+Convert to Version
+Converted Damage
+Copies the item purchase whisper to the clipboard
+Copy Build
+Copy Config Set
+Copy Current
+Copy Folder
+Copy Loadout
+Copy Skill Set
+Copy Tree
+Copy and use
+Copy from Config Set:
+Copy from Item Set:
+Copy from Skill Set:
+Copy from Tree:
+Copy tree
+Corrupted Mods:
+Couldn't copy build:
+Couldn't copy build: %s
+Couldn't delete '
+Couldn't move '
+Couldn't open '%s'.
+Couldn't rename '
+Couldn't rename '%s' to '%s': %s
+Create Config Set
+Create Custom Loadout
+Create Skill Set
+Crit: %s%.2f%%
+Currently sorting by:
+Curses/Debuffs
+DPS power: %g   Defence power: %g
+Delete Config Set
+Delete Folder
+Delete Loadout
+Delete Skill Set
+Delete Socket Group
+Delete Tree
+Desert
+Destination for Import/clear\nCurrently Links Skills do not export
+Disable Party Effects
+Distance to start: %d
+Dominus (Inner Conviction)
+Doryani (Corrupted Soul)
+Double click to add this jewel to your build.
+Downloading...
+Duration:
+Duration: %s%.2fs
+ES:
+ES: %s%d
+Each page fetches up to 10 items.
+Ele DPS:
+Ele DPS: %s%.1f
+Elegant Hubris
+Emotions:
+Enable this option to exclude nodes that you do not have allocated on your active passive skill tree.
+Enemy Conditions
+Enemy Modifiers
+Enter a build code/URL below:
+Enter a valid trade URL
+Enter name for new config set:
+Enter name for new skill set:
+Enter name for this config set:
+Enter name for this loadout:
+Enter name for this skill set:
+Enter the new name for this
+Enter the new name for this build:
+Enter the new name for this folder:
+Error creating link:
+Error fetching league list, default league will be used
+Evasion Multiplier: x%.2f
+Evasion: %s%d
+Execute
+Expanded mode
+Exports one file per loadout. The loadout name is appended to each filename.
+Ezomyte City
+Failed to Get PoE League List response
+Failed to decode build data
+Fallback Weight Mode:
+Fallback node weights are only used when no matching entry exists in the desired nodes list, allowing you to override or disable specific automatic weights.
+Fallback node weights typically contain automatically generated stat weights based on your current build.
+Faridun City
+Fetch Pages
+Find best
+For nodes with multiple stats this slider controls the weight of the first stat listed.
+For nodes with multiple stats this slider controls the weight of the second stat listed.
+Forest
+Generate a code to share this build with other Path of Building users:
+Generated text for empty item notes
+Glorious Vanity
+Go to Import/Export Build tab and select a character first.
+Grass
+Group: %d
+Hide Color Codes
+Import Comparison Build
+Import Item
+Import from Folder
+Import...
+In Person (Online)
+In person (online in league)
+In person (online)
+Includes corruption implicit modifiers in the weighted sum.\nNote that there is a maximum search filter count which means this might cause other weights to not be included.
+Instant Buyout
+Instant Buyout & In Person
+Instant buyout
+Instant buyout and in person
+Invalid build code
+Items:
+Kaom (Strength of Blood)
+Lethal Pride
+Life Multiplier: x%.2f
+Life: %s%d ^x7F7F7F(%.1fs)
+Listed:
+Logging in... (%d)
+Mana: %s%d ^x7F7F7F(%.1fs)
+Max Level:
+Max Price:
+Maxarius (Transcendence)
+Metric:
+Militant Faith
+Minions Accuracy Rating
+Mirrored Items:
+Missing slot
+Mountain
+Name (optional)
+Nasima (Second Sight)
+New Config Set
+New Loadout
+New Skill Set
+New Tree
+New/Copy Custom
+No changes from %s this node%s.
+No changes.
+No character selected.
+No comparison build loaded.
+No configuration options to display.
+No differences found.
+No notables found that match those filters.
+Node List:
+Node Name
+Non-Curse Aura Effect
+Open URL
+Opens the search page to show the item
+Orbit: %d, Orbit Index: %d
+Other trades:
+Overlay comparison
+Party Member Stats
+Paste a build code or URL to import as comparison:
+Paste trade URL here...
+Per Point
+Phys DPS:
+Phys DPS: %s%.1f
+Please Wait
+PoEURL Shortener
+Position: %d, %d
+Preview
+Price: %s %s
+Query Options
+Rakiata (Tempered by War)
+Rate limited. Retrying after %s seconds...
+Re-import Current
+Re-import character from the game server:
+Re-import the currently selected character.
+Reallocating this node will give you:
+Realm:
+Rebuild All
+Refreshes passive tree, jewels, items, and skills.
+Removes the effects of the supports, without removing the data\nUse \"rebuild all\" to apply the effects again
+Rename Build
+Rename Config Set
+Rename Folder
+Rename Loadout
+Rename Skill Set
+Rename Tree
+Reparse all the inputs in case they have been disabled or they have changed since loading the build or importing
+Requires an active Jewel Socket
+Resolving PoEURL link...
+Retrieving paste..
+Reveal the editable absolute save path.
+Rune Behaviour:
+Save this build as a .build file the in-game build planner can load.
+Score Breakdown:
+Search:
+Searching...
+See All
+Seeds that do not meet the minimum weight threshold for a desired node are excluded from the search results.
+Select a metric above to generate the power report.
+Select a metric to calculate power report
+Shared items:
+Show Advanced Info
+Show Allocated
+Show Color Codes
+Show Unallocated
+Show Unallocated & Clusters
+Show only differences
+Shrink with PoEURL
+Shrinking...
+Skill gems:
+Skill types
+Socket Groups:
+Sort By:
+Sort by Attack Speed
+Sort by Base Damage
+Sort by Chaos Resistance
+Sort by Cold Resistance
+Sort by Companion Reservation
+Sort by Energy Shield
+Sort by Fire Resistance
+Sort by Life
+Sort by Life + ES
+Sort by Lightning Resistance
+Sort by Movement Speed
+Sort by Name
+Sort by Names
+Sort by Spectre Reservation
+Sort by Total Resistance
+Sorts the weights by the stats selected multiplied by a value
+Spawn: %s
+Specify maximum number of item pages to retrieve per search from PoE Trade.
+Stat Weight Multipliers
+Stat to Sort By:
+Support gems:
+Swamp
+The URL is also copied to the clipboard.
+The build you are trying to load uses an unrecognised version of the passive skill tree.\nYou may need to update the program before loading this build.
+The folder is not empty.
+The folder is not empty.\nAre you sure you want to delete folder:
+The folder is not empty.\nAre you sure you want to delete folder:\n%s\nThis cannot be undone.
+The trade site will filter out listings with other currencies,\nif anything other than \"Exalted Orb Equivalent\" is chosen and a maximum is specified.
+The tree has been converted to
+This can be useful if transforming certain notables would break your build.
+This can be useful if you're never going to path towards those excluded nodes and don't care what happens to them.
+This cannot be undone.
+This contains a list of your desired nodes along with their primary, secondary, and minimum weights.
+This contains a list of your fallback nodes along with their primary, secondary, and minimum weights.
+This controls the maximum amount of points that need to be spent to grab a node before its filtered out
+This is a list of item sets that will be shared\nbetween all of your builds.\nYou can add sets to this list by dragging them\nfrom the build's set list.
+This is a list of items that will be shared between all of\nyour builds.\nYou can add items to this list by dragging them from\none of the other lists.
+This is an older tree version, which may not be fully compatible with the current game version.
+This list can be updated manually or by selecting the node you want to update via the search dropdown list and then moving the node weight sliders.
+This node is granted by an item. Removing it will cause no changes
+This node is granted by an item. Removing it will give you:
+This sets the import button to append to the current party lists instead of replacing them (curses will still replace)
+This shows the advanced info like what stats each aura/curse etc are adding, as well as enables the ability to edit them without a re-export\nDo not edit any boxes unless you know what you are doing, use copy/paste or import instead
+This slider controls the weight of the following stat:
+This socket group cannot be deleted as it is created by an equipped item.
+Thrusting One Hand Sword
+Tip: Deallocate weapon set nodes in the connection path to allow allocation
+Tip: Hold Ctrl to hide this tooltip.
+Tip: Hold Shift or Ctrl to hide this tooltip.
+Tip: Press Ctrl+C to copy this node's text.
+Tip: Right click this socket to go to the items page and choose the jewel for this socket.
+Tip: Switch to main tree (Alt+scroll) to allocate %s
+Tip: Switch to main tree (Alt+scroll) to deallocate %s
+Tip: To reach this node by a different path, hold Shift, then trace the path and click this node
+Total Price:
+Total from %s:
+Tree set:
+Unallocating this node and all nodes depending on it will give you:
+Unallocating this node will give you:
+Use specific base:
+Use specific base: %s
+Uses Lua pattern matching for complex searches.\nPrefix your search with \"oil:\" to search by anoint recipe.\nTo search for multiple terms: (increased.fire.damage|increased.area.of.effect|etc)
+Vaal City
+Very Large
+Victario (Supreme Grandstanding)
+Warning: resetting your passive tree cannot be undone.
+Warning: some or all of the passives may be de-allocated due to changes in the tree.
+Warning:^7 Importing to the current build will erase ALL existing data for this build.
+Water
+When enabled, an estimate of the offensive and defensive strength of\neach unallocated passive is calculated and displayed visually.\nOffensive power shows as %s, defensive power as %s.
+Whisper
+Witch
+World area not found: %s
+Writes a single file containing the three sets picked above.
+Xibaqua (Divine Flesh)
+You must log in to use the search feature
+^7%s%s
+^7Armour Multiplier: x%.2f
+^7Base Attack Speed: %.2f
+^7Base Damage: x%.2f
+^7Base Movement Speed: %.2f
+^7Category: %s
+^7Companion Reservation: %s%s%%
+^7Energy Shield: %d%% of base Life
+^7Evasion Multiplier: x%.2f
+^7Life Multiplier: x%.2f
+^7Resistances: %s%d ^7/ %s%d ^7/ %s%d ^7/ %s%d
+^7Spawn: %s
+^7Spectre Reservation: %s%d
+extraAuras:
+folder:
+otherEffects:
+starting nodes to your tree.
+unallocating
+will reset your passive tree.\nThis can be avoided by connecting one of the
+ Locations: %s
+%s calculation mode for %s is selected but you do not have %s equipped
+(Dev)
+Apply augments and anoints from current gear when comparing new gear, given they are possible to add to the new item.
+Based on Path of Building Community Fork (PoE2) & Openarl's PoB
+Beasts in your Library must be assigned to an active
+Bleed Chance
+Blood Mage
+Cannot read file.\n\nMake sure %s is running then restart %s and try again.%s\nstatus: %s\n\n%s
+Changes the colour scheme used for the node power display on the passive tree.
+Changes which protocol is used when downloading updates and importing builds.
+Changing class to %s will reset your passive tree.\nThis can be avoided by connecting one of the %s starting nodes to your tree.
+Chronomancer
+Companion gem for their buffs and curses to activate
+Couldn't copy '
+Couldn't create '
+Couldn't save the build file:
+Deadeye
+Default scroll direction is:\nScroll Up = Move right\nScroll Down = Move left
+Dev Mode
+Disable Dev AutoSave:
+Disable changing the values in controls such as dropdowns or numeric inputs when using the scroll wheel.
+Disciple of Varashta
+Display all item affix slots as a stacked list instead of hiding them in dropdowns
+Display all item affix slots as a stacked list instead of hiding them in dropdowns.
+Do not Autosave builds while on Dev branch
+Druid
+Eff. Maximum Hit Taken
+Energy Shield leech
+Energy Shield regen
+Freeze Chance
+Help:
+Huntress
+IPv4
+IPv6
+If updating while inside a build, please re-load the build after saving.
+Ignite Chance
+Impale + Hit DPS
+Infernalist
+Insert the generated item text at the caret
+Invoker
+Life leech
+Life regen
+Mana leech
+Mana regen
+Melee avoid chance
+Mercenary
+Mod Browser
+Monk
+Move speed
+Note shown on this entry in the exported .build (BuildPlanner) file.\nLeave blank to remove.\n^8Buttons below wrap the selected text in BuildPlanner markup.
+Notice: ^7You are updating pob2-i18n (Chinese fork). For official English, please use PathOfBuildingCommunity/PathOfBuilding-PoE2.
+Official English (GitHub)
+Official English version: ^x4040FFhttps://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2
+Opt-in to weekly beta test builds:
+Oracle
+Overrides Windows DPI scaling inside Path of Building.\nChoose a percentage between 100% and 250% or revert to the system default.
+Overrides the default hex colour for highlighting nodes in passive tree search. \nExpected format is 0x000000. The default value is %s\nIf updating while inside a build, please re-load the build after saving.
+Overrides the default hex colour for negative values in breakdowns. \nExpected format is 0x000000. The default value is %s.\nIf updating while inside a build, please re-load the build after saving.
+Overrides the default hex colour for positive values in breakdowns. \nExpected format is 0x000000. The default value is %s.\nIf updating while inside a build, please re-load the build after saving.
+Overrides the default save location for builds.\nThe default location is: '%s'
+Pathfinder
+Projectile avoid chance
+Raise Spectre gem for their buffs and curses to activate
+Ranger
+Rarity of Items found
+Required Level: %d\nEstimated Progress:\nAct: %s\nExtra Skillpoints: %d%s
+Set the default level of your builds. If this is higher than 1, manual level mode will be enabled by default in new builds.
+Set the default quality that can be overwritten by build-related quality settings in the skill panel.
+Set the default quality that will be applied to newly created or pasted items.
+Shaman
+Shock Chance
+Show ^8(Not supported in PoB yet) ^7next to unsupported mods\nRequires PoB to restart for it to take effect
+Show search circles at viewport edge
+Show tooltip for unsupported mods :
+Shows comparisons in tooltips only for the slot you are currently placing the item in, instead of all slots.
+Smith of Kitava
+Sorceress
+Sort by Class
+Sort by Last Edited
+Sort by Level
+Spawns:
+Spectres in your Library must be assigned to an active
+Spell avoid chance
+Spirit Walker
+Styled Tooltips with Flavour Text:
+Taken Chaos dmg
+Taken Cold dmg
+Taken Fire dmg
+Taken Lightning dmg
+Taken Phys dmg
+This build has unsaved changes.\nDo you want to save them
+Tip: You can drag items from the Items tab onto this dropdown to equip them onto the minion.
+Titan
+Total Attributes
+Update Available\nAn update has been downloaded and is ready\nto be applied.
+User settings path cannot be loaded: %s\nCurrent Path: %s\nIf this location is managed by OneDrive, navigate to that folder and manually try\nto open Settings.xml in a text editor before re-opening Path of Building\nOtherwise, specify a new location for your Settings.xml:
+Warbringer
+Witchhunter
+You have too many %s lineage support gems allocated. Max allowed is %s.%s
+You have too many gem groups allocated. Max allowed is %s. You have %s non-item/non-granted gem groups allocated.
+You may have too much cast speed or too little cooldown reduction to effectively use %s replacement
+pob2-i18n Fork
+pob2-i18n Fork v%s
+pob2-i18n GitHub: ^x4040FFhttps://github.com/woolkingx/PathOfBuilding-PoE2-i18n
+your cloud provider
+\"%s\" not supported.  Select a specific stat from the dropdown.
+# of Barkskin Stacks:
+%s  ^9(Current)
+%s (%s, %d points)
+Abyssal Lich
+Acolyte of Chayula
+All gems default to their highest valid non-corrupted gem level that your character meets the level requirement for.\nThis hides gems with a minimum level requirement above your character level, preventing them from showing up in the dropdown list.
+All items:
+Are you Fortified?
+Are you sure you want to delete '%s'?\nThis will not delete any items used by the set.
+Barkskin:
+Based on Openarl's Path of Building
+Configure the radius of an enemy hitbox which is used in calculating some area multi-hitting (shotgunning) effects.\n\nSmall sets the radius to 2.\n\tMost monsters and the players' character are this size.\nMedium sets the radius to 3.\n\tThis is the size of most humanoid bosses (i.e. The Maven; The Shaper; Izaro)\nLarge sets the radius to 5.\n\tThis is the size of some larger bosses (i.e. King Kaom; Vaal Oversoul)\nHuge sets the radius to 11.\n\tThis is the size of some of the largest bosses (i.e. Nucleus of the Maven; Tsoagoth, The Brine King)
+Controls how anoints are used in the search.\n\nCopy Current: anoints are replaced with the current anoint when possible.\nUsually the best opinion as this ensures the anoint makes sense for your build.\n\nKeep: anoints will not be changed on items.\nBest used when you cannot add one yourself. Note that weights cannot be generated for anoints.\n\nRemove: anoints are completely ignored, and removed from items.
+Controls how augments are used in the search.\n\nCopy Current: augments in weights are skipped and augments are replaced with the current augments when possible.\nUsually the best opinion as this ensures the augments makes sense for your build.\n\nKeep: augments will be included in weights and will not be changed on items.\nBest used when you value an augment greatly, and cannot add it yourself.\n\nRemove: augments are completely ignored, and removed from items.
+Conversion Rates are less than an hour old (%s seconds old)
+Couldn't save the build file:\n%s\nMake sure the save folder exists and is writable.
+Creates a weighted search to find the highest Stat Value items for this slot.\nNote that even if you are authenticated, you can click this button again to show the search link.\nIf you have additional requirements that the trade tool doesn't cover (e.g. Adorned Magic jewels),\nyou can add them, copy the link here, and press \"Price Item\" to evaluate the items.
+Currencies not updated: malformed PoE Ninja response
+Currency Conversion rates are pulled from PoE Ninja
+Currency Rates are recent
+Currency Rates are very recent
+Delete Unused
+Double click to modify this stats weight multiplier.
+Double-click an item from one of the lists,\nor copy and paste an item from in game\n(hover over the item and Ctrl+C) to view or edit\nthe item and add it to your build. You can\nalso clone an item within Path of Building by\ncopying and pasting it with Ctrl+C and Ctrl+V.\n\nYou can Control + Click an item to equip it, or\ndrag it onto the slot.  This will also add it to\nyour build if it's from the unique/template list.\nIf there's 2 slots an item can go in,\nholding Shift will put it in the second.
+Effective \\\"Health\\\" Pool
+Enable %s:
+Enchant #%d:
+Error while fetching league list: %s
+Error: %s
+Failed to Get PoE Ninja response
+Gemling Legionnaire
+Get Currency Conversion Rates
+Info:^7 You are trying to load a build created for a version of Path of Exile that is\nnot supported by us. You will have to convert it to the current game version to load it.\nTo use a build newer than the current supported game version, you may have to update.\nTo use a build older than the current supported game version, we recommend loading it\nin an older version of Path of Building Community instead.\n
+No currencies received from PoE Ninja
+No item is equipped in this slot.
+Normal gems default to their highest valid corrupted gem level.\nAwakened gems default to their highest valid non-corrupted gem level.
+Note: this group is disabled because it is socketed in the inactive weapon set.
+Path of Building Community Fork v
+Please update currency rates to sort by price. Falling back to Stat Value sort.
+PoB Community Fork
+PoE Ninja Rate Limit Exceeded: %s
+Quality: %s+%d%%%s
+Reparse all the inputs incase they have been disabled or they have changed since loading the build or importing
+Ritualist
+Search for %s
+Select the item in which this skill is socketed.
+Show All Beasts
+Show All Beasts:
+Show All Spectres
+Show All Spectres:
+Socketed in:
+Sorted by %s
+Sorting... (%d%%)
+The Trader feature supports two modes of operation depending on the authorization availability.\nYou can click this button to authorize PoB by logging in.\n\n^2Session Mode^7\n- Requires authorization on pathofexile.com.\n- You can search, compare, and quickly import items without leaving Path of Building.\n- You can select an item and search it directly.\n- You can generate and perform searches for the private leagues you are participating.\n\n^xFF9922No Session Mode^7\n- Doesn't require authorization.\n- You cannot search and compare items in Path of Building.\n- You can generate weighted search URLs but have to visit the trade site and manually import items.\n- You can only generate weighted searches for public leagues. (Generated searches can be modified\non trade site to work on other leagues and realms)
+The total life of your Spectres that can be taken before yours (used by jinxed juju)
+The tree has been converted to %s.\nNote that some or all of the passives may have been de-allocated due to changes in the tree.\n\nYou can switch back to the old tree using the tree selector at the bottom left.
+This build has unsaved changes.\nDo you want to save them before exiting?
+This build has unsaved changes.\nDo you want to save them before updating?
+This build has unsaved changes.\nDo you want to save them now?
+This is a special group created for the '%s^7' skill,\nwhich is being provided by %s.\nYou cannot delete this group, but it will disappear if you un-allocate the node.
+This is a special group created for the '%s^7' skill,\nwhich is being provided by %s.\nYou cannot delete this group, but it will disappear if you un-equip the item.
+This is a special group created for the enemy explosion effect,\nwhich comes from the following sources:
+This will allow the skill to benefit from modifiers on the item that affect socketed gems.
+To import a build it must be exported with \"Export support\" enabled in the import/export tab\nAuras with the highest effect will take priority, your curses will take priority over a support's\n\nAll of these effects can be found in the Calcs tab
+Total Spectre Life:
+Update Currency Conversion Rates
+Updates are limited to once per hour and not necessary more than once per day
+Usage Tips:\n- You can copy/paste socket groups using Ctrl+C and Ctrl+V.\n- Ctrl + Click to enable/disable socket groups.\n- Ctrl + Right click to include/exclude in FullDPS calculations.\n- Right click to set as the Main skill group.\n
+Using Fallback Error while fetching league list: %s
+Warning: ^7Developer Mode active!\nThe program is currently running in developer\nmode, which is not intended for normal use.\nIf you are not expecting this, then you may have\nset up the program from the source .zip instead\nof using one of the installers. If that is the case,\nplease reinstall using one of the installers from\nthe \"Releases\" section of the GitHub page.
+Warning: some or all of the passives may be de-allocated due to changes in the tree.\n\nConvert will replace all trees that are not Version %s.\nThis action cannot be undone.
+Warning: some or all of the passives may be de-allocated due to changes in the tree.\n\nConvert will replace all trees that are not Version %s.\nThis action cannot be undone.\n
+Warning: some or all of the passives may be de-allocated due to changes in the tree.\n\nConvert will replace your current tree.\nCopy + Convert will backup your current tree.\n
+Warning:^7 Converting a build to a different game version may have side effects.\nFor example, if the passive tree has changed, then some passives may be deallocated.\nYou should create a backup copy of the build before proceeding.\n
+Weapon 1 (Swap)
+Weapon 2 (Swap)
+Weighted Sum searches will always sort using descending weighted sum\nAdditional post filtering options can be done these include:\nHighest Stat Value - Sort from highest to lowest Stat Value change of equipping item\nHighest Stat Value / Price - Sorts from highest to lowest by estimated Stat Value per currency\nLowest Price - Sorts from lowest to highest price of retrieved items\nHighest Weight - Displays the order retrieved from trade
+Whisper for %s
+You can switch attributes quicker by holding hotkeys while allocating:\n%s\"1\" or \"I\" for Intelligence, %s\"2\" or \"S\" for Strength, %s\"3\" or \"D\" for Dexterity\n\n%sRight-click ^8an allocated node to toggle attribute types or to set an\nunallocated node to your last used attribute\n\n
+You can use Ctrl +/- (or Ctrl+Scroll) to zoom in and out and Ctrl+0 to reset.\nThis field also supports different colors.  Using the caret symbol (^) followed by a Hex code or a number (0-9) will set the color.\nBelow are some common color codes PoB uses:\t
+You cannot add support gems to this group, but support gems in\nany other group socketed into %s\nwill automatically apply to the skill.
+You cannot pay Life costs of skills while you have Energy Shield and Eternal Life allocated
+^7Skill: %s%s

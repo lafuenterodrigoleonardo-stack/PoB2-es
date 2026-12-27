@@ -1,0 +1,568 @@
+%d Ascendancy node to be refunded. ~ %d nodo de Ascendencia por reembolsar.
+%d Ascendancy nodes to be refunded. ~ %d nodos de Ascendencia por reembolsar.
+%d Passive node to be refunded. ~ %d nodo pasivo por reembolsar.
+%d Passive nodes to be refunded. ~ %d nodos pasivos por reembolsar.
+%d Tiers ~ %d niveles
+%d Warnings ~ %d advertencias
+(Beta) ~ (Beta)
+(Copy) ~ (Copia)
+(Disabled) ~ (Desactivado)
+(Superseded) ~ (Reemplazado)
+(Unsupported) ~ (No compatible)
+(Cannot apply to any of the active skills) ~ (No se puede aplicar a ninguna habilidad activa)
+<< Back ~ << Atrás
+<No skills added yet> ~ <Aún no hay habilidades>
+A file already exists at:\n%s\n\nOverwrite it? ~ Ya existe un archivo en:\n%s\n\n¿Sobrescribirlo?
+A folder cannot be copied into itself. ~ Una carpeta no puede copiarse dentro de sí misma.
+A folder cannot be moved into itself. ~ Una carpeta no puede moverse dentro de sí misma.
+ARMOUR ~ ARMADURA
+About ~ Acerca de
+Account name is incorrect. ~ El nombre de la cuenta es incorrecto.
+Account profile is private. ~ El perfil de la cuenta es privado.
+Activating this charm will give you: ~ Activar este amuleto menor te dará:
+Activating this flask will give you: ~ Activar este frasco te dará:
+Active Mines: ~ Minas activas:
+Add ~ Añadir
+Add Item Text ~ Añadir texto de objeto
+Add Modifier to Item ~ Añadir modificador al objeto
+Add modifier... ~ Añadir modificador...
+Add to build ~ Añadir a la build
+Added Passives: ~ Pasivas añadidas:
+All ~ Todo
+All gems default to their highest valid non-corrupted gem level. ~ Todas las gemas usan por defecto su nivel no corrupto más alto válido.
+Allocate ~ Asignar
+Allocating %s changes nothing. ~ Asignar %s no cambia nada.
+Amulet ~ Amuleto
+Anoint 2... ~ Ungir 2...
+Anoint 3... ~ Ungir 3...
+Anoint 4... ~ Ungir 4...
+Anoint Item ~ Ungir objeto
+Anoint... ~ Ungir...
+Anointing ~ Unción
+Any ~ Cualquiera
+Application options ~ Opciones de la aplicación
+Area Damage ~ Daño de área
+Arm 1 ~ Brazo 1
+Arm 2 ~ Brazo 2
+Armour ~ Armadura
+Armour: %s%d ~ Armadura: %s%d
+Ascendancy: %s ~ Ascendencia: %s
+At +20% Quality: ~ Con +20% de calidad:
+Attacks per Second: %s%.2f ~ Ataques por segundo: %s%.2f
+Attributes in Radius: %s ~ Atributos en el radio: %s
+Authenticated ~ Autenticado
+Authentication failed: %s ~ Error de autenticación: %s
+Author ~ Autor
+Author name ~ Nombre del autor
+Authorize with Path of Exile ~ Autorizar con Path of Exile
+Auto ~ Auto
+Available Beasts: ~ Bestias disponibles:
+Available Spectres: ~ Espectros disponibles:
+Average Hit ~ Golpe medio
+BLOCK ~ BLOQUEO
+Base: ~ Base:
+Beast Library ~ Biblioteca de bestias
+Beasts in Build: ~ Bestias en la build:
+Belt ~ Cinturón
+Bleed DPS ~ DPS de sangrado
+Block: %s%d%% ~ Bloqueo: %s%d%%
+Body Armour ~ Pechera
+Bold ~ Negrita
+Boots ~ Botas
+Both ~ Ambos
+Brand Damage ~ Daño de marcas
+Build Import ~ Importar build
+Build Sharing ~ Compartir build
+Build file exported successfully to:\n%s ~ Archivo de build exportado a:\n%s
+Build name ~ Nombre de la build
+Build save path: ~ Carpeta de builds:
+Build-related options ~ Opciones de las builds
+Building Power Report... ~ Generando informe de potencia...
+Building Power Report... (%d%%) ~ Generando informe de potencia... (%d%%)
+CHAOS ~ CAOS
+COLD ~ FRÍO
+Calcs ~ Cálculos
+Cancel ~ Cancelar
+Chance to Block: %s%d%% ~ Probabilidad de bloqueo: %s%d%%
+Change Settings Path ~ Cambiar carpeta de ajustes
+Channelling Damage ~ Daño de canalización
+Character Import ~ Importar personaje
+Character import status: %s ~ Estado de la importación: %s
+Character list successfully retrieved. ~ Lista de personajes obtenida.
+Charges ~ Cargas
+Charm 1 ~ Amuleto menor 1
+Charm 2 ~ Amuleto menor 2
+Charm 3 ~ Amuleto menor 3
+Charm Slots: %s%d ~ Ranuras de amuletos menores: %s%d
+Check for Update ~ Buscar actualización
+Check that the item's title and base name are in the correct format. ~ Comprueba que el título y la base del objeto tengan el formato correcto.
+Choose Attribute ~ Elegir atributo
+Choose character to import data from: ~ Elige el personaje del que importar:
+Class Change ~ Cambio de clase
+Class: %s ~ Clase: %s
+Clear ~ Limpiar
+Close ~ Cerrar
+Code ~ Código
+Code is valid ~ El código es válido
+Cold ~ Frío
+Colour ~ Color
+Combined DPS ~ DPS combinado
+Companion ~ Compañero
+Compare ~ Comparar
+Compare: ~ Comparar:
+Configuration ~ Configuración
+Connect Path ~ Conectar ruta
+Connection Protocol: ~ Protocolo de conexión:
+Conqueror: ~ Conquistador:
+Continue ~ Continuar
+Convert ~ Convertir
+Convert all to Version %s ~ Convertir todo a la versión %s
+Convert all trees to %s ~ Convertir todos los árboles a %s
+Convert to %s ~ Convertir a %s
+Convert to Version %s ~ Convertir a la versión %s
+Copy ~ Copiar
+Copy + Convert ~ Copiar y convertir
+Copy Next Trade URL ~ Copiar siguiente URL de comercio
+Copy Trade URL ~ Copiar URL de comercio
+Copy augments onto display item: ~ Copiar aumentos al objeto mostrado:
+Corrupt... ~ Corromper...
+Corrupt: ~ Corromper:
+Corrupted ~ Corrupto
+Corrupted Item ~ Objeto corrupto
+Corrupted Maximum ~ Máximo corrupto
+Corruption ~ Corrupción
+Couldn't copy '%s' to '%s': %s ~ No se pudo copiar '%s' a '%s': %s
+Couldn't create '%s' : %s ~ No se pudo crear '%s': %s
+Couldn't create '%s': %s ~ No se pudo crear '%s': %s
+Couldn't delete '%s': %s ~ No se pudo eliminar '%s': %s
+Couldn't move '%s' to '%s': %s ~ No se pudo mover '%s' a '%s': %s
+Count ~ Cantidad
+Count: ~ Cantidad:
+Craft Item ~ Crear objeto
+Craft item... ~ Crear objeto...
+Create ~ Crear
+Create Custom Item from Text ~ Crear objeto desde texto
+Create custom... ~ Crear personalizado...
+Creating link... ~ Creando enlace...
+Critical Hit Chance: %s%.2f%% ~ Probabilidad de crítico: %s%.2f%%
+Current build: ~ Build actual:
+Curses ~ Maldiciones
+Custom ~ Personalizado
+Custom: ~ Personalizado:
+DEFAULT ~ POR DEFECTO
+DEXTERITY ~ DESTREZA
+Deactivating this charm will give you: ~ Desactivar este amuleto menor te dará:
+Deactivating this flask will give you: ~ Desactivar este frasco te dará:
+Decimal separator: ~ Separador decimal:
+Default ~ Por defecto
+Default Attack ~ Ataque básico
+Default Item Set ~ Conjunto de objetos por defecto
+Default character level: ~ Nivel de personaje por defecto:
+Default gem level: ~ Nivel de gema por defecto:
+Default gem quality: ~ Calidad de gema por defecto:
+Default item affix quality: ~ Calidad de afijos por defecto:
+Default item quality: ~ Calidad de objeto por defecto:
+Defences from Shield ~ Defensas del escudo
+Delete ~ Eliminar
+Delete all equipped items when importing. ~ Eliminar el equipo actual al importar.
+Delete all existing jewels when importing. ~ Eliminar las joyas actuales al importar.
+Delete all existing skills when importing. ~ Eliminar las habilidades actuales al importar.
+Delete equipment: ~ Borrar equipo:
+Delete jewels: ~ Borrar joyas:
+Delete skills: ~ Borrar habilidades:
+Description: ~ Descripción:
+Desired Nodes ~ Nodos deseados
+Devotion ~ Devoción
+Devotion modifiers: ~ Modificadores de devoción:
+Dexterity ~ Destreza
+Disable control scroll interaction: ~ No usar la rueda en los controles:
+Disabled ~ Desactivado
+Disabling this gem will give you: ~ Desactivar esta gema te dará:
+Disabling this group will give you: ~ Desactivar este grupo te dará:
+Dismiss ~ Descartar
+DoT DPS ~ DPS en el tiempo
+Don't Save ~ No guardar
+Done ~ Listo
+Duration ~ Duración
+Duration of Curses ~ Duración de maldiciones
+ENERGY SHIELD ~ ESCUDO DE ENERGÍA
+EVASION ~ EVASIÓN
+Each file holds one passive tree, one skill set and one item set. ~ Cada archivo contiene un árbol pasivo, un conjunto de habilidades y uno de objetos.
+Edit Item Text ~ Editar texto del objeto
+Edit Note ~ Editar nota
+Edit... ~ Editar...
+Effect of non-Damaging Ailments ~ Efecto de estados sin daño
+Effective Hit Pool ~ Aguante efectivo
+Effective charm stats: ~ Estadísticas efectivas del amuleto menor:
+Effective flask stats: ~ Estadísticas efectivas del frasco:
+Elemental Ailment Duration ~ Duración de estados elementales
+Elemental DPS: %s%.1f ~ DPS elemental: %s%.1f
+Elemental Damage ~ Daño elemental
+Elemental Damage: ~ Daño elemental:
+Elemental Resistances ~ Resistencias elementales
+Emotion ~ Emoción
+Enable ~ Activar
+Enabled: ~ Activado:
+Enabling this gem will give you: ~ Activar esta gema te dará:
+Enabling this group will give you: ~ Activar este grupo te dará:
+Enchant # ~ Encantamiento #
+Enchant: ~ Encantar:
+Enchants ~ Encantamientos
+Energy Shield ~ Escudo de energía
+Energy Shield and Mana ~ Escudo de energía y maná
+Energy Shield: %s%d ~ Escudo de energía: %s%d
+Enter folder name: ~ Nombre de la carpeta:
+Enter name for this passive tree: ~ Nombre para este árbol pasivo:
+Enter new build name: ~ Nuevo nombre de la build:
+Enter passive tree link: ~ Enlace del árbol pasivo:
+Equipped items: ~ Objetos equipados:
+Equipping this item in %s will give you:%s ~ Equipar este objeto en %s te dará:%s
+Error ~ Error
+Error creating link:\n%s ~ Error al crear el enlace:\n%s
+Error fetching league list, default league will be used\n%s ~ Error al obtener las ligas; se usará la liga por defecto\n%s
+Error importing character data, try again (%s) ~ Error al importar el personaje, inténtalo de nuevo (%s)
+Error processing character data, try again later. ~ Error al procesar el personaje, inténtalo más tarde.
+Error processing character list, try again later ~ Error al procesar la lista de personajes, inténtalo más tarde
+Error retrieving character list, try again (%s) ~ Error al obtener los personajes, inténtalo de nuevo (%s)
+Essence ~ Esencia
+Evasion ~ Evasión
+Evasion Rating ~ Índice de evasión
+Evasion Rating: %s%d ~ Índice de evasión: %s%d
+Exclusive to: %s ~ Exclusivo de: %s
+Experience multiplier: ~ Multiplicador de experiencia:
+Export All Loadouts ~ Exportar todo
+Export Selected Sets ~ Exp. selección
+Export Support ~ Exportar apoyo
+Export Tree ~ Exportar árbol
+Export to in-game build planner ~ Exportar al planificador del juego
+FIRE ~ FUEGO
+Failed to get PoEURL link. Try again later. ~ No se pudo obtener el enlace PoEURL. Inténtalo más tarde.
+Failed to import build for comparison. ~ No se pudo importar la build para comparar.
+Failed to retrieve character data, try again. ~ No se pudo obtener el personaje, inténtalo de nuevo.
+Fallback Nodes ~ Nodos alternativos
+Filter Nodes: ~ Filtrar nodos:
+Find Timeless Jewel ~ Buscar joya atemporal
+Find a Timeless Jewel ~ Buscar una joya atemporal
+Fire ~ Fuego
+Flask 1 ~ Frasco 1
+Flask 2 ~ Frasco 2
+Folder: ~ Carpeta:
+From ~ Desde
+Full DPS ~ DPS total
+Game Version ~ Versión del juego
+Game Version: %s ~ Versión del juego: %s
+Gem ~ Gema
+Gem Level ~ Nivel de gema
+Gem Level: ~ Nivel de gema:
+Gem Options ~ Opciones de gemas
+Gem name: ~ Nombre de gema:
+Generate ~ Generar
+Gloves ~ Guantes
+Green & Blue ~ Verde y azul
+Helmet ~ Casco
+Help (web) ~ Ayuda (web)
+Hex colour for highlight nodes: ~ Color hex de nodos resaltados:
+Hex colour for negative values: ~ Color hex de valores negativos:
+Hex colour for positive values: ~ Color hex de valores positivos:
+Hide Power Report ~ Ocultar informe de potencia
+Hit DPS ~ DPS de golpes
+INTELLIGENCE ~ INTELIGENCIA
+Ignite DPS ~ DPS de ignición
+Ignore items and skills in weapon swap. ~ Ignorar objetos y habilidades del cambio de arma.
+Ignore weapon swap: ~ Ignorar cambio de arma:
+Import ~ Importar
+Import Error ~ Error de importación
+Import Tree ~ Importar árbol
+Import as comparison ~ Importar para comparar
+Import from: ~ Importar desde:
+Import to a new build ~ Importar en una build nueva
+Import to this build ~ Importar en esta build
+Import/Export Build ~ Importar/Exportar
+Import: ~ Importar:
+Importing the passive tree will overwrite your current tree. ~ Importar el árbol pasivo sobrescribirá el actual.
+Inactive Gems: ~ Gemas inactivas:
+Include in Full DPS: ~ Incluir en DPS total:
+Intelligence ~ Inteligencia
+Invalid JSON format (character missing) ~ JSON no válido (falta el personaje)
+Invalid JSON format (decode error) ~ JSON no válido (error de lectura)
+Invalid JSON format (equipment or passives missing) ~ JSON no válido (faltan equipo o pasivas)
+Invalid input ~ Entrada no válida
+Invert slider scroll direction: ~ Invertir rueda en deslizadores:
+Italic ~ Cursiva
+Item ~ Objeto
+Item base is not supported by the current version. ~ Esta versión no admite la base del objeto.
+Item set: ~ Conjunto de objetos:
+Items ~ Objetos
+Items and Skills ~ Objetos y habilidades
+Items and skills successfully imported. ~ Objetos y habilidades importados.
+JSON is valid ~ El JSON es válido
+Jewel ~ Joya
+Jewel Socket ~ Hueco de joya
+Jewel Socket: ~ Hueco de joya:
+Jewel Type: ~ Tipo de joya:
+Jewel sockets: %d ~ Huecos de joya: %d
+LIFE ~ VIDA
+LIGHTNING ~ RAYO
+Label ~ Etiqueta
+Language: ~ Idioma:
+Large ~ Grande
+Lasts %s%.2f ^x7F7F7FSeconds ~ Dura %s%.2f ^x7F7F7Fsegundos
+League: ~ Liga:
+Leg 1 ~ Pierna 1
+Leg 2 ~ Pierna 2
+Level ~ Nivel
+Level: ~ Nivel:
+Level: %d ~ Nivel: %d
+Level: %d to %d ~ Nivel: %d a %d
+Life ~ Vida
+Lightning ~ Rayo
+Limit of Node distance to search (lower = faster) ~ Distancia máxima de búsqueda (menor = más rápido)
+Limited to: %d ~ Limitado a: %d
+Limited to: ^7%s ~ Limitado a: ^7%s
+Loadout export ~ Exportar configuración
+Logout from Path of Exile API ~ Cerrar sesión de la API
+MAGIC ~ MÁGICO
+MOVEMENT SPEED ~ VELOCIDAD DE MOVIMIENTO
+Magic ~ Mágico
+Main Skill: ~ Habilidad principal:
+Make sure the save folder exists and is writable. ~ Comprueba que la carpeta exista y permita escribir.
+Mana ~ Maná
+Mana Regen ~ Regen. de maná
+Manage Beasts... ~ Gestionar bestias...
+Manage Item Sets ~ Gestionar conjuntos de objetos
+Manage Loadouts ~ Gestionar configuraciones
+Manage Passive Trees ~ Gestionar árboles pasivos
+Manage Skill Sets ~ Gestionar conjuntos de habilidades
+Manage Spectres... ~ Gestionar espectros...
+Manage... ~ Gestionar...
+Manual ~ Manual
+Match Character Level ~ Igualar nivel del personaje
+Max ~ Máx.
+Maximum ~ Máximo
+Medium ~ Mediano
+Min ~ Mín.
+Mines: ~ Minas:
+Minimum Node Weight: ~ Peso mínimo de nodo:
+Minion ~ Esbirro
+Minion Attack and Cast Speed ~ Vel. de ataque y lanzamiento de esbirros
+Minion Stats ~ Estadísticas de esbirros
+Minion: ~ Esbirro:
+Mirrored ~ Reflejado
+Modifier sorting: ~ Orden de modificadores:
+Modifier: ~ Modificador:
+Monster Stats ~ Estadísticas de monstruos
+NORMAL ~ NORMAL
+Name ~ Nombre
+New ~ Nueva
+New Folder ~ Nueva carpeta
+New Folder... ~ Nueva carpeta...
+No available variants ~ No hay variantes
+No update available\nYou are running the latest version. ~ No hay actualizaciones\nTienes la última versión.
+Node Distance: ~ Distancia de nodos:
+Node Power colours: ~ Colores de potencia de nodos:
+None ~ Ninguno
+Normal ~ Normal
+Normal Maximum ~ Máximo normal
+Not Corrupted ~ No corrupto
+Not authenticated ~ Sin autenticar
+Not yet available ~ Aún no disponible
+Note: this code can be very long; you can use 'Share' to shrink it. ~ Nota: este código puede ser muy largo; usa 'Compartir' para acortarlo.
+Notes ~ Notas
+Ok ~ Aceptar
+Open ~ Abrir
+Open Folder ~ Abrir carpeta
+Open the BuildPlanner export folder. ~ Abrir la carpeta de exportación.
+Options ~ Opciones
+Overwrite ~ Sobrescribir
+Overwrite? ~ ¿Sobrescribir?
+Party ~ Grupo
+Passive Skills in Radius also grant ~ Las pasivas en el radio también otorgan
+Passive Tree and Jewels ~ Árbol pasivo y joyas
+Passive tree and jewels successfully imported. ~ Árbol pasivo y joyas importados.
+Passive tree link: ~ Enlace del árbol pasivo:
+Passive tree: ~ Árbol pasivo:
+Paste the URL in a web browser to search. ~ Pega la URL en un navegador para buscar.
+Path ~ Ruta
+Physical Damage: %s%d-%d (%.1f DPS) ~ Daño físico: %s%d-%d (%.1f DPS)
+Player: ~ Jugador:
+Points used: %d ~ Puntos usados: %d
+Poison DPS ~ DPS de veneno
+Prefix ~ Prefijo
+Primary Node Weight: ~ Peso de nodo principal:
+Protect allocated nodes during search. ~ Proteger nodos asignados al buscar.
+Protect allocated nodes from changing: ~ Proteger nodos asignados:
+Proxy server: ~ Servidor proxy:
+Quality: ~ Calidad:
+Quality: %s+%d%% ~ Calidad: %s+%d%%
+RARE ~ RARO
+RESISTS ~ RESISTENCIAS
+Radius ~ Radio
+Radius: ^7%s ~ Radio: ^7%s
+Rage ~ Furia
+Rare ~ Raro
+Rare Templates ~ Plantillas raras
+Rarity: ~ Rareza:
+Recovers %s%d ^x7F7F7FLife instantly ~ Recupera %s%d ^x7F7F7Fde vida al instante
+Recovers %s%d ^x7F7F7FMana instantly ~ Recupera %s%d ^x7F7F7Fde maná al instante
+Recovery ~ Recuperación
+Red & Blue ~ Rojo y azul
+Red & Green ~ Rojo y verde
+Regular ~ Normal
+Relic ~ Reliquia
+Reload Time: %s%.2f ~ Tiempo de recarga: %s%.2f
+Remove ~ Quitar
+Remove this gem. ~ Quitar esta gema.
+Removing this item from %s will give you: ~ Quitar este objeto de %s te dará:
+Rename ~ Renombrar
+Requests are being sent too fast, try again in %s seconds. ~ Demasiadas peticiones, inténtalo en %s segundos.
+Required ~ Obligatorio
+Requires %s ~ Requiere %s
+Requires Class %s%s ~ Requiere la clase %s%s
+Requires: %s ~ Requiere: %s
+Requires: Level %d ~ Requiere: nivel %d
+Reservation ~ Reserva
+Reset ~ Restablecer
+Reset Tree ~ Reiniciar árbol
+Retrieving character data... ~ Obteniendo datos del personaje...
+Retrieving character list... ~ Obteniendo lista de personajes...
+Ring ~ Anillo
+Ring 1 ~ Anillo 1
+Ring 2 ~ Anillo 2
+Ring 3 ~ Anillo 3
+Rune #%d ~ Runa #%d
+STRENGTH ~ FUERZA
+Save ~ Guardar
+Save As ~ Como...
+Save Changes ~ Guardar cambios
+Save an empty note to remove it. ~ Guarda una nota vacía para quitarla.
+Search ~ Buscar
+Search Results: ~ Resultados:
+Search for Node: ~ Buscar nodo:
+Secondary Node Weight: ~ Peso de nodo secundario:
+Set 1 ~ Set 1
+Set 1: ~ Set 1:
+Set 2 ~ Set 2
+Set 2: ~ Set 2:
+Share ~ Compartir
+Show Animations: ~ Mostrar animaciones:
+Show Node Power: ~ Potencia de nodos:
+Show Power Report ~ Ver informe de potencia
+Show all item affixes sliders: ~ Ver todos los deslizadores de afijos:
+Show build name in window title: ~ Nombre de build en el título:
+Show build warnings: ~ Mostrar advertencias de build:
+Show full path ~ Ver ruta completa
+Show legacy gems: ~ Mostrar gemas antiguas:
+Show support gems: ~ Mostrar gemas de apoyo:
+Show thousands separators: ~ Separador de miles:
+Show tooltips only for affected slots: ~ Ayudas solo en ranuras afectadas:
+Sign-in is required. ~ Es necesario iniciar sesión.
+Similar Builds ~ Builds similares
+Skill ~ Habilidad
+Skill Cost ~ Coste de habilidad
+Skill disabled: ~ Habilidad desactivada:
+Skill set: ~ Conjunto de habilidades:
+Skill: ~ Habilidad:
+Skills ~ Habilidades
+Small ~ Pequeño
+Socket ~ Hueco
+Socket #%d ~ Hueco #%d
+Socketed Jewel Effect: ~ Efecto de la joya engarzada:
+Sockets: %s ~ Huecos: %s
+Sort by %s ~ Ordenar por %s
+Sort by: ~ Ordenar por:
+Sort gems by DPS: ~ Ordenar gemas por DPS:
+Source: ~ Origen:
+Spectre ~ Espectro
+Spectre Library ~ Biblioteca de espectros
+Spectres in Build: ~ Espectros en la build:
+Spectres: ~ Espectros:
+Spirit: %s%d ~ Espíritu: %s%d
+Stages: ~ Etapas:
+Start ~ Iniciar
+Stat ~ Estadística
+Strength ~ Fuerza
+Success ~ Éxito
+Suffix ~ Sufijo
+Switching to this tree will give you: ~ Cambiar a este árbol te dará:
+Tags: %s ~ Etiquetas: %s
+The account has no characters to import. ~ La cuenta no tiene personajes que importar.
+The item is invalid. ~ El objeto no es válido.
+This skill cannot be used with the weapons equipped in Set %d. ~ Esta habilidad no sirve con las armas del set %d.
+Thousands separator: ~ Carácter de miles:
+Tip: Press Ctrl+D to disable the display of stat differences. ~ Consejo: pulsa Ctrl+D para ocultar las diferencias.
+Tip: Press Ctrl+D to enable the display of stat differences. ~ Consejo: pulsa Ctrl+D para mostrar las diferencias.
+To import a build, enter URL or code here: ~ Para importar una build, pega la URL o el código:
+To start importing a character, select your character's realm: ~ Para importar un personaje, elige su región:
+Total DPS: %s%.1f ~ DPS total: %s%.1f
+Totem Damage ~ Daño de tótems
+Trade for these items ~ Buscar estos objetos
+Tree ~ Árbol
+Tree Converted ~ Árbol convertido
+Twice Corrupted ~ Doblemente corrupto
+UI scaling override: ~ Escala de la interfaz:
+UNIQUE ~ ÚNICO
+URL is valid (%s) ~ URL válida (%s)
+Underline ~ Subrayado
+Unique ~ Único
+Uniques ~ Únicos
+Unknown ~ Desconocido
+Unknown Item ~ Objeto desconocido
+Unknown Passive Tree Version ~ Versión de árbol desconocida
+Unnamed Build ~ Build sin nombre
+Unreserved Life ~ Vida sin reservar
+Unreserved Mana ~ Maná sin reservar
+Unreserved life ~ Vida sin reservar
+Update ~ Actualizar
+Update Available ~ Actualización disponible
+Update Ready ~ Actualización lista
+Update check failed!\n%s ~ ¡Error al buscar actualizaciones!\n%s
+Use system default ~ Usar la del sistema
+Variant: %s ~ Variante: %s
+Variant: %s (%d variants) ~ Variante: %s (%d variantes)
+Variants: %s ~ Variantes: %s
+Version %s (%s) ~ Versión %s (%s)
+Version history: ~ Historial de versiones:
+Version: ~ Versión:
+Version: %s ~ Versión: %s
+Version: %s%s ~ Versión: %s%s
+Weapon 1 ~ Arma 1
+Weapon 1 Swap ~ Arma 1 (cambio)
+Weapon 2 ~ Arma 2
+Weapon 2 Swap ~ Arma 2 (cambio)
+Weapon Range: %s%.1f ^x7F7F7Fmetres ~ Alcance del arma: %s%.1f ^x7F7F7Fmetros
+Weapon Set: ~ Set de armas:
+You are exceeding jewel limit with the jewel %s ~ Superas el límite de joyas con %s
+You can click to select a row so that search begins from there. ~ Haz clic en una fila para empezar la búsqueda desde ahí.
+You do not have enough %s to use: %s ~ No tienes suficiente %s para usar: %s
+You do not have enough %s%% to use: %s ~ No tienes suficiente %s%% para usar: %s
+You have too many gems in your %s socket group ~ Tienes demasiadas gemas en el grupo %s
+^7Custom: ~ ^7Personalizado:
+Average Damage ~ Daño medio
+Average Burst Damage ~ Daño medio de ráfaga
+Burst Damage ~ Daño de ráfaga
+Attack Rate ~ Ataques por seg.
+Cast Rate ~ Lanzamientos por seg.
+Attack/Cast Rate ~ Vel. de ataque/lanz.
+Crit Chance ~ Prob. de crítico
+Effective Crit Chance ~ Prob. de crítico efectiva
+Crit Multiplier ~ Multiplicador de crítico
+Chance to Hit ~ Prob. de acierto
+Hit Chance ~ Prob. de acierto
+Phys Max Hit ~ Golpe físico máximo
+Fire Max Hit ~ Golpe de fuego máximo
+Cold Max Hit ~ Golpe de frío máximo
+Lightning Max Hit ~ Golpe de rayo máximo
+Elemental Max Hit ~ Golpe elemental máximo
+Chaos Max Hit ~ Golpe de caos máximo
+Total Spirit ~ Espíritu total
+Total Life ~ Vida total
+%Inc Life ~ % de vida aumentada
+Total Mana ~ Maná total
+Evasion rating ~ Índice de evasión
+Phys. Damage Reduction ~ Reducción de daño físico
+Fire Resistance ~ Resistencia al fuego
+Cold Resistance ~ Resistencia al frío
+Lightning Resistance ~ Resistencia al rayo
+Chaos Resistance ~ Resistencia al caos
+Movement Speed Modifier ~ Modif. de movimiento
+Presence Radius ~ Radio de presencia

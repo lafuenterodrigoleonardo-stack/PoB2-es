@@ -1,0 +1,500 @@
+451|Daño de ^x3F6DB3frío^7 obtenido por Ojo del invierno:
+452|Daño de ^xADAA47rayo^7 obtenido por Ojo del invierno:
+453|Daño de ^xB97123fuego^7 obtenido por Ojo del invierno:
+454|Ojo del invierno ha pasado sobre un efecto u orbe de ^x3F6DB3frío^7.
+455|Ojo del invierno ha pasado sobre un efecto u orbe de ^xADAA47rayo^7.
+456|Ojo del invierno ha pasado sobre un efecto u orbe de ^xB97123fuego^7.
+457|Ojo del invierno:
+458|Final (todos los golpes usan el final)
+459|Solo final
+460|Resist. al fuego
+461|¿Habilidad de fuego usada recientemente?
+462|Enlace de llamas
+463|Muro de llamas
+464|Muro de llamas:
+465|Frascos
+466|Carne y piedra
+467|Golpe parpadeante
+468|Golpe parpadeante:
+469|Para DPS efectivo
+470|Frenesí
+471|Cargador nuevo I
+472|Cargador nuevo II
+473|Carne fresca
+474|Carne fresca:
+475|Escudo de escarcha
+476|Escudo de escarcha:
+477|¿Ganaste una carga de frenesí recientemente?
+478|¿Ganaste una carga de poder recientemente?
+479|Velocidad de movimiento de Esprint arriesgado
+480|General
+481|Marca genérica:
+482|Acumulaciones de Locura gloriosa
+483|El beneficio de Estela del gran presagio del tiempo otorga:\n10% más de velocidad de acción\nAfecta al jugador y a los aliados\nDura 8 s de base con 10 s de enfriamiento
+484|Gran presagio del tiempo:
+485|Guardia
+486|El beneficio de Estela del presagio del tiempo otorga:\n10% más de velocidad de acción\nAfecta al jugador, aliados y enemigos en un radio pequeño\nDura 8 s de base con 20 s de enfriamiento
+487|Presagio del tiempo:
+488|¿Ravenous ha consumido un cadáver?
+489|¿Ha muerto un esbirro recientemente?
+490|¿Has bloqueado activamente recientemente?
+491|¿Has atacado recientemente?
+492|¿Has bloqueado recientemente?
+493|¿Has bloqueado un hechizo recientemente?
+494|¿Has bloqueado un ataque recientemente?
+495|¿Has lanzado un hechizo recientemente?
+496|¿Has lanzado un hechizo en el último segundo?
+497|¿Has hecho un crítico recientemente?
+498|¿Has hecho un crítico en los últimos 8 s?
+499|¿Has maldecido a un enemigo recientemente?
+500|¿Has detonado una mina recientemente?
+501|¿Has rodado para esquivar recientemente?
+502|¿Has golpeado recientemente con tu arma?
+503|¿Has golpeado recientemente?
+504|¿Has golpeado con un ataque de proyectil recientemente?
+505|¿Has golpeado con un hechizo recientemente?
+506|¿Has matado recientemente?
+507|¿Has matado en los últimos 3 segundos?
+508|¿Has enlazado recientemente?
+509|¿Has golpeado cuerpo a cuerpo recientemente?
+510|¿Has parado un golpe recientemente?
+511|¿Has clavado a un enemigo recientemente?
+512|¿Has recargado recientemente?
+513|¿Has aturdido a un enemigo recientemente?
+514|¿Has invocado un tótem recientemente?
+515|¿Has suprimido recientemente?
+516|¿Has activado una trampa recientemente?
+517|¿Has desencadenado una habilidad recientemente?
+518|¿Has ^x3F6DB3enfriado ^7a un enemigo recientemente?
+519|¿Has ^x3F6DB3congelado ^7a un enemigo recientemente?
+520|¿Has ^x3F6DB3hecho añicos ^7a un enemigo recientemente?
+521|¿Has ^xADAA47electrocutado ^7a un enemigo recientemente?
+522|¿Has ^xB97123quemado ^7a un enemigo recientemente?
+523|¿Has recibido un crítico recientemente?
+524|¿Te han golpeado recientemente?
+525|¿Te ha golpeado un ataque recientemente?
+526|¿Te han aturdido recientemente?
+527|¿Te ha golpeado ^x3F6DB3frío ^7recientemente?
+528|¿Te ha golpeado ^xADAA47rayo ^7recientemente?
+529|¿Te ha golpeado ^xB97123fuego ^7recientemente?
+530|¿Has lanzado Carrera recientemente?
+531|¿Has hecho un golpe no crítico recientemente?
+532|¿Has dejado de recibir daño en el tiempo recientemente?
+533|¿Has recibido daño de hechizos recientemente?
+534|¿Has recibido un golpe salvaje recientemente?
+535|¿Has lanzado una trampa o mina recientemente?
+536|¿Has usado una habilidad de marca recientemente?
+537|¿Has usado una marca recientemente?
+538|¿Has usado una habilidad de esbirros recientemente?
+539|¿Has usado una habilidad de movimiento recientemente?
+540|¿Has usado una habilidad recientemente?
+541|¿Has usado una habilidad de desplazamiento recientemente?
+542|¿Has usado una habilidad vaal recientemente?
+543|¿Has usado un grito de guerra recientemente?
+544|¿Has usado una habilidad de ^x3F6DB3frío ^7recientemente?
+545|¿Has usado una habilidad de ^xB97123fuego ^7recientemente?
+546|¿Tus heraldos han hecho un crítico recientemente?
+547|¿Tus esbirros han matado recientemente?
+548|¿Se han creado esbirros tuyos recientemente?
+549|¿Tus habilidades han hecho un crítico recientemente?
+550|¿Tus tótems han golpeado recientemente?
+551|¿Tus tótems han golpeado con un hechizo recientemente?
+552|¿Tus tótems han matado recientemente?
+553|Modo de Detiene corazones:
+554|Heraldo de agonía
+555|Heraldo de agonía:
+556|Heraldo de ceniza
+557|El daño base de ^xB97123quemadura ^7de Heraldo de ceniza es el 25% del daño sobrante.
+558|Heraldo de ceniza:
+559|Maleficio:
+560|Sustitución de Explosión de maleficio
+561|Forzar el mayor tipo de daño:
+562|Golpe
+563|Los golpes contra enemigos con debilidad crítica tienen hasta +10% de probabilidad de crítico.\nEsta opción permite además indicar el efecto de la debilidad crítica.
+564|Los golpes contra enemigos ^x3F6DB3quebradizos ^7tienen hasta +6% de probabilidad de crítico.\nEsta opción permite además indicar el efecto de ^x3F6DB3quebradizo.
+565|Acumulaciones de ^7escarcha
+566|¿Cuántos hechizos lanzados en los últimos 8 segundos?
+567|Enorme
+568|Nova de hielo de Virotes de escarcha
+569|Nova de hielo:
+570|Si tienes una fuente garantizada de ceguera, se aplica la más fuerte.
+571|Si tienes una fuente garantizada de Esquivo, se aplica la más fuerte. \nPuedes cambiarlo para ver distintos valores
+572|Si tienes una fuente garantizada de ^xADAA47debilitar^7,\nse aplica la más fuerte salvo que esta opción aplique un ^xADAA47debilitar mayor.
+573|Si tienes una fuente garantizada de ^xADAA47electrocución^7,\nse aplica la más fuerte salvo que esta opción aplique una ^xADAA47electrocución mayor.
+574|Ignición
+575|Quemando
+576|Ignorar límites de joyas
+577|¿Ignorar daño de golpe de habilidad?
+578|Ignora los efectos que desactivan objetos, como Bringer of Rain
+579|Ignora los límites de joyas
+580|Ignora valores fuera del rango 0-100; por defecto 100% si no se indica. \nLo más realista es igualar el % de gasto de tu Capa arcana.
+581|Empalar
+582|¿Has empalado a un enemigo recientemente?
+583|En combate
+584|Además de permitir los modificadores 'contra enemigos cegados',\n la ceguera aplica:\n -20% de precisión \n -20% de ^x33FF77evasión
+585|Además de permitir los modificadores 'contra enemigos mutilados',\n mutilar aplica:\n -30% de velocidad de movimiento \n -15% de ^x33FF77evasión
+586|Además de permitir los modificadores 'contra enemigos ^xADAA47electrocutados^7',\npermite indicar el efecto de la ^xADAA47electrocución ^7aplicada al enemigo.
+587|Además de permitir los modificadores 'mientras estás Esquivo',\nactiva el propio beneficio Esquivo:\n\t15% de prob. de evitar todo el daño de golpes\n\t30% más de velocidad de movimiento\nEl efecto decae con el tiempo.
+588|Además de permitir los modificadores 'sobre suelo consagrado',\nel suelo consagrado otorga 5% de regeneración de ^xE05030vida ^7a jugadores y aliados.
+589|Además de permitir los modificadores 'mientras tienes Oleada arcana',\nactiva el propio beneficio. (15% más de velocidad de lanzamiento y 20% más de regeneración de maná)
+590|Además de permitir los modificadores 'mientras tienes Embestida',\nactiva el propio beneficio. (20% más de velocidad de ataque, lanzamiento y movimiento)
+591|Además de permitir los modificadores 'mientras tus esbirros tienen Embestida',\nactiva el propio beneficio. (20% más de velocidad de ataque, lanzamiento y movimiento)
+592|Apoyo de Incisión:
+593|La incisión aplica 10% de prob. de sangrado al enemigo, hasta 10 acumulaciones.
+594|¿Incluir en ^x7070FFmaná ^7gastado recientemente?
+595|Incubando
+596|Crítico inexorable I
+597|Crítico inexorable II
+598|Apoyo de Crítico inexorable:
+599|Infectando
+600|Canalización infundida
+601|¿Infusión consumida recientemente?
+602|Infusión:
+603|Efecto inicial
+604|Intensificar:
+605|Intimidar es un perjuicio que inflige 10% más de daño recibido y 10% menos de daño infligido.
+606|Hacia la brecha
+607|Hacia la brecha:
+608|Enlace intuitivo
+609|¿Vuelo del ave activo?
+610|¿Poder del ave activo?
+611|¿Estandarte plantado?
+612|¿Bastión de esperanza activo?
+613|¿Agilidad felina activa?
+614|¿Sigilo felino activo?
+615|¿Intimidación del Campeón activa?
+616|¿Abrazar la locura activo?
+617|¿Carne fresca activa?
+618|¿Infusión activa?
+619|¿Golpes magmáticos activos?
+620|¿Péndulo de destrucción activo?
+621|¿Égida física agotada?
+622|¿Estela activa?:
+623|¿Hay un compañero en tu presencia?
+624|¿Armadura del enemigo rota?
+625|¿El sangrado está agravado?
+626|¿El enemigo está sangrando?
+627|¿El enemigo está cegado?
+628|¿El enemigo tiene debilidad crítica?
+629|¿El enemigo está aplastado?
+630|¿El enemigo está maldito?
+631|¿El enemigo está atontado?
+632|¿El enemigo está debilitado?
+633|¿El enemigo está expuesto al ^x3F6DB3frío?
+634|¿El enemigo está expuesto al ^xADAA47rayo?
+635|¿El enemigo está expuesto al ^xB97123fuego?
+636|¿El enemigo está muy aturdido?
+637|¿El enemigo está entorpecido?
+638|¿El enemigo está inmovilizado?
+639|¿El enemigo está intimidado?
+640|¿El enemigo está aislado?
+641|¿El enemigo está mutilado?
+642|¿El enemigo se mueve?
+643|¿El enemigo está pacificado?
+644|¿El enemigo está clavado?
+645|¿El enemigo está envenenado?
+646|¿El enemigo es raro?
+647|¿El enemigo está aturdido?
+648|¿El enemigo está provocado?
+649|¿El enemigo está inquieto?
+650|¿El enemigo está ^x3F6DB3quebradizo?
+651|¿El enemigo está ^x3F6DB3enfriado ^7por tus golpes?
+652|¿El enemigo está ^x3F6DB3enfriado?
+653|¿El enemigo está ^x3F6DB3congelado?
+654|¿El enemigo está ^xADAA47electrocutado?
+655|¿El enemigo está ^xADAA47debilitado?
+656|¿El enemigo está ^xADAA47electrocutado?
+657|¿El enemigo está ^xB97123ardiendo?
+658|¿El enemigo está ^xB97123en llamas?
+659|¿El enemigo está ^xB97123abrasado?
+660|¿El enemigo es un jefe?
+661|¿El enemigo está a corta distancia?
+662|¿El enemigo está cubierto de ceniza?
+663|¿El enemigo está cubierto de escarcha?
+664|¿El enemigo está en RF o Rayo abrasador?:
+665|¿El enemigo está en un área de ^x3F6DB3enfriamiento?
+666|¿El enemigo está en el área del Escudo de escarcha?
+667|¿El enemigo está en tus rayos de enlace?
+668|¿El enemigo está marcado con Presa señalada?
+669|¿El enemigo está cerca de tu objetivo enlazado?
+670|¿El enemigo está cerca de ti?
+671|¿El enemigo está sobre suelo consagrado?
+672|¿El enemigo tiene la ^xE05030vida ^7al máximo?
+673|¿El enemigo está sobre suelo fúngico?
+674|¿El enemigo tiene poca ^xE05030vida?
+675|¿El enemigo está sobre suelo profano?
+676|¿El enemigo está sobre suelo ^x3F6DB3helado^7?
+677|¿El enemigo está sobre suelo ^xADAA47quebradizo^7?
+678|¿El enemigo está sobre suelo ^xADAA47debilitante^7?
+679|¿El enemigo está sobre suelo ^xADAA47electrificado^7?
+680|¿El enemigo está sobre suelo ^xB97123abrasado^7?
+681|¿La habilidad está Potenciada?
+682|¿Has matado a un enemigo raro o único recientemente?
+683|¿Has matado a un enemigo ^xADAA47electrocutado ^7en los últimos 3 segundos?
+684|¿Has matado a un enemigo envenenado en los últimos 2 segundos?
+685|¿Has matado a un enemigo provocado recientemente?
+686|¿Has matado recientemente a un enemigo afectado por tu daño en el tiempo?
+687|Acero lanceante
+688|¿Último 25% de la duración adherida?
+689|¿Último 50% de la duración adherida?
+690|Líneas Ley:
+691|Cálculo de regeneración de ^7vida:
+692|Vida:
+693|¿Infundido de rayo?
+694|Resist. al rayo
+695|¿Habilidad de rayo usada recientemente?
+696|Trampa de aguja de rayos
+697|Habilidades de enlace
+698|Habilidades de enlace:
+699|¿Enlazado a un esbirro?
+700|¿Has perdido recientemente un beneficio de guardia no vaal?
+701|¿Has perdido una carga de aguante en los últimos 8 s?
+702|Vínculo de maná:
+703|Efecto máx.
+704|Golpe máx.
+705|Furia máxima
+706|Efecto máximo
+707|El máximo está limitado por el número de proyectiles.
+708|El máximo está limitado por el número de proyectiles, por defecto 1; con nova de flechas, el máximo de proyectiles
+709|Escudo de carne
+710|Escudo de carne:
+711|Cuerpo a cuerpo
+712|Mínimo
+713|Habilidad de esbirro
+714|^xFF9922Furia ^7del esbirro:
+715|¿El esbirro está absorbiendo ^x88FFFFescudo de energía?
+716|¿El esbirro siempre con ^x88FFFFescudo de energía ^7al máximo?
+717|% de ^x7070FFmaná^7 sin reservar que falta:
+718|Modificadores
+719|Coraza fundida
+720|Coraza fundida refleja daño al enemigo\nsegún el daño que ha mitigado.
+721|Coraza fundida:
+722|Impulso:
+723|¿Te moviste 2 m al usar la habilidad?
+724|Velocidad de movimiento
+725|Habilidades de área múltiple:
+726|No
+727|¿Sin tótems invocados en los últimos 2 segundos?
+728|Nada^7
+729|Nº de llamas moradas de Chayula recogidas (máx. 10).
+730|Nº de tipos de munición usados en los últimos 10 s
+731|Nº de tipos de granada usados en los últimos 10 s
+732|Nº de estados aplicados recientemente
+733|Segundos que el enemigo lleva en tu presencia.
+734|Veces que has bloqueado en los últimos 10 s
+735|Las ofrendas creadas al rematar enemigos ganan 1% de efecto por poder.\nLos enemigos únicos siempre tienen 20 de poder.
+736|Solo cuentan los hechizos no instantáneos que lanzas
+737|Solo cuenta el número de hechizos distintos que lanzas
+738|Daño sobrante:
+739|Forzar
+740|Fija el número de virotes recargados en los últimos 6 segundos.\nSe usa para el daño extra del apoyo Cargador nuevo I.\nSi no se indica, se asume la media calculada.
+741|Fija el número de virotes recargados en los últimos 8 segundos.\nSe usa para el daño extra del apoyo Cargador nuevo II.\nSi no se indica, se asume la media calculada.
+742|Fija la probabilidad de que acierten los proyectiles secundarios; por defecto 60% u 80% con encantamiento de casco. (20% por proyectil secundario)
+743|Sustituye la vida total calculada de tus compañeros dañables\nque puede perderse antes que la tuya (p. ej. Starkonja's Head, Loyalty)
+744|Sustituye la vida total calculada de tus espectros dañables que puede perderse antes que la tuya
+745|Parada:
+746|Marca de penitencia
+747|Perforar de dualidad
+748|Perforar:
+749|Físico
+750|Égida física
+751|Égida física:
+752|Los enemigos clavados no pueden moverse ni evadir durante 4 segundos.\n Además quedan levemente aturdidos al ser clavados.
+753|Portador de la plaga
+754|Portador de la plaga:
+755|Se necesitan al menos 2 de ^xE05030vida ^7para entrar en forma demoníaca, así que no sirve con Inoculación del caos
+756|Veneno
+757|Poder
+758|El poder determina la fuerza de tus beneficios de grito de guerra según la fuerza total de los enemigos cercanos.\nSe asume 20 si el objetivo es un jefe, pero puedes cambiarlo aquí.\n\tEnemigo normal: 1 de poder\n\tEnemigo mágico: 2\n\tEnemigo raro: 10\n\tEnemigo único: 20
+759|¿Poder del enemigo rematado?
+760|Depredador:
+761|Efecto del aura de Orgullo:
+762|Orgullo:
+763|Proyectil
+764|Hechizo de proyectil
+765|¿Proyectil atravesado?
+766|Enlace protector
+767|Llamas moradas recogidas:
+768|Forzar valor T de JcJ (ms):
+769|Recompensas de misión
+770|Vórtice de furia
+771|Vórtice de furia:
+772|Furia:
+773|Alzar espectro
+774|Alzar espectro:
+775|Alzar arañas
+776|Alzar arañas:
+777|Alzar zombi
+778|Alzar zombi:
+779|Grito de reunión
+780|El arrebato otorga, hasta 1000 acumulaciones:\n\t1% de velocidad de movimiento por cada 20\n\t2% de daño por cada 20\nPierdes el arrebato si no matas en 5 segundos.
+781|Modo de elemento aleatorio:
+782|¿Segador consumido recientemente?
+783|Modo de repetición:
+784|Reservado
+785|Oscuridad reservada
+786|Oscuridad reservada:
+787|Técnica resuelta
+788|Cálculo de ganancia de recursos:
+789|Fuego justiciero
+790|Tempestad creciente
+791|Tempestad creciente:
+792|Custodia rúnica
+793|La ruptura aplica más daño de sangrado y sangrados más rápidos durante 3 segundos, hasta 3 acumulaciones
+794|Modo del apoyo Despiadado:
+795|Sacrifica 5% del ^x88FFFFescudo de energía^7 al lanzar un hechizo para darle 30% más de daño.
+796|Postura de arena
+797|Demonio de Sanguimante sin poca vida:
+798|Los enemigos ^7debilitados infligen menos daño, hasta un 20%.
+799|Blindaje recuperado
+800|Blindaje recuperado:
+801|Acumulaciones de ^7abrasar
+802|Los enemigos ^7abrasados tienen menos resistencias elementales, hasta -30%.\nEsta opción permite además indicar el efecto de ^xB97123abrasado.
+803|Rayo abrasador
+804|Etapas del tótem de Rayo abrasador:
+805|Segundos acumulando estoicismo:
+806|¿Segundos de enfriamiento en el enemigo?
+807|¿Segundos de congelación en el enemigo?
+808|Trampa sísmica
+809|Conjunto
+810|Hace que el cálculo de aguante no aplique las ganancias al bloquear y suprimir
+811|Fija la furia actual del esbirro.\nEl tope es la furia máxima del esbirro.
+812|Fija el número de hojas de Vórtice de hojas usado por los espectros.\nPor defecto 1; máximo 5.
+813|Fija la ^xE05030vida ^7máxima del esqueleto objetivo.
+814|Fija la ^xE05030vida ^7máxima del cadáver para Detonar muertos y similares.\nComo referencia, un monstruo de nivel 70 tiene
+815|Fija el número de lobos espectrales activos.\nEl máximo es 10.
+816|Fija el número de Conspiraciones en espiral activas.\nEl máximo es 30.
+817|Fija el número de enemigos afectados por la Trampa de absorción.
+818|Fija el total de resonancia.
+819|¿Te has transformado en animal recientemente?
+820|¿Te has transformado en humano recientemente?
+821|Acero fragmentador de munición
+822|Acumulaciones de ^7electrocución
+823|Electrocutando
+824|Balista de metralla
+825|Balista de metralla de acero
+826|Balista de metralla:
+827|Sigilo de poder
+828|Sigilo de poder:
+829|Trampa de absorción
+830|Trampa de absorción:
+831|^xE05030Vida ^7del esqueleto:
+832|Daño de golpe de habilidad
+833|Opciones de habilidad
+834|La habilidad apunta al enemigo marcado
+835|Ciertas habilidades de beneficio pueden Potenciar temporalmente otras habilidades.
+836|Algunas habilidades, objetos, gemas de apoyo y otros efectos pueden romper armadura, reduciendo la armadura del objetivo.\nSi llega a 0, queda totalmente rota durante 12 segundos.
+837|Algunas habilidades y efectos requieren cierto combo.\nEl combo se acumula golpeando enemigos.
+838|Devorador de almas otorga, hasta un máximo base de 45:\n\t5% de velocidad de ataque\n\t5% de velocidad de lanzamiento\n\t1% de tamaño del personaje por acumulación.
+839|Enlace de alma
+840|Origen
+841|Ritmo de origen para Enlace intuitivo
+842|¿Has generado un cadáver recientemente?
+843|¿Lanza con más de 0,5 s?
+844|Campo de lanzas:
+845|Lobo espectral:
+846|Hechizo
+847|Prob. de bloqueo de hechizos
+848|Prob. de esquivar hechizos
+849|Supresión de hechizos
+850|Prob. de supresión de hechizos
+851|Conspiración en espiral
+852|Conspiración en espiral:
+853|Espíritu
+854|División
+855|Acero divisor de munición
+856|Etapas
+857|Habilidades de postura:
+858|Postura:
+859|Jefe estándar
+860|Estado:
+861|Fragmentos de acero consumidos:
+862|Habilidades de acero:
+863|Las custodias de acero se ganan usando Acero fragmentador de munición con al menos 2 fragmentos.\nPuedes tener hasta 6, y cada una otorga +8% de prob. de bloquear daño de ataques de proyectil.
+864|Custodias de acero:
+865|Estoicismo I
+866|Estoicismo II
+867|Estoicismo:
+868|Marca de tormenta
+869|Lluvia de tormenta
+870|Lluvia de tormenta del conducto
+871|Lluvia de tormenta del conducto:
+872|Lluvia de tormenta:
+873|¿Aturdido al lanzar recientemente?
+874|Invocar gólem de carroña
+875|Invocar gólem de caos
+876|Invocar compañero:
+877|Invocar reliquia elemental
+878|Invocar reliquia elemental:
+879|Invocar gran presagio del tiempo
+880|Invocar presagio del tiempo
+881|Invocar reliquia sagrada
+882|Invocar reliquia sagrada:
+883|Invocar gólem de rayo
+884|Invocar gólem de rayo:
+885|Invocar segador
+886|Invocar segador:
+887|Invocar lobo espectral
+888|Invocar gólem de piedra
+889|¿Invocaste un gólem en los últimos 10 segundos?
+890|¿Invocaste un gólem en los últimos 8 segundos?
+891|¿Invocaste un espectro en los últimos 8 segundos?
+892|¿Invocaste un zombi en los últimos 8 segundos?
+893|Gemas de apoyo
+894|El viento de cola otorga, hasta un máximo base de 10:\n\t1% de velocidad de movimiento\n\t3% de velocidad de habilidad\n\t15% de índice de evasión
+895|¿Has recibido daño de ^xB97123fuego ^7de un golpe enemigo recientemente?
+896|¿Has provocado a un enemigo recientemente?
+897|El perjuicio de Parada otorga:\n\tLos enemigos reciben 50% más de daño de ataque
+898|Valor consumido por el estandarte plantado
+899|El enemigo se considera maldito si tienes activada alguna maldición,\npero puedes forzarlo aquí.
+900|El enemigo se considera único si es un jefe.\nSe usa para el umbral base de Golpe de gracia.
+901|Porcentaje del rango de tirada con que golpea el enemigo \n p. ej. al 100% inflige su daño máximo
+902|Vida total de tus tótems (sin el tótem de rejuvenecimiento vaal) que puede perderse antes que la tuya (usado por la maestría de tótems)
+903|Vida total de tus tótems de rejuvenecimiento vaal que puede perderse antes que la tuya
+904|Sed de sangre
+905|Sed de sangre:
+906|Implica además que el enemigo está ^x3F6DB3enfriado.
+907|Implica además que el enemigo está ^xADAA47quebradizo.
+908|Implica además que el enemigo está ^xADAA47debilitado.
+909|Implica además que el enemigo está ^xADAA47electrocutado.
+910|Implica además que el enemigo está ^xB97123ardiendo.
+911|Implica además que el enemigo está ^xB97123abrasado.
+912|Implica además que el enemigo está aturdido.
+913|Implica además que tus tótems han golpeado recientemente.
+914|Implica además que estás envenenado.
+915|Implica además que estás ^x3F6DB3enfriado.
+916|Implica además que estás ^xADAA47electrocutado.
+917|Implica además que estás ^xB97123ardiendo.
+918|Implica además que estás ^xB97123en llamas.
+919|Implica además que estás canalizando
+920|Implica además que has bloqueado recientemente.
+921|Implica además que has golpeado recientemente.
+922|Implica además que has matado recientemente.
+923|Implica además que has suprimido recientemente.
+924|Implica además que tienes un tótem invocado.\nAfecta a todos los modificadores 'por tótem invocado', incluso en habilidades que no son de tótem.
+925|Implica además que te han golpeado recientemente.
+926|Implica además que has matado y provocado recientemente.
+927|Implica además que has usado una habilidad recientemente.
+928|Implica además que has usado una habilidad recientemente.\nSe considera que has atacado si tu habilidad principal es un ataque,\npero puedes forzarlo aquí.
+929|Implica además que has usado una habilidad recientemente.\nSe considera que has lanzado un hechizo si tu habilidad principal es un hechizo,\npero puedes forzarlo aquí.
+930|Implica además que has usado una habilidad recientemente.\nSe considera que has usado una de esbirros si tu habilidad principal lo es,\npero puedes forzarlo aquí.
+931|Implica además que has usado una habilidad recientemente.\nSe considera que has usado una de movimiento si tu habilidad principal lo es,\npero puedes forzarlo aquí.
+932|Implica además que has usado una habilidad recientemente.\nSe considera que has usado una vaal si tu habilidad principal lo es,\npero puedes forzarlo aquí.
+933|Implica además que has usado una habilidad recientemente.
+934|Implica además que tus esbirros han matado recientemente.
+935|Implica además que tus habilidades han hecho un crítico recientemente.
+936|Implica además que tus tótems han matado recientemente.
+937|Implica además que 'has consumido un cadáver recientemente'
+938|Aplica -20% de resistencia al ^x3F6DB3frío ^7al enemigo.
+939|Aplica -20% de resistencia al ^xADAA47rayo ^7al enemigo.
+940|Aplica -20% de resistencia al ^xB97123fuego ^7al enemigo.
+941|Solo se aplica mientras puedas infligir ^x3F6DB3quebradizo.
+942|Solo se aplica mientras puedas infligir ^xB97123abrasado.
+943|Se activa solo si tienes un amuleto menor activo,\npero puedes forzarlo aquí.
+944|Se activa solo si tienes un frasco activo,\npero puedes forzarlo aquí.
+945|Multiplica el daño de una habilidad en JcJ, por ejemplo las que tengan multiplicador propio de JcJ (por habilidad, apoyo u objeto como Sire of Shards)
+946|Activa el beneficio de daño de ^xADAA47rayo ^7de Tormenta de maná.\n(Al lanzar un hechizo, sacrificas todo el ^x7070FFmaná ^7para ganar daño de ^xADAA47rayo ^7máximo añadido\nigual al 50% del ^x7070FFmaná ^7sacrificado durante 4 segundos)
+947|Activa el beneficio Sacrificio eterno, que otorga +5% a todas las resistencias máximas.
+948|Opción específica de Arborix.
+949|Opción específica de Augyre.
+950|Opción específica de Oni-Goroshi.

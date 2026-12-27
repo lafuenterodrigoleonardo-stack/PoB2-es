@@ -1,0 +1,400 @@
+1|El índice de precisión se duplica
+2|Te adaptas al mayor tipo de daño elemental de cada golpe que recibes
+3|Las adaptaciones duran {0} segundos
+4|Añade de {0} a {1} de daño de rayo a los ataques
+5|Todo el daño de golpes contribuye a la magnitud del enfriamiento
+6|Todo el daño de golpes contribuye a la probabilidad de electrocución
+7|Todo el daño tuyo y de los aliados en tu presencia
+8|Todo el daño se resta del maná antes que de la vida
+9|Todas las llamas de Chayula que manifiestas son azules
+10|Todas las llamas de Chayula que manifiestas son moradas
+11|Todas las llamas de Chayula que manifiestas son rojas
+12|Las bonificaciones del amuleto equipado se aplican a tus esbirros en vez de a ti
+13|Los aliados en tu presencia regeneran {0} de furia por segundo si has ganado furia recientemente
+14|Los aliados en tu presencia regeneran {0}% de tu vida máxima por segundo
+15|Los aliados en tu presencia infligen {0}% de aumento de daño
+16|Los aliados en tu presencia ganan daño de ataque añadido igual
+17|Los aliados en tu presencia tienen {0}% de aumento de velocidad de ataque
+18|Los aliados en tu presencia tienen {0}% de aumento de velocidad de lanzamiento
+19|Los aliados en tu presencia tienen {0}% de aumento de probabilidad de crítico
+20|Los aliados en tu presencia tienen {0}% de aumento de generación de gloria
+21|Los aliados en tu presencia tienen {0} al índice de precisión
+22|Los ataques potenciados por ancestros infligen {0}% de aumento de daño
+23|Aplica {0} de debilidad crítica a los enemigos al consumir una marca en ellos
+24|Aplica Debilitar a los enemigos a {0} metros delante de ti mientras tienes el escudo alzado
+25|Oleada arcana otorga más regeneración de vida en lugar de regeneración de maná
+26|Los beneficios de Arconte otorgan además {0}% de aumento de bonificación de daño crítico
+27|Los beneficios de Arconte otorgan además {0}% de aumento de probabilidad de crítico
+28|Los beneficios de Arconte otorgan además {0}% de aumento de velocidad de movimiento
+29|Los beneficios de Arconte otorgan además {0}% a todas las resistencias elementales
+30|Los beneficios de Arconte no tienen periodo de recuperación al perderlos
+31|El periodo de recuperación de Arconte expira {0}% más rápido
+32|El periodo de recuperación de Arconte expira {0}% más lento
+33|Las habilidades de área tienen {0}% de probabilidad de hacer retroceder a los enemigos al golpear
+34|Las flechas atraviesan un objetivo adicional
+35|Las flechas ganan probabilidad de crítico cuanto más lejos viajan, hasta
+36|El daño de ataque penetra {0}% de las resistencias elementales enemigas
+37|Los golpes de ataque agravan el sangrado del objetivo que tenga más de {0} segundos
+38|Las habilidades de ataque infligen {0}% de aumento de daño mientras llevas escudo
+39|Las habilidades de ataque tienen {0} al número máximo de tótems de balista
+40|Los ataques ganan {0}% del daño como daño de caos extra
+41|Los ataques ganan índice de precisión aumentado igual a su probabilidad de crítico
+42|Los ataques tienen {0}% de probabilidad de mutilar al golpear
+43|Los ataques tienen {0}% a la probabilidad de crítico
+44|Los ataques de las balistas tienen {0}% de aumento de velocidad de ataque
+45|Los ataques de los tótems tienen {0}% de aumento de velocidad de ataque
+46|Los ataques de los tótems tienen {0}% de aumento de velocidad de ataque por tótem invocado
+47|Los ataques con tus armas tienen daño físico añadido igual
+48|Los ataques con armas a una mano tienen {0}% de aumento de probabilidad de infligir estados
+49|Las pasivas de atributo pueden otorgar {0}% de aumento de armadura, evasión y escudo de energía
+50|Las pasivas de atributo pueden otorgar {0}% de aumento de eficiencia de coste
+51|Las pasivas de atributo pueden otorgar {0}% de aumento de daño
+52|Los requisitos de atributo de las gemas pueden cumplirse con tu atributo más alto
+53|Las habilidades de aura tienen {0}% de aumento de magnitud
+54|Los beneficios de estandarte permanecen {0} segundos tras salir del área
+55|Las habilidades de estandarte tienen {0}% de aumento de área de efecto
+56|Las habilidades de estandarte tienen {0}% de aumento de magnitud de aura
+57|Las habilidades de estandarte tienen {0}% de aumento de duración
+58|Los estandartes otorgan además {0}% a todas las resistencias elementales a los afectados
+59|Los estandartes ganan {0} de gloria por segundo
+60|La duración base del sangrado es de {0} segundo
+61|La probabilidad de crítico base de los hechizos es {0}%
+62|La oscuridad máxima base es {0}
+63|El daño físico base sin armas se sustituye por daño según su nivel de habilidad
+64|El espíritu del oso obtiene Abrazo de lo salvaje
+65|Te incendias al hacer un crítico y recibes {0}% de tu vida y escudo máximos como daño de fuego por segundo
+66|Los beneficios de consumir cargas de frenesí tienen {0}% de probabilidad de duplicarse
+67|El sangrado que infliges hace daño {0}% más rápido
+68|El sangrado que infliges se agrava
+69|El sangrado que infliges a objetivos malditos se agrava
+70|El sangrado que infliges a enemigos clavados se agrava
+71|Cegas a los enemigos a {0} metros delante de ti cada {1} segundos con el escudo alzado
+72|Cegas a los enemigos cuando te aturden
+73|Azul: las habilidades tienen {0}% menos de coste
+74|La pechera otorga: los golpes contra ti tienen {0}% de reducción de bonificación de daño crítico
+75|La pechera otorga: no te afectan los estados dañinos
+76|La pechera otorga {0}% de aumento de generación de gloria
+77|La pechera otorga {0}% de aumento de espíritu
+78|La pechera otorga {0}% de aumento de fuerza
+79|La pechera otorga {0}% de aumento de daño de espinas
+80|La pechera otorga {0}% de aumento de vida máxima
+81|La pechera otorga: {0}% de la armadura se aplica también al daño de caos
+82|La pechera otorga: {0}% de la armadura se aplica también al daño elemental
+83|La pechera otorga: {0}% del daño físico de golpes se recibe como daño de fuego
+84|La pechera otorga regeneración de {0}% de la vida máxima por segundo
+85|La pechera otorga {0}% a la resistencia al fuego
+86|{0} huecos en la pechera
+87|Los virotes de ataques de ballesta tienen {0}% de probabilidad de no
+88|{0} hueco en las botas
+89|Los ataques con arco tienen Golpe de gracia
+90|Rompes armadura equivalente al {0}% del daño de golpe infligido
+91|Al hacer un crítico con hechizos rompes armadura equivalente al {0}% del daño físico
+92|Al golpear rompes concentración enemiga equivalente al {0}% del daño infligido
+93|Rompes {0}% de aumento de armadura
+94|Rompes {0}% de la armadura al aturdir mucho a un enemigo
+95|Rompes {0}% de la armadura al clavar a un enemigo
+96|Los beneficios sobre ti expiran {0}% más lento
+97|Los enemigos ardiendo que matas tienen {0}% de probabilidad de explotar, infligiendo
+98|Puedes asignar pasivas desde el punto inicial de la Hechicera
+99|Puedes asignar pasivas desde el punto inicial del Guerrero
+100|Puedes atacar como con un bastón de combate con ambas manos vacías
+101|Puedes engarzar una joya básica no única en la filacteria
+102|Puedes tener hasta una bestia domada única invocada
+103|Puedes consumir {0}% del maná máximo para activar amuletos menores sin cargas suficientes
+104|Solo puedes usar una pechera normal
+105|Puedes tatuarte runas en el cuerpo, obteniendo
+106|No puedes rodar para esquivar ni esprintar
+107|No puedes recuperar vida salvo por absorción
+108|No puedes ser cegado
+109|No puedes ser cegado con la vida al máximo
+110|No puedes recibir críticos mientras paras
+111|No puedes quedar muy aturdido mientras esprintas
+112|No puedes quedar levemente aturdido
+113|No puedes quedar levemente aturdido si no te han golpeado recientemente
+114|No puedes ganar espíritu del equipo
+115|No puedes usar amuletos menores
+116|Llevas un cofre que añade {0} casillas de inventario
+117|Los hechizos en cascada tienen {0}% de probabilidad de resonar
+118|El proyectil central de las habilidades potenciadas con plumas de búho deja un rastro de suelo ascendente
+119|La probabilidad se duplica contra no muertos y demonios
+120|La probabilidad de desviar tiene suerte
+121|La probabilidad de evadir no tiene suerte
+122|La probabilidad de acertar con ataques puede superar el {0}%
+123|{0}% de probabilidad de generar un combo adicional al golpear
+124|{0}% de probabilidad de revivir un esbirro permanente al azar al usar una habilidad de orden
+125|Las habilidades canalizadas infligen {0}% de aumento de daño
+126|El daño de caos de hechizos de fuego contribuye a la inflamabilidad y magnitud de ignición
+127|La resistencia al caos se duplica
+128|{0} ranura de amuleto menor
+129|Los amuletos menores que usas tienen {0}% de aumento de efecto
+130|Los amuletos menores tienen {0}% de aumento de efecto por ranura vacía
+131|Los amuletos menores ganan {0} cargas por segundo
+132|Los compañeros infligen {0}% de aumento de daño
+133|Los compañeros infligen {0}% de aumento de daño contra enemigos inmovilizados
+134|Los compañeros infligen {0}% de aumento de daño por ídolo en tu equipo
+135|Los compañeros ganan {0}% del daño como daño de caos extra
+136|Los compañeros ganan {0}% del daño como daño de frío extra
+137|Los compañeros ganan daño de ataque añadido igual al {0}% del daño del arma de tu mano principal
+138|Los compañeros ganan tu fuerza
+139|Los compañeros tienen {0}% de probabilidad de envenenar al golpear
+140|Los compañeros tienen {0}% de probabilidad de ganar Embestida al matar
+141|Los compañeros tienen {0}% de aumento de área de efecto
+142|Los compañeros tienen {0}% de aumento de velocidad de ataque
+143|Los compañeros tienen {0}% de aumento de velocidad de movimiento
+144|Los compañeros tienen {0}% de aumento de vida máxima
+145|Los compañeros tienen {0}% a la resistencia al caos
+146|Los compañeros tienen {0}% a todas las resistencias elementales
+147|Los compañeros en tu presencia tienen Embestida mientras estás transformado
+148|Al volver a forma humana consumes toda la furia y recuperas {0}% de la vida máxima por cada furia consumida
+149|Consumir gloria otorga {0}% de aumento de daño de ataque por gloria consumida durante {1} segundos, hasta {2}%
+150|Convierte {0}% del escudo de energía máximo en maná máximo
+151|Convierte todo el índice de evasión en armadura
+152|Creas remanentes de infusión de frío en vez de rayo
+153|Creas remanentes de infusión de fuego en vez de frío
+154|Creas remanentes de infusión de rayo en vez de fuego
+155|Los críticos ignoran las resistencias elementales no negativas de los monstruos
+156|Los críticos con dagas tienen {0}% de probabilidad de envenenar al enemigo
+157|Golpe de gracia
+158|Golpe de gracia contra bestias mientras tu compañero está en tu presencia
+159|Golpe de gracia contra enemigos que marcas
+160|Los enemigos malditos que matáis tú o los aliados en tu presencia tienen {0}% de probabilidad de explotar, infligiendo un cuarto de su vida máxima como daño de caos
+161|Las maldiciones que infliges tienen duración infinita
+162|El daño penetra {0}% de la resistencia al frío
+163|El daño penetra {0}% de las resistencias elementales
+164|El daño penetra {0}% de resistencias elementales por cada habilidad con gloria usada en los últimos {1} segundos
+165|El daño penetra {0}% de la resistencia al fuego
+166|El daño penetra {0}% de la resistencia al rayo
+167|El daño penetra {0}% de la resistencia al rayo si tienes poco maná
+168|El daño penetra {0}% de las resistencias elementales enemigas
+169|El daño penetra {0}% de las resistencias elementales enemigas mientras estás transformado
+170|El daño de los enemigos que te golpean no tiene suerte
+171|El daño recibido se reserva de la oscuridad antes que de la vida o el escudo de energía
+172|El daño de golpes tiene suerte contra enemigos con poca vida
+173|El daño de golpes tiene suerte contra enemigos muy aturdidos
+174|No pueden infligirte estados dañinos si ya tienes uno
+175|Los estados dañinos hacen daño {0}% más rápido
+176|La reserva de oscuridad dura {0} segundos
+177|No infliges daño que no sea de fuego
+178|Infliges hasta {0}% más de daño a enemigos según la concentración que les falte
+179|Los perjuicios de peligros tienen {0}% de aumento de magnitud de ralentización
+180|Los perjuicios sobre ti expiran {0}% más rápido
+181|Los perjuicios que infliges tienen {0}% de aumento de magnitud de ralentización
+182|Golpe diezmador
+183|Defiendes con {0}% de la armadura
+184|Defiendes con {0}% de la armadura contra críticos
+185|Defiendes con {0}% de la armadura contra golpes de enemigos a más de {1} m
+186|Defiendes con {0}% de la armadura contra ataques de proyectil
+187|Defiendes con {0}% de la armadura si no tienes poco escudo de energía
+188|Los golpes desviados no pueden infligirte sangrado
+189|Los golpes desviados no pueden mutilarte
+190|La llama demoníaca no tiene máximo
+191|Las habilidades detonadoras tienen {0}% de aumento de área de efecto
+192|Las habilidades detonadoras tienen {0}% de reducción de daño
+193|Rodar para esquivar no evita daño
+194|Al esquivar puedes gastar hasta {0} plumas de búho, otorgando a Botín primigenio {1}% más
+195|El retraso de activación de maldiciones se duplica
+196|El efecto de adaptación se duplica
+197|Duplica el número de tus venenos que pueden afectar a un objetivo a la vez
+198|Cada tótem aplica {0}% de aumento de daño recibido a los enemigos en su presencia
+199|Los hechizos resonados tienen {0}% de aumento de área de efecto
+200|El Arconte elemental no expira con llama infernal alta
+201|El daño elemental contribuye también a la magnitud del sangrado
+202|Los ataques potenciados ganan {0}% del daño como daño de frío extra
+203|Los ataques potenciados ganan {0}% del daño físico como daño de fuego extra
+204|Los ataques potenciados infligen {0}% de aumento de daño
+205|Los ataques potenciados tienen {0}% de aumento de acumulación de aturdimiento
+206|Efecto de potenciación por cada pluma adicional gastada
+207|Los enemigos que cegaste tienen {0}% de reducción de probabilidad de crítico
+208|Los enemigos que congelas tienen {0}% a la resistencia al frío
+209|Los enemigos que congelas reciben {0}% de aumento de daño de frío
+210|Los enemigos que incendias tienen {0}% a la resistencia al fuego
+211|Los enemigos que incendias reciben permanentemente {0}% de aumento de daño de fuego por cada segundo que los hayas tenido ardiendo, hasta {1}%
+212|Los enemigos afectados recientemente por tus peligros tienen {0}% de reducción de armadura
+213|Los enemigos afectados recientemente por tus peligros tienen {0}% de reducción de índice de evasión
+214|Los enemigos quedan intimidados {0} segundos cuando los inmovilizas
+215|Los enemigos quedan mutilados {0} segundos al dejar de estar clavados
+216|Los enemigos tienen una concentración máxima igual al {0}% de su vida máxima
+217|Los enemigos tienen penalización de precisión contra ti según la distancia
+218|Los enemigos en el suelo dentado que creas reciben {0}% de aumento de daño
+219|Los enemigos en tu presencia se ralentizan un {0}%
+220|Los enemigos en tu presencia tienen Exposición
+221|Los enemigos en tu presencia tienen {0}% de reducción de recuperación de enfriamiento
+222|Los enemigos en tu presencia tienen {0}% de reducción de regeneración de vida
+223|Los enemigos cercanos a los que marcas quedan cegados
+224|Los enemigos recuperan {0}% de concentración por segundo si no la han perdido en los últimos {1} segundos
+225|Los enemigos sobre suelo helado reciben {0}% de aumento de daño de fuego
+226|Los enemigos sobre suelo en llamas reciben {0}% de aumento de daño de frío
+227|Los enemigos que maldices quedan entorpecidos, con {0}% de reducción de velocidad de movimiento
+228|Los enemigos que maldices no pueden recargar escudo de energía
+229|Los enemigos que maldices tienen {0}% a la resistencia al caos
+230|Los enemigos que electrocutas reciben {0}% de aumento de daño
+231|Los enemigos a los que rompes toda la armadura quedan mutilados
+232|Los enemigos a los que rompes toda la armadura no pueden regenerar vida
+233|Los enemigos que aturdes mucho transformado quedan intimidados {0} segundos
+234|Los enemigos que marcas no pueden hacer críticos
+235|Los enemigos que marcas tienen {0}% de reducción de índice de precisión
+236|Los enemigos que marcas reciben {0}% de aumento de daño
+237|Los enemigos a los que aplicas incisión reciben {0}% de aumento de daño físico por incisión
+238|Los enemigos a los que infliges sangrado no pueden regenerar vida
+239|Los enemigos que matas con ataques potenciados tienen {0}% de probabilidad de explotar, infligiendo un décimo de su vida máxima como daño de fuego
+240|La probabilidad de crítico enemiga contra ti no tiene suerte
+241|El escudo de energía no se recarga
+242|El equipo y las gemas tienen {0}% de reducción de requisitos de atributo
+243|El índice de evasión de la pechera se reduce a la mitad
+244|El índice de evasión de casco, guantes y botas se duplica
+245|Cada furia otorga además {0}% de aumento de armadura
+246|Cada furia otorga además {0}% de aumento de índice de evasión
+247|Cada furia otorga además {0}% de aumento de daño de fuego
+248|Cada {0} de furia otorga además {1}% de aumento de daño físico
+249|Cada furia otorga además {0}% de aumento de daño de hechizos
+250|Cada furia otorga además {0}% de aumento de umbral de aturdimiento
+251|Cada {0} de furia otorga además {1}% más de daño de hechizos
+252|Cada furia te otorga además {0}% de aumento de daño de esbirros
+253|Cada tercera habilidad de golpetazo sin fisuras que uses causa {0} réplicas adicionales delante y a cada lado del área inicial
+254|Cada cinco de furia te otorga además {0}% de aumento de velocidad de ataque de esbirros
+255|Una de cada dos habilidades de golpetazo que uses está potenciada por ancestros
+256|El exceso de recuperación de vida por regeneración se aplica al escudo de energía
+257|Gasta todos los fuegos vívidos para activar Estampida vívida al atacar
+258|Gasta una pluma de búho al esquivar para activar Botín primigenio
+259|La exposición que infliges reduce las resistencias un {0}% adicional
+260|El eco final de los hechizos en cascada cae también a ambos lados del área, en un eje al azar
+261|Los hechizos de fuego convierten {0}% del daño de fuego en daño de caos
+262|Las habilidades de fisura tienen {0} al límite
+263|Los frascos no recuperan vida
+264|Según el color de gema de apoyo más numeroso, ganas:
+265|La armadura totalmente rota que infliges aumenta también el daño de frío y rayo recibido de golpes
+266|La armadura totalmente rota que infliges aumenta también el daño de fuego recibido de golpes
+267|La armadura totalmente rota que infliges aumenta todo el daño recibido de golpes
+268|Ganas índice de precisión igual a tu inteligencia
+269|Ganas índice de precisión igual a tu fuerza
+270|Ganas umbral de estados igual al menor entre evasión y armadura de tus botas
+271|Ganas Oleada arcana al volver a forma humana tras
+272|Ganas armadura igual al {0}% de los requisitos de fuerza de botas, guantes y casco equipados
+273|Ganas {0}% de probabilidad base de bloqueo del escudo equipado en vez del valor del escudo
+274|Ganas combo con todos los golpes de ataque
+275|Ganas índice de desvío igual al {0}% de la armadura
+276|Ganas índice de desvío igual al {0}% del índice de evasión
+277|Ganas Arconte elemental tras gastar {0}% de tu maná máximo
+278|Ganas Arconte elemental al lanzar un hechizo con llama infernal alta
+279|Ganas Arconte elemental cuando empieza la recarga de tu escudo de energía
+280|Ganas cargas de aguante en vez de cargas de poder
+281|Ganas {0} de escudo de energía al bloquear
+282|Ganas cargas de frenesí en vez de cargas de aguante
+283|Ganas llama infernal en vez de gastar maná en los costes
+284|Ganas {0} carga de frasco de vida por cada {1}% de vida gastada
+285|Ganas {0} de vida por enemigo matado
+286|Ganas plumas de búho {0}% más rápido
+287|Ganas daño de espinas físico igual al {0}% de la armadura de la pechera equipada
+288|Ganas daño de espinas físico igual al {0}% de la vida máxima mientras estás transformado
+289|Ganas cargas de poder en vez de cargas de frenesí
+290|Ganas {0} de furia al golpear cuerpo a cuerpo con hacha
+291|Ganas {0} de furia al golpear cuerpo a cuerpo
+292|Ganas {0} de furia cuando te golpea un enemigo
+293|Ganas {0} de furia al usar un frasco de vida
+294|Ganas {0} de furia cuando tu golpe incendia a un objetivo
+295|Ganas umbral de aturdimiento igual al menor entre evasión y armadura de tu casco
+296|Ganas viento de cola al usar habilidades
+297|Ganas {0} de volatilidad al infligir un estado elemental
+298|Ganas {0} de volatilidad cuando muere un esbirro aliado persistente que revive
+299|Ganas una carga de poder al consumir una infusión elemental
+300|Ganas una pluma de búho primigenia cada {0} segundos, hasta {1}
+301|Ganas un fuego vívido por cada {0} metros que te mueves, hasta {1}
+302|Ganas un fuego vívido cuando termina Estampida vívida
+303|Ganas una acumulación de jade cada segundo
+304|Ganas umbral de estados adicional igual al {0}% del escudo de energía máximo
+305|Ganas probabilidad de crítico adicional igual al {0}% del exceso de probabilidad de acertar con ataques
+306|Ganas umbral de aturdimiento adicional igual al {0}% de la armadura de las piezas equipadas
+307|Ganas umbral de aturdimiento adicional igual al {0}% del escudo de energía máximo
+308|Ganas vida máxima adicional igual al {0}% del escudo de energía de la pechera equipada
+309|Ganas una carga de aguante al aturdir mucho a un enemigo raro o único
+310|Ganas {0} menos de Oleada de rayo al activar Oleada elemental
+311|Ganas {0}% del daño de frío como daño de fuego extra contra enemigos congelados
+312|Ganas {0}% del daño de frío como daño de rayo extra
+313|Ganas {0}% del daño como daño de caos extra
+314|Ganas {0}% del daño como daño de frío extra
+315|Ganas {0}% del daño como daño de frío extra mientras estás transformado
+316|Ganas {0}% del daño como daño de frío extra sobre suelo helado
+317|Ganas {0}% del daño como daño extra de un elemento al azar
+318|Ganas {0}% del daño como daño extra de un elemento al azar mientras estás transformado
+319|Ganas {0}% del daño como daño de fuego extra
+320|Ganas {0}% del daño como daño de fuego extra durante
+321|Ganas {0}% del daño como daño de fuego extra por carga de aguante consumida recientemente
+322|Ganas {0}% del daño como daño de fuego extra mientras estás transformado
+323|Ganas {0}% del daño como daño de fuego extra sobre suelo en llamas
+324|Ganas {0}% del daño como daño de rayo extra
+325|Ganas {0}% del daño como daño de rayo extra mientras estás transformado
+326|Ganas {0}% del daño como daño de rayo extra sobre suelo electrificado
+327|Ganas {0}% del daño como daño físico extra
+328|Ganas {0}% del daño elemental como daño de frío extra
+329|Ganas {0}% del daño elemental como daño de fuego extra
+330|Ganas {0}% del daño elemental como daño de rayo extra
+331|Ganas {0}% del índice de evasión como umbral de estados extra
+332|Ganas {0}% del índice de evasión como armadura extra
+333|Ganas {0}% del daño de rayo como daño de frío extra
+334|Ganas {0}% del daño físico como daño de frío extra contra enemigos atontados
+335|Ganas {0}% del daño físico como daño de frío extra contra enemigos electrocutados
+336|Ganas {0}% del daño físico como daño de fuego extra
+337|Ganas {0}% del daño físico como daño de fuego extra contra enemigos muy aturdidos
+338|Ganas {0}% del daño físico como daño de rayo extra
+339|Ganas {0}% del daño físico como daño de rayo extra contra enemigos enfriados
+340|Ganas {0}% del daño físico como daño de rayo extra contra enemigos atontados
+341|Ganas {0}% del daño físico como daño de rayo extra contra enemigos electrocutados
+342|Ganas {0}% del daño físico como daño de caos extra
+343|Ganas {0}% del daño como daño físico durante {1} segundos por cada carga consumida así
+344|Ganas {0}% del escudo de energía máximo como umbral de congelación adicional
+345|Obtienes los beneficios de los modificadores vinculados de runas e ídolos
+346|La calidad de gema otorga un efecto adicional a las habilidades engarzadas
+347|{0} hueco en los guantes
+348|Los guantes que equipas cambian su tipo base a Puños de piedra mientras los llevas, y
+349|Otorga Arconte elemental a tus esbirros durante {0} segundos cuando reviven
+350|Otorga {0} punto de habilidad pasiva
+351|Otorga Arenas del tiempo
+352|Otorga la habilidad: Brebaje ácido
+353|Otorga la habilidad: Alinear destino
+354|Otorga la habilidad: Espíritus ancestrales
+355|Otorga la habilidad: Apocalipsis
+356|Otorga la habilidad: Arconte de Chayula
+357|Otorga la habilidad: Brebaje sangrante
+358|Otorga la habilidad: Hervor de sangre
+359|Otorga la habilidad: Disparos anunciados
+360|Otorga la habilidad: Forma demoníaca
+361|Otorga la habilidad: Expresión elemental
+362|Otorga la habilidad: Tormenta elemental
+363|Otorga la habilidad: Oleada elemental
+364|Otorga la habilidad: Encerrar en jade
+365|Otorga la habilidad: Brebaje explosivo
+366|Otorga la habilidad: Hechizo de fuego al golpear
+367|Otorga la habilidad: Brebaje fulminante
+368|Otorga la habilidad: Foco hueco
+369|Otorga la habilidad: Forma hueca
+370|Otorga la habilidad: Resonancia hueca
+371|Otorga la habilidad: Agonía inevitable
+372|Otorga la habilidad: Hacia la brecha
+373|Otorga la habilidad: Engaño de Kelari
+374|Otorga la habilidad: Juicio de Kelari
+375|Otorga la habilidad: Maledicencia de Kelari
+376|Otorga la habilidad: Kelari, las arenas corruptas
+377|Otorga la habilidad: Remanentes de vida
+378|Otorga la habilidad: Manifestar arma
+379|Otorga la habilidad: Meditar
+380|Otorga la habilidad: Tirador espejismo
+381|Otorga la habilidad: Momento de vulnerabilidad
+382|Otorga la habilidad: Fractura de Navira
+383|Otorga la habilidad: Oasis de Navira
+384|Otorga la habilidad: Pozo de Navira
+385|Otorga la habilidad: Navira, el último espejismo
+386|Otorga la habilidad: Botín primigenio
+387|Otorga la habilidad: Procesión de la reina
+388|Otorga la habilidad: Sacrificio ritual
+389|Otorga la habilidad: Furia de Ruzhan
+390|Otorga la habilidad: Ajuste de cuentas de Ruzhan
+391|Otorga la habilidad: Trampa de Ruzhan
+392|Otorga la habilidad: Ruzhan, la espada llameante
+393|Otorga la habilidad: Brebaje fragmentador
+394|Otorga la habilidad: Custodia de hechicería
+395|Otorga la habilidad: Invocar sabueso infernal
+396|Otorga la habilidad: Fuego de apoyo
+397|Otorga la habilidad: Templar arma
+398|Otorga la habilidad: Grieta temporal
+399|Otorga la habilidad: Congelar el tiempo
+400|Otorga la habilidad: Chasquido temporal

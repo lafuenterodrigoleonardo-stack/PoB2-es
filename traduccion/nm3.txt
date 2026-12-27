@@ -1,0 +1,648 @@
+1351|Daño físico y menor duración
+1352|Reembolso de vida del daño físico
+1353|Maestría física
+1354|Daño físico y de rayo
+1355|Físico como daño de caos extra
+1356|Probabilidad de atravesar
+1357|Atravesar el corazón
+1358|Garra perforante
+1359|Disparo perforante
+1360|Amontonarse
+1361|Acumulación de clavado
+1362|Duración de clavado
+1363|Clavar y correr
+1364|Clava su motivación
+1365|Disparo de precisión
+1366|Asesino despiadado
+1367|Daño de habilidades de planta
+1368|Carne maleable
+1369|Arena de bolsillo
+1370|A quemarropa
+1371|Probabilidad de veneno
+1372|Daño de veneno
+1373|Duración del veneno
+1374|Duración del veneno sobre ti
+1375|Efecto del veneno
+1376|Maestría del veneno
+1377|Pule ese equipo
+1378|Hierro pulido
+1379|Polimatía
+1380|Conjuro potente
+1381|Duración de cargas de poder
+1382|Cargas de poder y escudo de energía
+1383|Maestría de cargas de poder
+1384|Conducción de poder
+1385|Disparos potentes
+1386|Poder de la tormenta
+1387|Lanzamiento poderoso
+1388|Signos ensayados
+1389|Invocaciones precisas
+1390|Punta precisa
+1391|Volatilidad precisa
+1392|Salva de precisión
+1393|Instinto depredador
+1394|Golpe preventivo
+1395|Área de presencia
+1396|Área de presencia y del compañero
+1397|Presencia presente
+1398|Preservación
+1399|Puntos de presión
+1400|El precio de la libertad
+1401|El precio del poder
+1402|Botín primigenio
+1403|Crecimiento primigenio
+1404|Hambre primigenia
+1405|Protección primigenia
+1406|Furia primigenia
+1407|Hendidura primigenia
+1408|Listo para explotar
+1409|Infusión principal
+1410|Guardia de prisma
+1411|Premio de la caza
+1412|Comandante profano
+1413|Pericia
+1414|Estados con proyectiles
+1415|Baluarte de proyectiles
+1416|Crítico de proyectiles
+1417|Daño de proyectiles
+1418|Daño de proyectil tras golpe c. a c.
+1419|Maestría de proyectiles
+1420|Alcance de parada de proyectiles
+1421|Penetración de proyectiles
+1422|Especialización en proximidad
+1423|Velocidad de proyectiles
+1424|Velocidad de proyectil y daño físico
+1425|Aturdimiento de proyectiles
+1426|Malezas que proliferan
+1427|Asalto prolongado
+1428|Furia prolongada
+1429|Prolongación
+1430|Fragmentación psíquica
+1431|Pulmón perforado
+1432|Probabilidad de Titiritero
+1433|Caos puro
+1434|Energía pura
+1435|Poder puro
+1436|Aprovechar la ventaja
+1437|Piromante
+1438|Pacto piromántico
+1439|Crítico con bastón de combate
+1440|Daño crítico con bastón de combate
+1441|Congelación y atontamiento con bastón
+1442|Maestría de bastones de combate
+1443|Velocidad con bastón de combate
+1444|Aturdimiento y retroceso con bastón
+1445|Dedos rápidos
+1446|Recuperación rápida
+1447|Reloj de arenas movedizas
+1448|Efecto del carcaj
+1449|GUARDABOSQUES
+1450|Fuerza radial
+1451|Decaimiento de furia
+1452|Maestría de furia
+1453|Furia al golpear
+1454|Furia al incendiar
+1455|Furia al golpear c. a c.
+1456|Furia al recibir golpes
+1457|Forma de reagrupamiento
+1458|Icono de reagrupamiento
+1459|Recarga rápida
+1460|Recarga veloz
+1461|Golpe veloz
+1462|Alterado
+1463|Bola traqueteante
+1464|Maná en bruto
+1465|Poder en bruto
+1466|Golpe de largo alcance
+1467|Crecimiento reactivo
+1468|Saqueo
+1469|Recuperar vida al consumir carga de aguante
+1470|Recuperar maná al consumir carga de poder
+1471|Maestría de recuperación
+1472|Disciplina de Hojarroja
+1473|Requisitos de atributo reducidos
+1474|Duración reducida
+1475|Maná reducido
+1476|Menos penalización de movimiento
+1477|Menos penalización y daño en movimiento
+1478|Velocidad de proyectil reducida
+1479|Resistencias reducidas
+1480|Espíritu reducido
+1481|Recargas
+1482|Reconcentrarse
+1483|Infusión refractada
+1484|Carne regenerativa
+1485|Reagrupamiento reforzado
+1486|Revigorización
+1487|Implacable
+1488|Caídos implacables
+1489|Persecución implacable
+1490|Vindicador implacable
+1491|Renuncia a tu vida
+1492|Atracción de remanentes
+1493|Efecto de remanentes
+1494|Alcance de recogida de remanentes
+1495|Alcance de remanentes
+1496|Sin remordimientos
+1497|Entrenamiento de Renly
+1498|Explosivos repetidos
+1499|Horda que se repone
+1500|Represalia
+1501|Repulsión
+1502|Maestría de reserva
+1503|Alma resistente
+1504|Alcance resoluto
+1505|Represalia resoluta
+1506|Técnica resoluta
+1507|Resolución
+1508|Resonancia
+1509|Muertos inquietos
+1510|Arconte resurgente
+1511|Desquite
+1512|Regreso a la naturaleza
+1513|Munición reutilizable
+1514|Venganza
+1515|Impacto reverberante
+1516|Parada reverberante
+1517|Reverberación
+1518|Ritmo de fuego
+1519|Ritmo de hielo
+1520|Rebote
+1521|Mano derecha de la oscuridad
+1522|Justo donde los queremos
+1523|Hoja desgarradora
+1524|Cadencia ritual
+1525|Ritualista
+1526|Gritos rugientes
+1527|Agitación
+1528|Rodar y golpear
+1529|Caparazón áspero
+1530|Ruina
+1531|Yelmo ruínico
+1532|Corre y dispara
+1533|Meridianos rúnicos
+1534|Asalto a la carrera
+1535|Desgarrar el alma
+1536|Clavos desgarradores
+1537|Clavos oxidados
+1538|Susurro de las hojas
+1539|Furia de Ruzhan
+1540|Ajuste de cuentas de Ruzhan
+1541|Trampa de Ruzhan
+1542|SEIS
+1543|Flujo sagrado
+1544|Rituales sagrados
+1545|Unidad sagrada
+1546|Sangre sacrificial
+1547|Arena en los ojos
+1548|Sanguimancia
+1549|Rituales sanguimánticos
+1550|Mareas sangrientas
+1551|Tolerancia sanguínea
+1552|Savia de pesadillas
+1553|Guía de Saqawal
+1554|Piel de Saqawal
+1555|Espolón de Saqawal
+1556|Salvajismo
+1557|Sangre saboreada
+1558|Saborear
+1559|Escamas del guiverno
+1560|Fe marcada
+1561|Olor a sangre
+1562|Frecuencia de sellos
+1563|Calor abrasador
+1564|Secretos del orbe
+1565|Ver las estrellas
+1566|Cuerpo en ebullición
+1567|Autoinmolación
+1568|Automortificación
+1569|Autosacrificio
+1570|Centinelas
+1571|Filos dentados
+1572|Danza de sombras
+1573|Chamán
+1574|Moldeador de tormentas
+1575|Moldeador del invierno
+1576|Precisión al transformarte
+1577|Réplicas al transformarte
+1578|Armadura al transformarte
+1579|Crítico al transformarte
+1580|Daño al transformarte
+1581|Daño a inmovilizados transformado
+1582|Daño elemental al transformarte
+1583|Penetración elemental transformado
+1584|Retraso de escudo al transformarte
+1585|Recarga de escudo al transformarte
+1586|Absorción de vida transformado
+1587|Regeneración de vida transformado
+1588|Regeneración de maná transformado
+1589|Daño físico al transformarte
+1590|Duración de habilidades transformado
+1591|Velocidad de habilidad transformado
+1592|Armadura contra golpes elementales al transformarte
+1593|Daño de ataque de transformación
+1594|Crítico de transformación
+1595|Estados elementales de transformación
+1596|Maestría de transformación
+1597|Daño de hechizos de transformación
+1598|Aturdimiento de transformación
+1599|Daño compartido con compañero
+1600|Vista aguda
+1601|Garra afilada
+1602|Palma destrozadora
+1603|Cristal hecho añicos
+1604|Fragmentación
+1605|Golpe destrozador
+1606|Brebaje fragmentador
+1607|Atontamiento destrozador
+1608|Muda de piel
+1609|Refugio de la lluvia
+1610|Velocidad de ataque con escudo
+1611|Bloqueo con escudo
+1612|Daño de escudo
+1613|Defensas del escudo
+1614|Pericia con escudo
+1615|Maestría de escudos
+1616|Golpes cambiados
+1617|Resplandor
+1618|Espejismo reluciente
+1619|Probabilidad de electrocución
+1620|Electrocución y daño de rayo
+1621|Duración de electrocución
+1622|Efecto de electrocución
+1623|Electrocución y regeneración de maná
+1624|Electrocución sobre ti
+1625|Límite electrizante
+1626|A prueba de descargas
+1627|Ondas de choque
+1628|Disparo corto
+1629|Metralla
+1630|Artefactos trituradores
+1631|Fuerza trituradora
+1632|¡A por ellos!
+1633|Sigilo de fuego
+1634|Sigilo de hielo
+1635|Sigilo de rayo
+1636|Guardián silencioso
+1637|Puñal silencioso
+1638|Propósito único
+1639|Hueco de joya siniestra
+1640|Sifón
+1641|Blanco inmóvil
+1642|Duración del efecto de habilidades
+1643|Calidad de gemas de habilidad
+1644|Velocidad de habilidad
+1645|Velocidad de habilidad y área
+1646|Machacacráneos
+1647|Área de golpetazo
+1648|Hondazos
+1649|Hielo resbaladizo
+1650|Fuego lento
+1651|Efecto de ralentización
+1652|Ralentización y entorpecimiento
+1653|Ralentización sobre ti
+1654|Ralentización sobre ti y ataque
+1655|Ralentización y expiración de perjuicios
+1656|Aplastar
+1657|Herrero de Kitava
+1658|Obra maestra del herrero
+1659|Inhalación de humo
+1660|Francotirador
+1661|Perforanieves
+1662|Florecer del alma
+1663|Forma sin alma
+1664|Espaguetización
+1665|Precisión con lanza
+1666|Velocidad de ataque con lanza
+1667|Crítico con lanza
+1668|Daño con lanza
+1669|Maestría de lanzas
+1670|Disparos especializados
+1671|Custodia espectral
+1672|Velocidad con habilidades elementales
+1673|Daño de área de hechizos
+1674|Área de efecto de hechizos
+1675|Crítico de hechizos
+1676|Crítico de hechizos y estados críticos
+1677|Daño crítico de hechizos
+1678|Daño de hechizos
+1679|Daño de hechizos y lanzamiento
+1680|Daño de hechizos y proyectiles
+1681|Daño de hechizos con escudo al máximo
+1682|Premura de hechizos
+1683|Entorpecer con hechizos
+1684|Maestría de supresión de hechizos
+1685|Daño de hechizos y ataques
+1686|Daño de hechizos y esbirros
+1687|Hechicero de espada
+1688|Foso de púas
+1689|Armadura con púas
+1690|Placas con púas
+1691|Escudo con púas
+1692|Látigo con púas
+1693|Espiral de depresión
+1694|Espiral de locura
+1695|Espiral de manía
+1696|Espíritu
+1697|Vínculo espiritual
+1698|Caminante espiritual
+1699|Espíritu del oso
+1700|Espíritu del lobo
+1701|Espíritu del guiverno
+1702|Fuerza astilladora
+1703|Astillas
+1704|Disparo dividido
+1705|Partir la tierra
+1706|Suelo que se abre
+1707|Rociar y rezar
+1708|Descargas que se propagan
+1709|Velocidad al esprintar
+1710|Toxinas acumulables
+1711|Palma tambaleante
+1712|Heridas tambaleantes
+1713|Pantera al acecho
+1714|Rompeposturas
+1715|Mantener la posición
+1716|La bolsa o la vida
+1717|Astros alineados
+1718|Desvío firme
+1719|Contención
+1720|Ve ligero, cúbrete
+1721|Determinación firme
+1722|Pie firme
+1723|Pasos de niebla
+1724|Estigmas
+1725|Estimulantes
+1726|Piel de piedra
+1727|Impulsado por la tormenta
+1728|Oleada de tormenta
+1729|Marejada de tormenta
+1730|Reprimenda de la tormenta
+1731|Recuerdo de la tormenta
+1732|Rompetormentas
+1733|Cargado de tormenta
+1734|Guardián de la tormenta
+1735|Caminante de la tormenta
+1736|Tejetormentas
+1737|Terraplenes estratégicos
+1738|Fuerza
+1739|Fuerza y daño crítico sobre ti
+1740|Fuerza y destreza
+1741|Fuerza y daño de hechizos
+1742|Fuerza de las profundidades
+1743|Golpe certero
+1744|Golpear dos veces
+1745|Defensas despojadas
+1746|Mentón fuerte
+1747|Atravesado
+1748|Acumulación de aturdimiento
+1749|Recuperación de aturdimiento
+1750|Umbral de aturdimiento
+1751|Umbral de aturdimiento y evasión
+1752|Umbral de aturdimiento y fuerza
+1753|Umbral de aturdimiento al parar
+1754|Umbral de aturdimiento por escudo de energía
+1755|Umbral sin aturdimiento reciente
+1756|Umbral sin haber sido aturdido
+1757|Aturdimiento y estados por escudo de energía
+1758|Umbral de aturdimiento y elemental
+1759|Aturdimiento y congelación
+1760|Dejar estupefacto
+1761|Aliado robusto
+1762|Metal robusto
+1763|Mente robusta
+1764|Dominaestilos
+1765|Máscara de subterfugio
+1766|Socorro
+1767|Escalada repentina
+1768|Enfurecimiento repentino
+1769|Sufusión
+1770|Hiende a mis enemigos...
+1771|Hender la carne
+1772|Hendidura
+1773|Correas de soporte
+1774|Ancestros solidarios
+1775|Fuego de supresión
+1776|Avatar creciente
+1777|Bestia creciente
+1778|Corrientes crecientes
+1779|Flecha excedente
+1780|Proyectil excedente
+1781|Prácticas sostenibles
+1782|Bloqueo veloz
+1783|Garra veloz
+1784|Vuelo veloz
+1785|Interrupción veloz
+1786|Daño con espada
+1787|Maestría de espadas
+1788|Velocidad con espada
+1789|Símbolo de desafío
+1790|TEMPLARIO
+1791|Retirada táctica
+1792|Táctico
+1793|Golpe corrupto
+1794|Aleación de tantalio
+1795|Gusto por la sangre
+1796|Carne tensa
+1797|Defensas templadas
+1798|Mente templada
+1799|Invocador de tempestades
+1800|Maestría temporal
+1801|Ataques por diez
+1802|Generador taumatúrgico
+1803|Infusión taumatúrgica
+1804|La serpiente antigua
+1805|El equilibrio de la Catha
+1806|El ciervo fabuloso
+1807|La cuarta enseñanza
+1808|El oso frenético
+1809|El gran jabalí
+1810|El guardián del Hueco
+1811|El primate aullador
+1812|El mal menor
+1813|El don de la Mhacha
+1814|El don del Fundido
+1815|La guía de Mórrigan
+1816|El orden natural
+1817|El noble lobo
+1818|El poder interior
+1819|El zorro veloz
+1820|El buey furioso
+1821|El meridiano del alma
+1822|El alma brota eterna
+1823|La liebre de primavera
+1824|El sendero oculto
+1825|El gato salvaje
+1826|El búho de invierno
+1827|Arterias engrosadas
+1828|Protección de la espesura
+1829|Hielo fino
+1830|Sed de aguante
+1831|Sed de poder
+1832|Aliado sediento
+1833|Daño crítico de espinas
+1834|Pellejo espinoso
+1835|Espinas
+1836|Las espinas ignoran armadura
+1837|Maestría de espinas
+1838|Espinas y bloqueo
+1839|Espinas y absorción
+1840|Mil cortes
+1841|Emoción de la batalla
+1842|Emoción del combate
+1843|Persecución emocionante
+1844|Buscagargantas
+1845|Fulminado
+1846|Mareas de cambio
+1847|Manipulación del tiempo
+1848|Titán
+1849|Determinación del titán
+1850|Titánico
+1851|Equipo tolerante
+1852|Incineración total
+1853|Área de efecto de tótems
+1854|Velocidad de ataque de tótems
+1855|Velocidad de lanzamiento de tótems
+1856|Lanzamiento y ataque de tótems
+1857|Velocidad y resistencias de tótems
+1858|Daño de tótems
+1859|Resistencias elementales de tótems
+1860|Vida de tótems
+1861|Maestría de tótems
+1862|Reducción física de tótems
+1863|Velocidad de colocación de tótems
+1864|Tocar lo arcano
+1865|Escudo imponente
+1866|Lodo tóxico
+1867|Tolerancia tóxica
+1868|Desvío entrenado
+1869|Torretas entrenadas
+1870|Crítico con trampas
+1871|Daño de trampas
+1872|Maestría de trampas
+1873|Lanzamiento de trampas
+1874|Sabiduría del viajero
+1875|Furia tribal
+1876|Tributo a Utula
+1877|Tiro con truco
+1878|Daño de hechizos desencadenados
+1879|Golpe verdadero
+1880|Parentesco de confianza
+1881|Compañero de confianza
+1882|Brebaje de Tukohama
+1883|Atrasar el reloj
+1884|Adelantar el reloj
+1885|El paso de las estaciones
+1886|Amuleto de tortuga
+1887|Maestría a dos manos
+1888|Daño a dos manos
+1889|Daño y aturdimiento a dos manos
+1890|Orden suprema
+1891|Inflexible
+1892|Frío imperturbable
+1893|Bis desatado
+1894|Fuerzas desatadas
+1895|Irrompible
+1896|Inquebrantable
+1897|Impacto infalible
+1898|Delicadeza inesperada
+1899|Sin ataduras
+1900|Implacable
+1901|Dedo desplegado
+1902|Sin estorbos
+1903|Sin impedimentos
+1904|Desatar el fuego
+1905|¡Desata el infierno!
+1906|Craiceann inmóvil
+1907|Duramen sin nombre
+1908|Resiliencia antinatural
+1909|Hierro insaciable
+1910|Desentrañamiento
+1911|Sin visión
+1912|Vínculo tácito
+1913|Vínculo inestable
+1914|Barrera imparable
+1915|Postura firme
+1916|Indoblegable
+1917|Llamada urgente
+1918|Pertrechos utilitarios
+1919|Ofrenda máxima
+1920|Pacto vaal
+1921|Habitante del valle
+1922|Refugio del valle
+1923|Intuición de Varashta
+1924|Revancha
+1925|Furia vengativa
+1926|Armas versátiles
+1927|Saña
+1928|Vigilancia
+1929|Remanentes vigorosos
+1930|Curación vil
+1931|Heridas viles
+1932|Sifón de vitalidad
+1933|Estampida vívida
+1934|Potenciación vocal
+1935|Vacío
+1936|Catalizador volátil
+1937|Granadas volátiles
+1938|Volatilidad
+1939|Tiempo de detonación de volatilidad
+1940|Volatilidad al matar
+1941|Volatilidad al ser aturdido
+1942|Piel volcánica
+1943|Protección de Voll
+1944|Voraz
+1945|Métodos vulgares
+1946|BRUJA
+1947|Sueño despierto
+1948|Trabas menguantes
+1949|Portaguerras
+1950|Bramido del clamaguerras
+1951|Enfriamiento de grito de guerra
+1952|Velocidad de enfriamiento de gritos
+1953|Enfriamiento y velocidad de gritos
+1954|Daño de gritos de guerra
+1955|Maestría de gritos de guerra
+1956|Poder contado de gritos de guerra
+1957|Velocidad de grito de guerra
+1958|Fetiche protector
+1959|Pociones protectoras
+1960|Señor de la guerra berserker
+1961|Señor de la guerra líder
+1962|Calentar el corazón
+1963|Esquiva cautelosa
+1964|Consunción
+1965|Lanzamientos consumidores
+1966|Mira cómo lo hago
+1967|Atalayas
+1968|Aguas de la vida
+1969|Camino de la montaña
+1970|Camino del puño de piedra
+1971|Maestro de armas
+1972|Pozo de poder
+1973|Manantial
+1974|Asalto en torbellino
+1975|Embestida en torbellino
+1976|Susurros de perdición
+1977|Susurros de la carne
+1978|Quien pague mejor
+1979|Barrera amplia
+1980|Amplia cobertura
+1981|Protector salvaje
+1982|Tormenta salvaje
+1983|Conjuro de oleada salvaje
+1984|Persistencia del bosque
+1985|Sabiduría de los maji
+1986|Azote de brujas
+1987|Cazabrujas
+1988|Marchitarse
+1989|Efecto de marchitamiento
+1990|Aullido del lobo
+1991|Muro de madera
+1992|Aspecto del bosque
+1993|Carcaj envuelto
+1994|Aliento de guiverno
+1995|Don de Zarokh
+1996|Juramento del fanático
+1997|Inquisición fervorosa
+1998|Zona de control

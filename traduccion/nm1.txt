@@ -1,0 +1,700 @@
+1|...y la furia desataré
+2|...y protégeme del mal
+3|...y dispérsalos a los vientos
+4|Un plan sólido
+5|Degradación
+6|Aceleración
+7|Precisión
+8|Maestría de precisión
+9|Índice de precisión
+10|Precisión y crítico de ataque
+11|Precisión y daño de ataque
+12|Precisión y velocidad de ataque
+13|Precisión y crítico
+14|Brebaje ácido
+15|Acólito de Chayula
+16|Asalto adaptable
+17|Capacidad adaptativa
+18|Piel adaptativa
+19|Probabilidad de carga de poder adicional
+20|Probabilidad de remanente adicional
+21|Proyectiles de hechizo adicionales
+22|Amonestador
+23|Subidón de adrenalina
+24|Munición avanzada
+25|Taumaturgia avanzada
+26|Crecimiento adverso
+27|Ejecutor de aflicciones
+28|Imagen residual
+29|Réplicas
+30|Contra el yunque
+31|Contra los elementos
+32|Agravamiento
+33|Velocista ágil
+34|Sucesión ágil
+35|Calamidad agónica
+36|Probabilidad de estados
+37|Probabilidad y duración de estados
+38|Probabilidad y efecto de estados
+39|Estados y daño elemental
+40|Duración de estados
+41|Efecto de estados
+42|Efecto y duración de estados
+43|Magnitud de estados
+44|Umbral de estados
+45|Umbral de estados y resistencia del compañero
+46|Umbral de estados y ralentización sobre ti
+47|Umbral de estados por escudo de energía
+48|Aceite alquímico
+49|Todos los atributos
+50|Todos para uno
+51|Todo natural
+52|Daño de ataque de aliados
+53|Velocidad de ataque y lanzamiento de aliados
+54|Daño de aliados
+55|Química cerebral alterada
+56|Carne alterada
+57|Corriente alterna
+58|Amazona
+59|Entre las hordas
+60|Presteza ancestral
+61|Artificio ancestral
+62|Vínculo ancestral
+63|Área y daño potenciados por ancestros
+64|Daño y aturdimiento potenciados por ancestros
+65|Conductos ancestrales
+66|Potenciación ancestral
+67|Reparación ancestral
+68|Alcance ancestral
+69|Unidad ancestral
+70|Égida antigua
+71|Control de la ira
+72|Llamada respondida
+73|Anticipación
+74|Peso del yunque
+75|Cumbre del momento
+76|Apocalipsis
+77|Alquimia arcana
+78|Florecer arcano
+79|Intensidad arcana
+80|Mezclas arcanas
+81|Naturaleza arcana
+82|Remanentes arcanos
+83|Efecto de Oleada arcana
+84|Oleada arcana y regeneración de vida
+85|Daño de hechizos con Oleada arcana
+86|Oleada arcana al hacer crítico
+87|Retraso de Arconte
+88|Duración de Arconte
+89|Duración de Arconte y daño crítico
+90|Efecto de Arconte
+91|Efecto y duración de Arconte
+92|Arconte de Chayula
+93|Arconte de la no muerte
+94|Arconte de la ventisca
+95|Arconte de la tormenta
+96|Daño de área
+97|Daño de área y rotura de armadura
+98|Daño de área y área del compañero
+99|Área y presencia
+100|Área de efecto
+101|Área de efecto y daño
+102|Armadura
+103|Armadura contra golpes de frío
+104|Armadura contra daño elemental y retraso de escudo
+105|Armadura contra golpes de fuego
+106|Armadura contra golpes de rayo
+107|Rotura de armadura
+108|Duración de rotura de armadura
+109|Efecto de rotura de armadura
+110|Rotura de armadura y armadura
+111|Rotura de armadura y daño físico
+112|Maestría de armadura
+113|Armadura y aplicación al daño de rayo
+114|Armadura y aplicación al daño de frío
+115|Armadura y aplicación al daño de fuego
+116|Armadura y bloqueo
+117|Armadura y escudo de energía
+118|Armadura y retraso de escudo de energía
+119|Maestría de armadura y escudo de energía
+120|Armadura y evasión
+121|Maestría de armadura y evasión
+122|Armadura y evasión al estar rodeado
+123|Armadura y ralentización sobre ti
+124|Armadura contra daño elemental y desvío
+125|Armadura tras consumir carga de aguante
+126|Armadura al ser golpeado
+127|Armadura al sangrar
+128|Armadura al estar rodeado
+129|Pirómano
+130|Ataque de artillería
+131|Como exigen los susurros
+132|Ascetismo
+133|Aspirante a genio
+134|A tus órdenes
+135|Daño de rayo añadido a ataques
+136|Área de ataque
+137|Daño de área de ataque
+138|Daño y área de ataque
+139|Área de ataque y combo
+140|Área de ataque e inflamabilidad
+141|Daño de frío de ataque
+142|Daño de frío y congelación de ataque
+143|Probabilidad de crítico de ataque
+144|Daño crítico de ataque
+145|Daño de ataque
+146|Daño de ataque y precisión
+147|Daño de ataque y combo
+148|Daño de ataque y daño de caos del compañero
+149|Daño de ataque y daño de frío del compañero
+150|Daño de ataque y movimiento
+151|Daño de ataque y presencia
+152|Daño de ataque y duración de habilidades
+153|Daño de ataque y ralentización
+154|Daño y velocidad de ataque
+155|Daño de ataque tras ser aturdido
+156|Daño de ataque con poca vida
+157|Daño de ataque contra sangrantes
+158|Daño de ataque en movimiento
+159|Daño de ataque al estar rodeado
+160|Daño de ataque sin frascos de vida
+161|Daño de ataque con aliado
+162|Daño de ataque con aliado cercano
+163|Daño elemental de ataque
+164|Maestría de ataque
+165|Velocidad de ataque
+166|Velocidad de ataque y precisión
+167|Velocidad de ataque tuya y del compañero
+168|Velocidad de ataque y destreza
+169|Velocidad de ataque y duración de frascos
+170|Velocidad de ataque tuya y de esbirros
+171|Velocidad de ataque con compañero presente
+172|Velocidad de ataque y lanzamiento con crítico
+173|Daño de ataque y de esbirros
+174|Daño de ataques y hechizos
+175|Atributo
+176|Atributos
+177|Maestría de atributos
+178|Carne aumentada
+179|Efecto de aura
+180|Magnitud de aura
+181|Maestría de auras
+182|Autoridad
+183|Avatar de la evolución
+184|Avatar del fuego
+185|Avidez
+186|Evitar el desvío
+187|Velocidad de ataque con hacha
+188|Daño con hacha
+189|Maestría de hachas
+190|Furia al golpear con hacha
+191|Brebaje azmeri
+192|De vuelta a la acción
+193|Puñalada trapera
+194|Plan alternativo
+195|Bola y cadena
+196|Velocidad de ataque de balista
+197|Daño crítico de balista
+198|Golpe crítico de balista
+199|Crítico y daño de balista
+200|Daño de balista
+201|Inmovilización de balista
+202|Área de estandarte
+203|Efecto de aura de estandarte
+204|Duración de estandarte
+205|Gloria de estandarte
+206|Maestría de estandartes
+207|Portaestandarte
+208|Fuerza bárbara
+209|Barrera de Venarius
+210|Barya de Kelari
+211|Barya de Navira
+212|Barya de Ruzhan
+213|Líneas ley baryánicas
+214|Bestia embestidora
+215|Bastión de luz
+216|Fiebre de batalla
+217|Trance de batalla
+218|Curtido en batalla
+219|Rugido del oso
+220|Piel bestial
+221|Músculo
+222|Coloso
+223|Mirada de Beidat
+224|Mano de Beidat
+225|Voluntad de Beidat
+226|Furia bestial
+227|Tormenta de Bhatair
+228|Escarcha mordiente
+229|Corazón ennegrecido
+230|Pacto de llama negra
+231|Atrapahojas
+232|Ráfaga de hojas
+233|Brazos llameantes
+234|Probabilidad de sangrado
+235|Daño de sangrado
+236|Duración de sangrado
+237|Maestría de sangrado
+238|Sangrado al hacer crítico
+239|Probabilidad de sangrar
+240|Sangrado con críticos
+241|Brebaje sangrante
+242|Daño por sangrado
+243|Duración del sangrado
+244|Maestría del sangrado
+245|Desangramiento
+246|Bendición de la luna
+247|Probabilidad de ceguera
+248|Efecto de ceguera
+249|Maestría de ceguera
+250|Crítico contra cegados
+251|Destello cegador
+252|Golpe cegador
+253|Bloqueo
+254|Probabilidad de bloqueo
+255|Maestría de bloqueo
+256|Recuperación de bloqueo
+257|Bloqueo y movimiento con escudo alzado
+258|Bloqueo y defensas del escudo
+259|Bloqueo y umbral de aturdimiento
+260|Púas de sangre
+261|Mago de sangre
+262|Magia de sangre
+263|Fiebre de sangre
+264|Desgarro sangriento
+265|Transfusión de sangre
+266|Sangre de furia
+267|Sangre del lobo
+268|Sangría
+269|Sanguinario
+270|Borrón
+271|Movimiento borroso
+272|Implantes reforzantes
+273|Presencia alentadora
+274|Grito alentador
+275|Velocidad de virotes
+276|Vínculo del simio
+277|Vínculo del gato
+278|Vínculo de la mamba
+279|Vínculo del búho
+280|Vínculo de la víbora
+281|Vínculo del lobo
+282|Precisión vinculada
+283|Cadenas de hueso
+284|Don de la bestia
+285|Crecimiento sin límites
+286|Cazarrecompensas
+287|Precisión con arco
+288|Velocidad de ataque con arco
+289|Daño crítico con arco
+290|Daño con arco
+291|Maestría de arcos
+292|Velocidad con arco
+293|Cerebro helado
+294|Lluvia de ideas
+295|Virotes ramificados
+296|Bravata
+297|Rotura
+298|Golpes rompedores
+299|Punto de ruptura
+300|Aliento de fuego
+301|Aliento de hielo
+302|Aliento de rayo
+303|Preparar brebaje
+304|Ferocidad de Salmoria
+305|Portador de la llama
+306|Portador del orden
+307|Portador del apocalipsis
+308|Caparazón salobre
+309|Quitarse el polvo
+310|Brutal
+311|Fuerza bruta
+312|Maestría de broqueles
+313|Ritmo de expiración de beneficios
+314|Toxinas acumulativas
+315|Diana
+316|Baluarte
+317|Consumir en llamas
+318|Naturaleza ardiente
+319|Golpes ardientes
+320|Agotamiento
+321|Cacofonía
+322|Cazador calculador
+323|Llamada de las profundidades
+324|Disparos anunciados
+325|¡Cañones, listos!
+326|Compañía cautivadora
+327|Apuntar con cuidado
+328|Asesino cuidadoso
+329|Consideración cuidadosa
+330|Tierra tallada
+331|Velocidad de lanzamiento
+332|Lanzamiento con habilidades de frío
+333|Maestría de lanzador
+334|Cascada de lanzamientos
+335|Catálisis
+336|Catapulta
+337|Agilidad felina
+338|Brebajes cautelosos
+339|Ablución ceremonial
+340|Proyectiles encadenados
+341|Chakra de la respiración
+342|Chakra de los elementos
+343|Chakra del impacto
+344|Chakra de la vida
+345|Chakra del ritmo
+346|Chakra de la visión
+347|Chakra de la estabilidad
+348|Chakra del pensamiento
+349|Veneno y daño de hechizos
+350|Herencia canalizada
+351|Daño canalizado
+352|Daño y defensas al canalizar
+353|Daño y velocidad al canalizar
+354|Defensas al canalizar
+355|Reembolso de vida al canalizar
+356|Maestría de canalización
+357|Velocidad de canalización
+358|Umbral de aturdimiento al canalizar
+359|Daño de caos
+360|Daño de caos y duración
+361|Daño y resistencia al caos
+362|Inoculación al caos
+363|Maestría del caos
+364|Resistencia al caos
+365|Duración de cargas
+366|Duración de cargas y destreza
+367|Activación de amuletos menores
+368|Cargas de amuleto menor
+369|Cargas de amuleto usadas
+370|Duración de amuletos menores
+371|Efecto de amuletos menores
+372|Maestría de amuletos menores
+373|Don de Chayula
+374|Duración del enfriamiento
+375|Efecto del enfriamiento
+376|Enfriamiento sobre ti
+377|Magnitud del enfriamiento
+378|Magnitud y duración del enfriamiento
+379|Helado hasta los huesos
+380|A prueba de frío
+381|Elección de la vida
+382|Elección del maná
+383|Elección del poder
+384|Cronomante
+385|Cronomancia
+386|Luz de Cirel de Tarth
+387|Disparo limpio
+388|Despejar el espacio
+389|Construcción ingeniosa
+390|Cambio climático
+391|Espacios cerrados
+392|Bombas de racimo
+393|Fogonero
+394|Armas untadas
+395|Cuchillo untado
+396|Capa de frío
+397|Daño de frío
+398|Maestría del frío
+399|Naturaleza fría
+400|Penetración de frío
+401|Resistencia al frío
+402|Daño de frío y fuego
+403|Daño de frío y rayo
+404|Capacidad colosal
+405|Arma colosal
+406|Alquimia de combate
+407|Ganancia de combo
+408|Calamidad venidera
+409|Enfriamiento de habilidades de orden
+410|Daño de habilidades de orden
+411|Furia imperiosa
+412|Velocidad de ataque del compañero
+413|Daño del compañero
+414|Daño y vida del compañero
+415|Vida y área del compañero
+416|Maestría de compañeros
+417|Reserva de compañero
+418|Resistencia y vida del compañero
+419|Camaradería
+420|Conall el Cazado
+421|Ataque conmocionante
+422|Abrazo conductor
+423|Conducto
+424|Lanzamiento conservador
+425|Ingesta constante
+426|Vendaval constante
+427|Constricción
+428|Caos controlado
+429|Controlar la magia
+430|Convalecencia
+431|Sendas convergentes
+432|Cocinado
+433|Recuperación de enfriamiento
+434|Núcleo del guardián
+435|Cadáveres
+436|Fuerza vital corrupta
+437|La corrupción perdura
+438|Contraposición
+439|Energía fluyente
+440|Encógete ante los Primeros
+441|Impacto craneal
+442|Ola rompiente
+443|Ansia de matanza
+444|Gritos incineradores
+445|Cremación
+446|Asalto carmesí
+447|Poder carmesí
+448|Toxinas incapacitantes
+449|Efecto de sangrado crítico
+450|Probabilidad de crítico
+451|Probabilidad y daño crítico
+452|Daño crítico
+453|Bonificación de daño crítico sobre ti
+454|Daño crítico con vida al máximo
+455|Daño crítico al consumir carga de poder
+456|Explotación crítica
+457|Probabilidad de golpe crítico
+458|Maestría de críticos
+459|Sobrecarga crítica
+460|Golpe crítico
+461|Crítico contra cegados
+462|Críticos contra atontados
+463|Golpe cruzado
+464|Crítico con ballesta
+465|Daño con ballesta
+466|Maestría de ballestas
+467|Velocidad de recarga de ballesta
+468|Destino cruel
+469|Métodos crueles
+470|Impactos aplastantes
+471|Juicio aplastante
+472|Veredicto aplastante
+473|Elixir de cristal
+474|Carne cristalina
+475|Filacteria cristalina
+476|Resistencia cristalina
+477|Inmunidades cristalizadas
+478|Diezmar las hordas
+479|Umbral de Golpe de gracia
+480|Activación y efecto de maldiciones
+481|Área de maldición
+482|Duración de maldición
+483|Efecto de maldición
+484|Efecto de maldiciones propias
+485|Efecto de maldiciones sobre ti
+486|Maldiciones sobre ti y regeneración de vida
+487|Maestría de maldiciones
+488|Arma curva
+489|Corte hasta el hueso
+490|DUELISTA
+491|Crítico con daga
+492|Daño crítico con daga
+493|Daño con daga
+494|Velocidad con daga
+495|Daño
+496|Maestría de daño
+497|Daño contra estados
+498|Daño contra enemigos ardiendo
+499|Daño contra enemigos con poca vida
+500|Daño tuyo y del compañero
+501|Daño y críticos contra atontados
+502|Daño tuyo y de esbirros
+503|Daño como caos
+504|Daño por maná
+505|Daño con crítico
+506|Daño contra armadura rota
+507|Daño contra cegados
+508|Daño contra atontados
+509|Daño contra vida al máximo
+510|Daño contra inmovilizados
+511|Daño e inmovilización
+512|Daño contra poca vida
+513|Daño con compañero presente
+514|Escudo amortiguador
+515|Danza con la muerte
+516|Florecer peligroso
+517|Entradas oscuras
+518|Entropía oscura
+519|Oscuridad
+520|Probabilidad de atontar
+521|Magnitud del atontamiento
+522|Atontar al golpear
+523|Bloqueos aturdidores
+524|Los muertos pueden bailar
+525|Tirador letal
+526|Floritura mortal
+527|Fuerza letal
+528|Invocaciones letales
+529|Enjambre letal
+530|Espinas letales
+531|Gritos ensordecedores
+532|Muerte desde lejos
+533|Expiración de perjuicios
+534|Ritmo de expiración de perjuicios
+535|Retirada decisiva
+536|Maldición decrépita
+537|Devoción a Kitava
+538|Congelación profunda
+539|Trance profundo
+540|Heridas profundas
+541|Sombras que se ahondan
+542|Defensas
+543|Defensas y vida del compañero
+544|Determinación del defensor
+545|Reflejos defensivos
+546|Postura defensiva
+547|Desafío
+548|Desvío
+549|Índice de desvío
+550|Desvío y retraso de escudo de energía
+551|Desvío y evasión
+552|Peligro retardado
+553|Demoledor
+554|Posesión demoníaca
+555|Custodia fiable
+556|Insensibilización
+557|Desdén del desierto
+558|Tiempos desesperados
+559|Aparato destructivo
+560|Deterioro
+561|Precisión decidida
+562|Área de detonadores
+563|Artefactos devastadores
+564|Devastación
+565|Protector devoto
+566|Devoción al rey
+567|Destreza
+568|Punto débil dimensional
+569|Enfoque directo
+570|Discípulo de Varashta
+571|Entrenamiento disciplinado
+572|Desorientación
+573|Despachar enemigos
+574|Soñador distante
+575|Objetivo distraído
+576|Presencia distractora
+577|Golpes mareantes
+578|Barrido mareante
+579|Dominio
+580|Providencia de Dominus
+581|Agorero
+582|Purificación draíocht
+583|Brebaje del temido ingeniero
+584|Atrapasueños
+585|Empapado
+586|Campeón druídico
+587|Precisión con dos armas
+588|Daño con dos armas
+589|Maestría de dos armas
+590|Velocidad con dos armas
+591|Duración
+592|Maestría de duración
+593|Dinamismo
+594|Ojo de águila
+595|Rompetierras
+596|Sin complicaciones
+597|Blanco fácil
+598|Ecos de ferocidad
+599|Llamas resonantes
+600|Escarcha resonante
+601|Pulso resonante
+602|Trueno resonante
+603|Efervescente
+604|Alquimia eficiente
+605|Lanzamiento eficiente
+606|Artefactos eficientes
+607|Inscripciones eficientes
+608|Matanza eficiente
+609|Carga eficiente
+610|Batería sobrenatural
+611|Potenciación sobrenatural
+612|Voluntad sobrenatural
+613|Amplificación eléctrica
+614|Sangre eléctrica
+615|Garra electrificada
+616|Atontamiento electrizante
+617|Naturaleza electrizante
+618|Acumulación de electrocución
+619|Exposición electrocutante
+620|Electrocución
+621|Electroterapia
+622|Elemental
+623|Probabilidad de estados elementales
+624|Duración de estados elementales
+625|Daño elemental de ataques
+626|Daño elemental
+627|Daño elemental y retraso de escudo
+628|Daño elemental e inflamabilidad
+629|Daño elemental y congelación
+630|Daño elemental y regeneración de maná
+631|Daño elemental y electrocución
+632|Equilibrio elemental
+633|Fuerza elemental
+634|Maestría elemental
+635|Penetración elemental
+636|Resistencias elementales
+637|Oleada elemental
+638|Umbral elemental
+639|Encarnación de la muerte
+640|Encarnación de la escarcha
+641|Encarnación del rayo
+642|Avatar envalentonado
+643|Lanzamientos alentadores
+644|Liderazgo alentador
+645|Abraza la oscuridad
+646|Escarcha envolvente
+647|Daño de ataques potenciados
+648|Ataques potenciados y sangrado
+649|Ataques potenciados y poder contado
+650|Congelación de ataques potenciados
+651|Infusiones potenciadoras
+652|Restos potenciadores
+653|Remanentes potenciadores
+654|Dominio envolvente
+655|Ventisca sin fin
+656|Circuito sin fin
+657|Munición infinita
+658|Vuelo sin fin
+659|Aguante
+660|Duración de cargas de aguante
+661|Cargas de aguante y armadura
+662|Maestría de cargas de aguante
+663|Sufrimiento soportado
+664|Arconte perdurable
+665|Desvío perdurable
+666|Elixires perdurables
+667|Energizar
+668|Arconte energizante
+669|Desvío energizante
+670|Energía
+671|Escudo de energía
+672|Retraso de escudo de energía
+673|Retraso de escudo y armadura contra daño elemental
+674|Retraso de escudo al transformarte
+675|Maestría de escudo de energía
+676|Recarga de escudo de energía
+677|Reembolso de escudo de energía
+678|Escudo y armadura contra golpes elementales
+679|Escudo de energía y regeneración de maná
+680|Escudo de energía como umbral de congelación
+681|Escudo de energía tras consumir carga de poder
+682|Energía y probabilidad de crítico
+683|Llamarada calculada
+684|Barrera mejorada
+685|Eficacia mejorada
+686|Reflejos mejorados
+687|Ataques mejorados
+688|Saqueador enfurecido
+689|Encarnación entrópica
+690|Realidades entrelazadas
+691|Presencia envolvente
+692|Equilibrio
+693|Cadenas erosivas
+694|Comportamiento errático
+695|Caos creciente
+696|Toxinas crecientes
+697|Escalada
+698|Estrategia de escape
+699|Velocidad de escape
+700|Infusión de esencia

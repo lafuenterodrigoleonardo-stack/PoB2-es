@@ -1,0 +1,450 @@
+1|# Gólem de carroña = # Gólem de caos:
+2|# Gólem de caos = # Gólem de piedra:
+3|# Gólem de piedra = # Gólem de carroña:
+4|# virotes recargados en los últimos 6 segundos
+5|# virotes recargados en los últimos 8 segundos
+6|# tipos de munición disparados en los últimos 10 s
+7|# tipos de granada disparados en los últimos 10 s
+8|Nº de flechas activas:
+9|Nº de cuervos de niebla activos:
+10|Nº de lobos espectrales activos:
+11|Nº de sangrados en el enemigo (si no es la media):
+12|Nº de cargas de Blitz (si no es el máximo):
+13|Nº de cargas de sangre (si no es el máximo):
+14|Nº de rostros de jefes rotos:
+15|Nº de marcas adheridas al enemigo:
+16|Nº de armadura rota (si no es el máximo):
+17|Nº de lanzamientos en espera:
+18|Nº de cargas de retador (si no es el máximo):
+19|Nº de cadáveres consumidos recientemente:
+20|Nº de acumulaciones de corrosión:
+21|Nº de acumulaciones de sangre corrupta:
+22|Nº de barreras de cangrejo (si no es el máximo):
+23|Nº de cargas de aguante (si no es el máximo):
+24|Nº de cargas de aguante perdidas recientemente:
+25|Nº de enemigos matados recientemente:
+26|Nº de enemigos matados por esbirros recientemente:
+27|Nº de enemigos matados por tótems recientemente:
+28|Nº de enemigos afectados:
+29|Nº de acumulaciones de atrapar:
+30|Nº de acumulaciones de fuego feérico:
+31|Nº de acumulaciones de fortificación (si no es el máximo):
+32|Nº de acumulaciones de rebrote frágil:
+33|Nº de cargas de frenesí (si no es el máximo):
+34|Nº de sudarios fantasmales (si no es el máximo):
+35|Nº de lianas que sujetan al enemigo:
+36|Nº de peligros activados recientemente:
+37|Nº de golpes suprimidos recientemente:
+38|Nº de empalamientos en el enemigo (si no es el máximo):
+39|Nº de acumulaciones de incisión:
+40|Nº de incisiones consumidas recientemente:
+41|Nº de cargas de inspiración (si no es el máximo):
+42|Nº de intensidad:
+43|Nº de minas detonadas recientemente:
+44|Nº de minas por lanzamiento:
+45|Nº de esbirros en tu presencia:
+46|Nº de aliados cercanos:
+47|Nº de enemigos cercanos sangrando:
+48|Nº de cadáveres cercanos:
+49|Nº de esbirros cercanos que no son gólems:
+50|Nº de hechizos no instantáneos lanzados recientemente:
+51|Nº de enemigos no ^xADAA47electrocutados ^7que has ^xADAA47electrocutado ^7recientemente:
+52|Nº de rayos superpuestos:
+53|Nº de vainas superpuestas:
+54|Nº de púas superpuestas:
+55|Nº de venenos sobre ti:
+56|Nº de venenos aplicados recientemente:
+57|Nº de venenos en el enemigo (si no es la media):
+58|Nº de cargas de poder (si no es el máximo):
+59|Nº de muertes en arrebato:
+60|Nº de estados aplicados recientemente:
+61|¿Nº de acumulaciones de ruptura?
+62|Nº de acumulaciones de blindaje recuperado:
+63|Nº de proyectiles que impactan a la vez:
+64|Nº de cargas de absorción (si no es el máximo):
+65|Nº de habilidades usadas recientemente:
+66|Nº de acumulaciones de devorador de almas:
+67|Nº de acumulaciones de telaraña:
+68|Nº de arañas:
+69|Nº de cargas de espíritu:
+70|Nº de esbirros invocados (si no es el máximo):
+71|Nº de tótems invocados (si no es el máximo):
+72|Nº de acumulaciones de viento de cola:
+73|Nº de trampas activadas recientemente:
+74|Nº de trampas por lanzamiento:
+75|Nº de acumulaciones de trauma:
+76|Nº de acumulaciones de virulencia:
+77|Nº de gritos de guerra usados recientemente:
+78|Nº de etapas de torbellino:
+79|Nº de acumulaciones de Danzante del viento:
+80|Nº de acumulaciones de marchitar sobre ti:
+81|Nº de acumulaciones de marchitar:
+82|Nº de ^x7070FFmaná ^7gastado recientemente:
+83|Nº de enemigos ^xADAA47electrocutados ^7matados recientemente:
+84|Nº de ^xB97123igniciones ^7aplicadas recientemente:
+85|Nº de ^xB97123igniciones^7 en el enemigo (si no es la media):
+86|Nº de ^xE05030vida ^7gastada recientemente:
+87|Nº de ^xE05030vida ^7gastada en los últimos 8 s:
+88|Nº de marcas activas:
+89|Nº de objetivos enlazados:
+90|Nº de enemigos cercanos:
+91|Nº de enemigos raros o únicos cercanos:
+92|Nº de segundos bajo un beneficio de grito de guerra:
+93|Nº de segundos desde Crítico inevitable:
+94|Nº de veces que la habilidad ha encadenado:
+95|Nº de veces que la habilidad se ha bifurcado:
+96|Nº de veces que la habilidad ha atravesado:
+97|Nº de veces aturdido recientemente:
+98|Nº de veces que te han golpeado recientemente:
+99|#% de la maldición expirada en el enemigo:
+100|% de duración expirada de Ola de convicción:
+101|% de prob. de que acierte el segundo proyectil:
+102|'Cambiar de postura' ocurre al activar una habilidad de postura estando activada
+103|10 unidades equivalen a 1 metro\nLos ataques del jugador y de los esbirros sufren penalización de precisión según la distancia desde el origen del daño hasta el objetivo,\nsin penalización a menos de 2 metros y con hasta un 90% menos de precisión a más de 12 metros-
+104|100% de delirio
+105|20% de delirio
+106|40% de delirio
+107|60% de delirio
+108|80% de delirio
+109|Un objetivo está aislado si no tiene aliados a menos de 6 m.
+110|Un objetivo está inmovilizado si no puede moverse, por ejemplo por estar congelado, clavado, muy aturdido o electrocutado.
+111|Absolución: contar el daño de la habilidad una vez
+112|Precisión
+113|Desentrañamiento del acólito:
+114|Acto 1 (0%)
+115|Acto 2 (-10%)
+116|Acto 3 (-20%)
+117|Acto 4 (-30%)
+118|Acto 5 (-40%)
+119|Acto 6 (-50%)
+120|Máx. añadido
+121|Égida
+122|Afecta al DPS de Perforar en postura de sangre.\nEl máximo está limitado por el número de púas de Perforar.
+123|Cálculo de estados:
+124|Los aliados en tu suelo fúngico obtienen +25% de resistencia al ^xD02090caos^7.
+125|Implica además que has hecho un crítico recientemente si el valor es 3 s o menos
+126|Cantidad de ^xFF9922furia ^7sacrificada (si no es el máximo):
+127|Acumulaciones de ^x3F6DB3escarcha ^7aplicadas al enemigo.
+128|Acumulaciones de ^xADAA47escalofrío ^7aplicadas al enemigo.
+129|Acumulaciones de ^xADAA47electrocución ^7aplicadas al enemigo.
+130|Acumulaciones de ^xB97123abrasar ^7aplicadas al enemigo.
+131|Animar arma
+132|Arco:
+133|Capa arcana
+134|Capa arcana:
+135|Marca arcanista
+136|¿Estás sangrando?
+137|¿Estás cegado?
+138|¿Estás canalizando Ciclón?
+139|¿Estás canalizando?
+140|¿Estás Esquivo?
+141|¿Estás Concentrado?
+142|¿Eres inmune a las maldiciones?
+143|¿Estás demente?
+144|¿Estás absorbiendo ^x7070FFmaná?
+145|¿Estás absorbiendo ^x88FFFFescudo de energía?
+146|¿Estás absorbiendo ^xE05030vida?
+147|¿Estás absorbiendo?
+148|¿Estás envenenado?
+149|¿Estás sacrificando?
+150|¿Estás esprintando?
+151|¿Estás Desatado?
+152|¿Estás ^x3F6DB3quebradizo?
+153|¿Estás ^x3F6DB3enfriado?
+154|¿Estás ^x3F6DB3congelado?
+155|¿Estás ^xADAA47debilitado?
+156|¿Estás ^xADAA47electrocutado?
+157|¿Estás ^xB97123ardiendo?
+158|¿Estás ^xB97123en llamas?
+159|¿Estás ^xB97123abrasado?
+160|¿Te mueves siempre?
+161|¿Siempre con ^x7070FFmaná ^7al máximo?
+162|¿Siempre con ^x88FFFFescudo de energía ^7al máximo?
+163|¿Siempre con ^xE05030vida ^7al máximo?
+164|¿Siempre con ^x7070FFmaná ^7bajo?
+165|¿Siempre con ^x88FFFFescudo de energía ^7bajo?
+166|¿Siempre con ^xE05030vida ^7baja?
+167|¿Estás animando Hojas persistentes?
+168|¿Estás en forma demoníaca?
+169|¿Estás en Su abrazo?
+170|¿Estás en una tormenta de sangre?
+171|¿Estás en una tormenta de arena?
+172|¿Estás rodando para esquivar?
+173|¿Te falta ^xFFFF77custodia rúnica?
+174|¿Estás sobre suelo cáustico?
+175|¿Estás sobre suelo consagrado?
+176|¿Estás sobre suelo fúngico?
+177|¿Estás sobre suelo ^x3F6DB3helado^7?
+178|¿Estás sobre suelo ^xADAA47electrificado^7?
+179|¿Estás sobre suelo ^xB97123ardiente^7?
+180|¿Estás sobre suelo ^xB97123en llamas^7?
+181|¿Estás sobre una línea Ley?
+182|¿Tienes poca ^xFFFF77custodia rúnica?
+183|¿Te has quedado sin usos de frasco de vida?
+184|¿Estás rodeado?
+185|¿Tus esbirros siempre con ^xE05030vida ^7al máximo?
+186|Área de efecto
+187|Marca de Armagedón
+188|Cálculo de armadura:
+189|Armadura:
+190|Aspecto del ave
+191|Aspecto del ave:
+192|Aspecto del felino
+193|Aspecto del felino:
+194|Aspecto del cangrejo
+195|Aspecto del cangrejo:
+196|Aspecto de la araña
+197|Aspecto de la araña:
+198|Beneficio rotativo de Augyre:
+199|Media
+200|Habilidades de estandarte:
+201|Valor de estandarte:
+202|Base
+203|La ^xFF9922furia ^7máxima base es 30 y otorga 1% más de daño de ataque por cada ^xFF9922furia^7\nPierdes 5 de ^xFF9922furia ^7cada segundo si no te han golpeado ni has ganado ^xFF9922furia ^7en los últimos 4 segundos.
+204|Nº de hojas de Vórtice de hojas:
+205|Tormenta de hojas:
+206|Sangrado
+207|El sangrado inflige un 100% más de daño mientras el objetivo se mueve o si está agravado
+208|Bloqueo
+209|Prob. de bloqueo
+210|¿Bloqueaste un golpe de un enemigo único en los últimos 10 s?
+211|Sacramento de sangre
+212|Sacramento de sangre:
+213|Postura de sangre
+214|Sangre y arena
+215|Cálculo con potenciación:
+216|Habilidad de jefe
+217|El rostro roto de jefe se refiere a jefes únicos de la campaña derrotados que tienen una calavera en la pantalla del mundo. Los monstruos raros con calavera no cuentan.
+218|Habilidades de marca:
+219|Ráfaga
+220|¿Ignorar enfriamiento?
+221|Gólem de carroña:
+222|¿Lanzar sobre Virote de escarcha?
+223|Hace que el daño de los arcos se tire dos veces y se use el valor máximo.
+224|Suelo cáustico
+225|Modo de prob. de ignorar RDF:
+226|¿Cambiaste de postura en el último segundo?
+227|¿Cambiaste de postura recientemente?
+228|Canalizando durante # segundos:
+229|Caos
+230|Resist. al caos
+231|Cargas:
+232|Enfriamiento ^7+ ^xADAA47electrocución ^7+ ^xB97123ignición
+233|Acumulaciones de ^7enfriamiento
+234|Enfriando
+235|Apoyo de Choque:
+236|Resist. al frío
+237|¿Habilidad de frío usada recientemente?
+238|Chasquido de frío
+239|Chasquido de frío:
+240|Combo:
+241|Configura el radio de la caja de impacto del enemigo para calcular algunos efectos de superposición de área.
+242|Beneficio de Conflujo:
+243|Senda consagrada de aguante
+244|Senda consagrada de aguante:
+245|¿Consumiste 12 fragmentos de acero recientemente?
+246|Congelación consumida
+247|Ignición consumida
+248|Electrocución consumida
+249|¿Consumiste un cadáver recientemente?
+250|¿Consumiste un cadáver en los últimos 2 s?
+251|¿Consumiste un estado?
+252|Controla cómo se calcula Defender con doble armadura:\n\tMínimo: nunca se defiende con doble armadura\n\tMedia: la reducción por doble armadura es proporcional a la probabilidad\n\tMáximo: siempre se defiende con doble armadura\nNo tiene efecto si tienes un 100% de probabilidad.
+253|Controla cómo se calcula la regeneración de ^xE05030vida^7:\n\tMínimo: sin regeneración en ráfaga\n\tMedia: incluye la ráfaga promediada según su actividad\n\tRáfaga: incluye toda la regeneración en ráfaga
+254|Controla cómo se calculan los ataques potenciados por ancestros:\nMedia: promedia el uso según tiempo de lanzamiento, velocidad de ataque y enfriamiento.\nGolpe máx.: muestra el golpe máximo alineando todas las fuentes.
+255|Controla cómo se calcula el daño base de los estados:\n\tMedia: según la aplicación media, con y sin críticos\n\tSolo críticos: solo estados infligidos con críticos
+256|Controla cómo se calcula la probabilidad al golpear de ignorar la reducción de daño físico:\n\tMínimo: solo si la probabilidad es al menos 100%\n\tMedia: según la aplicación media\n\tEfecto máx.: siempre que haya alguna probabilidad
+257|Controla cómo se calcula el enfriamiento de las habilidades:\n\tBase: comportamiento normal.\n\tMedia: tiempo medio entre usos, contando efectos como la probabilidad de no consumir enfriamiento.
+258|Controla qué tipos de daño usa el cálculo de aguante:\n\tMedia: la media de todos los tipos (salvo daño en el tiempo y sin tipo)\n\nSi eliges un tipo concreto, solo se usa ese.
+259|Cálculo de enfriamiento:
+260|El cadáver debe ser del mismo tipo que el monstruo al que te enfrentas.\nImplica también 'Consumiste un cadáver recientemente'
+261|Grito corruptor
+262|Grito corruptor:
+263|¿Contar la reserva de habilidades en el aguante?
+264|Cubierto de ceniza aplica al enemigo:\n\t20% más de daño de ^xB97123fuego ^7recibido\n\t20% menos de velocidad de movimiento
+265|Cubierto de escarcha aplica al enemigo:\n\t20% más de daño de ^x3F6DB3frío ^7recibido\n\t50% menos de probabilidad de crítico
+266|Lanza crepitante
+267|Crítico:
+268|Acumulaciones de debilidad crítica:
+269|Críticos
+270|Solo críticos
+271|Crueldad es un beneficio del apoyo Crueldad que otorga\nhasta un 40% más de daño en el tiempo a las habilidades que apoya.
+272|Crueldad:
+273|Los enemigos aplastados tienen 15% menos de reducción de daño físico.
+274|Golpe de gracia
+275|Actual
+276|% actual de ^x7070FFmaná^7:
+277|Porcentaje actual de ^x88FFFFescudo de energía^7:
+278|¿Estás transformado?
+279|Duración de maldición expirada en el enemigo:
+280|Expiración de maldición
+281|Sustitución de maldición
+282|Maldiciones superpuestas:
+283|Modificadores personalizados
+284|Multiplicador de daño JcJ personalizado (%):
+285|Ciclón:
+286|% de daño (si no es el máximo):
+287|Daño en el tiempo
+288|Daño recibido
+289|Daño mitigado:
+290|Daño en el tiempo
+291|Pacto oscuro
+292|Pacto oscuro:
+293|Los enemigos aturdidos reciben 50% más de acumulación de aturdimiento durante 8 s.
+294|Los enemigos debilitados infligen 10% menos de daño.
+295|Estandarte de desafío
+296|Desafío:
+297|Efecto de delirio:
+298|El delirio escala el 'menos daño recibido' y el 'daño infligido aumentado' del enemigo\nAl 100% de efecto:\nLos enemigos infligen 30% más de daño\nLos enemigos reciben 80% menos de daño
+299|Forma demoníaca
+300|Forma demoníaca:
+301|Acumulaciones de llama demoníaca
+302|Enlace destructivo
+303|Determina si se aplican los modificadores que dependen del mayor tipo de daño.
+304|¿Te has ^x3F6DB3enfriado ^7a ti mismo?
+305|Anular la omisión de Vigilancia del emperador
+306|Desactivar la furia de Horror tajante:
+307|Distancia al enemigo:
+308|¿Siempre tienes ^x88FFFFescudo de energía?
+309|¿Tienes Adrenalina?
+310|¿Tienes Genio del alquimista?
+311|¿Tienes Oleada arcana?
+312|¿Tienes Avatar de fuego?
+313|¿Tienes Poderío caótico?
+314|¿Tienes Convergencia?
+315|¿Tienes Divinidad?
+316|¿Tienes Sacrificio eterno?
+317|¿Tienes Fanatismo?
+318|¿Tienes Reflejos de hierro?
+319|¿Tienes Lifetap?
+320|¿Tienes el beneficio de Tormenta de maná?
+321|¿Tienes Embestida?
+322|¿Tienes Desfase?
+323|¿Tienes Reloj de arenas movedizas?
+324|¿Tienes Prevención de ganancia de alma?
+325|¿Tienes Poderío impío?
+326|¿Tienes el beneficio de suerte de Arco vaal?
+327|¿Tienes un amuleto menor activo?
+328|¿Tienes un frasco activo?
+329|¿Tienes un tótem invocado?
+330|¿Te has quedado sin ^xFFFF77custodia rúnica?
+331|¿Usas cargas de Blitz?
+332|¿Usas cargas de retador?
+333|¿Usas cargas de aguante?
+334|¿Usas cargas de frenesí?
+335|¿Usas sudarios fantasmales?
+336|¿Usas cargas de poder?
+337|¿Usas cargas de absorción?
+338|¿Esperas a tener los sellos al máximo?
+339|¿Tus esbirros usan cargas de aguante?
+340|¿Tus esbirros usan cargas de frenesí?
+341|¿Tus esbirros usan cargas de poder?
+342|¿Tus golpes siempre aturden mucho?
+343|¿Tus golpes siempre aturden?
+344|¿Tus esbirros tienen Poderío caótico?
+345|¿Tus esbirros tienen Embestida?
+346|¿Tus esbirros tienen Poderío impío?
+347|Esquivar
+348|Prob. de esquivar
+349|¿El enemigo tiene Debilidad abierta?
+350|¿Al enemigo le queda un porcentaje de ^xE05030vida ^7mayor que al jugador?
+351|¿El enemigo tiene ^x88FFFFescudo de energía^7?
+352|No desactivar objetos
+353|Explosión de fatalidad
+354|Origen de Explosión de fatalidad:
+355|Explosión de fatalidad:
+356|Fatalidad en el maleficio:
+357|Drenar estados
+358|Drenar estados:
+359|Estandarte del pavor
+360|Cálculo de aguante sin suerte:
+361|¿Recarga de ^7escudo iniciada hace más de 2 s?
+362|Cada perjuicio de fuego feérico hace que los golpes contra el objetivo obtengan un 2% del daño como daño extra de un elemento al azar.\nDura 8 segundos y se pueden aplicar hasta 10 a cada objetivo.
+363|Cada acumulación de corrosión aplica -5000 a la armadura total y -1000 a la ^x33FF77evasión ^7total del enemigo.\nDura 4 segundos y renueva la duración de las existentes\nNo tiene límite de acumulaciones
+364|Cada acumulación de debilidad crítica añade +0.5% de probabilidad de crítico contra el objetivo afectado
+365|Efecto de ceguera
+366|Efecto de ceguera (si no es el máximo):
+367|Efecto de Esquivo
+368|Efecto de Esquivo (si no es la media):
+369|Efecto de ^x3F6DB3quebradizo:
+370|Efecto de ^x3F6DB3enfriamiento:
+371|Efecto de ^xADAA47debilitar:
+372|Efecto de ^xADAA47electrocución^7 (si no es el máximo):
+373|Efecto de ^xB97123abrasado:
+374|DPS efectivo
+375|Potenciación sobrenatural:
+376|Conflujo elemental
+377|Elemento de Conflujo elemental:
+378|Descarga elemental
+379|Descarga elemental:
+380|Sobrecarga elemental
+381|Penalización de resistencia elemental:
+382|Abrazar la locura
+383|Abrazar la locura:
+384|Activar aura de Ira:
+385|Activar aura de Odio:
+386|Activar aura de Bendición de reliquia sagrada:
+387|Activar Grito de reunión de Ursa invocada:
+388|Activar aura de Cólera:
+389|Activa las habilidades de beneficio de tus compañeros.
+390|Activa las habilidades de beneficio de tus espectros.
+391|Activa las maldiciones de tus compañeros.
+392|Activa las maldiciones de tus espectros.
+393|Activar beneficios:
+394|Activar maldiciones:
+395|Activa el daño adicional de las Hojas persistentes\nEl arma exacta se desconoce, pero debe ser parecida a Glass Shank
+396|Final del juego (-60%)
+397|Aguante
+398|Los enemigos quedan pacificados tras expirar el 60% de la duración de Pacificar
+399|Los enemigos en suelo profano reciben:\n\t10% más de efecto de maldiciones\n\t100% más de probabilidad de recibir críticos
+400|Los enemigos en tu suelo fúngico tienen -10% a todas las resistencias.
+401|Armadura base del enemigo:
+402|^x33FF77Evasión ^7base del enemigo:
+403|Bloqueo del enemigo
+404|Prob. de bloqueo del enemigo:
+405|^xE05030Vida ^7del cadáver enemigo:
+406|Daño del enemigo
+407|Tipo de daño del enemigo:
+408|Nivel del enemigo:
+409|La resistencia máxima del enemigo siempre es 75%
+410|La resistencia máxima del enemigo aumenta según las resistencias configuradas \nEsto la fija en el valor por defecto
+411|¿Presencia de Debilidad abierta en el enemigo?
+412|Reducción de daño físico del enemigo:
+413|Daño físico de habilidad enemiga:
+414|Aplastamiento físico de habilidad enemiga:
+415|% de rango de tirada de habilidad enemiga:
+416|Daño de ^x3F6DB3frío ^7de habilidad enemiga:
+417|Penetración de ^x3F6DB3frío ^7enemiga:
+418|Daño de ^xADAA47rayo ^7de habilidad enemiga:
+419|Penetración de ^xADAA47rayo ^7enemiga:
+420|Daño de ^xB97123fuego ^7de habilidad enemiga:
+421|Penetración de ^xB97123fuego ^7enemiga:
+422|Daño de ^xD02090caos ^7de habilidad enemiga:
+423|Estadísticas del enemigo
+424|Resistencia al ^x3F6DB3frío ^7del enemigo:
+425|Resistencia al ^xADAA47rayo ^7del enemigo:
+426|Resistencia al ^xB97123fuego ^7del enemigo:
+427|Resistencia al ^xD02090caos ^7del enemigo:
+428|¿^xE05030Vida ^7% del enemigo mayor que la tuya?
+429|¿Enemigo afectado por un peligro recientemente?
+430|Prob. de crítico del enemigo:
+431|Multiplicador de crítico del enemigo:
+432|¿El enemigo entró en tu presencia recientemente?
+433|¿El enemigo salió de tu presencia recientemente?
+434|El enemigo tiene el perjuicio de Parada
+435|El enemigo ha entrado en tu presencia recientemente
+436|El enemigo ha salido de tu presencia recientemente
+437|¿Te golpeó con daño de ^x3F6DB3frío^7?
+438|¿Te golpeó con daño de ^xADAA47rayo^7?
+439|¿Te golpeó con daño de ^xB97123fuego^7?
+440|Duración del enemigo en tu presencia
+441|Radio del enemigo:
+442|Tamaño de enemigo:
+443|¿Enemigo golpeado por daño de ^x3F6DB3frío^7?
+444|¿Enemigo golpeado por daño de ^xADAA47rayo^7?
+445|¿Enemigo golpeado por daño de ^xB97123fuego^7?
+446|¿Recarga de escudo ^7iniciada recientemente?
+447|Flecha atrapante
+448|Evasión:
+449|Trampa explosiva
+450|Ojo del invierno

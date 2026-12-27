@@ -1,0 +1,600 @@
+951|Opción específica de Vulconus.
+952|Evita que el daño del golpe de tu habilidad principal reinicie EE.
+953|Fija la velocidad de movimiento de las botas Esprint arriesgado.
+954|Indica si hay un enemigo entre tú y tu objetivo enlazado.
+955|Indica si el enemigo te ha golpeado con daño de ^x3F6DB3frío^7 en los últimos 4 segundos.
+956|Indica si el enemigo te ha golpeado con daño de ^xADAA47rayo^7 en los últimos 4 segundos.
+957|Indica si el enemigo te ha golpeado con daño de ^xB97123fuego^7 en los últimos 4 segundos.
+958|Sustituye el daño usado para estimar la reducción por armadura.\nPor defecto es 1.5 veces el daño base del enemigo, el mismo valor\nque usa el juego en la hoja de personaje.
+959|Sustituye el nivel de enemigo usado para estimar tu golpe, ^x33FF77evasión ^7y reducción de daño.\n\nEl nivel máximo de enemigos normales y jefes es 85.\n\nSu nivel por defecto escala con el del jugador salvo que se fije.\n\nEl nivel por defecto y mínimo de jefes cumbre y úber es 82.
+960|Activa Adrenalina, que otorga:\n\t100% más de daño\n\t25% más de velocidad de ataque, lanzamiento y movimiento\n\t10% de reducción de daño físico adicional
+961|Activa Genio del alquimista:\n20% más de cargas de frasco obtenidas\n10% más de efecto de frascos
+962|Activa Poderío caótico en tus esbirros.\n(30% del daño físico como daño ^xD02090caótico ^7extra)
+963|Activa Poderío caótico.\n(30% del daño físico como daño ^xD02090caótico ^7extra)
+964|Activa Divinidad, que otorga:\n\t50% más de daño elemental\n\t20% menos de daño elemental recibido
+965|Activa Fanatismo. (75% más de velocidad de lanzamiento, menor coste y más área de efecto)
+966|Activa Poderío impío en tus esbirros.\n\n(30% de todo el daño como daño ^xD02090caótico ^7extra)
+967|Activa Poderío impío.\n(30% de todo el daño como daño ^xD02090caótico ^7extra)
+968|Sustituye el número de minas por lanzamiento
+969|Sustituye el número de trampas por lanzamiento
+970|Tiempo quieto
+971|Disparo tornado
+972|Disparo tornado:
+973|Total
+974|Forzar vida total de compañeros:
+975|Total de resonancia:
+976|Forzar vida total de espectros:
+977|Vida total de tótems:
+978|Vida total de tótems de rejuvenecimiento vaal:
+979|Vida total de Centinela de resplandor
+980|Vida de tótem
+981|Lluvia tóxica
+982|Lluvia tóxica:
+983|Trauma:
+984|Trinidad:
+985|Valor T en milisegundos. Sustituye el de una habilidad, por ejemplo las de valor T fijo o modificado
+986|Tornado obtuvo elemento de ^x3F6DB3frío^7:
+987|Tornado obtuvo elemento de ^xADAA47rayo^7:
+988|Tornado obtuvo elemento de ^xB97123fuego^7:
+989|El tornado pasó por suelo de ^x3F6DB3frío^7 o consumió un torbellino de ^x3F6DB3frío^7.
+990|El tornado pasó por suelo de ^xADAA47rayo^7 o consumió un torbellino de ^xADAA47rayo^7.
+991|El tornado pasó por suelo de ^xB97123fuego^7 o consumió un torbellino de ^xB97123fuego^7.
+992|Tornado:
+993|Tipo
+994|Tipo:
+995|Jefe cumbre úber
+996|Avatar desatado
+997|Avatar desatado:
+998|Desquiciar:
+999|Sin suerte
+1000|Los enemigos inquietos reciben 10% más de daño de hechizos.
+1001|Virote de desentrañamiento
+1002|Llama de desentrañamiento
+1003|Escarcha de desentrañamiento
+1004|Sin reservar
+1005|Sin tipo
+1006|Ofrenda involuntaria:
+1007|Fija un valor de rotura de armadura.\nSi está vacío o es 0, se asume armadura totalmente rota.\nLa armadura no puede bajar de 0 salvo que se indique;\nen ese caso puede romperse hasta el inverso de su valor original.
+1008|No contar la reserva de habilidades en el cálculo de aguante
+1009|Úsalo para forzar la cantidad si no tienes todos los esbirros invocados
+1010|¿Usaste un grito de guerra en los últimos 8 segundos?
+1011|Se usa en los cálculos de ^xAF6025Silks of Veneration^7 y ^xAF6025The Mutable Star^7.\nSe permite ^x88FFFFescudo de energía^7 excedente, hasta el 150%.
+1012|Coraza fundida vaal
+1013|Coraza fundida vaal refleja daño al enemigo\nsegún el daño mitigado en el último segundo.
+1014|Coraza fundida vaal:
+1015|Tótem de rejuvenecimiento vaal
+1016|Valor
+1017|Enlace vampírico
+1018|Muy sin suerte
+1019|Golpe vigilante
+1020|Golpe vigilante:
+1021|Maldición de la zorra
+1022|Estallido voltáxico
+1023|Estallido voltáxico:
+1024|Vórtice de proyección
+1025|Vórtice:
+1026|Estandarte de guerra
+1027|Poder del grito de guerra:
+1028|Gritos de guerra
+1029|Gritos de guerra:
+1030|En combate
+1031|Si se activa, el maná gastado por Capa arcana con maná lleno \nse suma al valor de Nº de ^x7070FFmaná ^7gastado recientemente.
+1032|Bajo Desentrañamiento, tu daño ^xD02090caótico^7 contribuye al azar también a la acumulación de ^x3F6DB3congelación^7,\na la prob. y magnitud de ^xB97123ignición^7, o a la prob. de ^xADAA47electrocución^7, cambiando cada dos segundos.
+1033|Atrapados, los enemigos reciben más daño de proyectil de ataques\nSiempre cuentan como en movimiento y se mueven más lento al intentar soltarse.
+1034|Tajo giratorio
+1035|Beneficios de torbellino:
+1036|Lanza torbellino
+1037|Etapas de torbellino:
+1038|Torbellino obtuvo elemento de ^x3F6DB3frío^7:
+1039|Torbellino obtuvo elemento de ^xADAA47rayo^7:
+1040|Torbellino obtuvo elemento de ^xB97123fuego^7:
+1041|El torbellino pasó por suelo de ^x3F6DB3frío^7.
+1042|El torbellino pasó por suelo de ^xADAA47rayo^7.
+1043|El torbellino pasó por suelo de ^xB97123fuego^7.
+1044|Danzante del viento
+1045|Danzante del viento:
+1046|Marca de invierno
+1047|Marchitar aplica 5% más de daño ^xD02090caótico ^7recibido al enemigo, hasta 10 acumulaciones.
+1048|Marchitar aplica 5% más de daño ^xD02090caótico ^7recibido a ti, hasta 10 acumulaciones.
+1049|Estás rodeado si hay al menos 5 enemigos a menos de 3 metros
+1050|Recibes 1% menos de daño de golpes por acumulación de fortificación:\nTope por defecto de 20.
+1051|Se considera que canalizas si tu habilidad principal es canalizada,\npero puedes forzarlo aquí.
+1052|Se considera que absorbes si tienes '^xE05030Life ^7Leech effects are not removed at Full ^xE05030Life^7',\npero puedes forzarlo aquí.
+1053|Se considera que tienes poco ^x7070FFmaná ^7si reservas al menos el 50% del ^x7070FFmaná^7,\npero puedes forzarlo aquí.
+1054|Se considera que tienes poco ^x88FFFFescudo de energía ^7si reservas al menos el 50% del ^x88FFFFescudo^7,\npero puedes forzarlo aquí.
+1055|Se considera que has golpeado recientemente si tu habilidad principal golpea y la lanzas tú,\npero puedes forzarlo aquí.
+1056|Se considera que has invocado un tótem si tu habilidad principal es un tótem,\npero puedes forzarlo aquí.
+1057|Se considera que tienes un tótem si tu habilidad principal es un tótem,\npero puedes forzarlo aquí.
+1058|El daño de Absolución no escalará con la cantidad.\nPor defecto multiplica esbirros y golpes, lo que da un DPS total\nincorrecto, ya que Absolución no puede impactar varias veces.\nNo lo actives si usas apoyos como Tótem de hechizos o Cascada de hechizos
+1059|^xE05030vida^7 base, y un monstruo de nivel 80 tiene
+1060|activa el beneficio Reloj de arenas movedizas.
+1061|% de no consumir
+1062|Prob. de 2 proy. extra
+1063|Límite de marcas
+1064|Límite de minas
+1065|Límite de esbirros
+1066|Límite de tótems
+1067|Límite de trampas
+1068|Mín. añadido
+1069|Umbral de estados
+1070|Modificadores de estados
+1071|Todos los tipos:
+1072|Potenc. ancestral
+1073|Llamada ancestral
+1074|Grito ancestral
+1075|PotencAncestral+
+1076|Modif. de área
+1077|Modificadores de área
+1078|Arm. como desvío
+1079|Rotura armadura/golpe
+1080|Defensa de armadura
+1081|Alcance de adhesión
+1082|Tiempo de ataque
+1083|Ataques por segundo
+1084|Atributos
+1085|Duración de aura
+1086|Modif. efecto de aura
+1087|Actividad de aura
+1088|Tirada media sangrado
+1089|Tirada media ignición
+1090|Tirada media veneno
+1091|Trampas activas medias
+1092|Minas medias/lanz.
+1093|Trampas medias/lanz.
+1094|Prob. evitar todo daño
+1095|Prob. evitar caos
+1096|Prob. evitar frío
+1097|Prob. evitar fuego
+1098|Prob. evitar rayo
+1099|Prob. evitar físico
+1100|Prob. evitar proy.
+1101|Base de armaduras
+1102|Base del equipo
+1103|Grito del mago de batalla
+1104|Prob. evitar sangrado
+1105|Duración de sangrado
+1106|Efecto de sangrado
+1107|Prob. evitar ceguera
+1108|Duración de ceguera
+1109|Reducción prob. bloqueo
+1110|Duración aturd. al bloquear
+1111|Nº de virotes
+1112|Ataques potenciados
+1113|Nº de rebotes
+1114|Prob. evitar quebradizo
+1115|Duración de quebradizo
+1116|Efecto de quebradizo
+1117|Modif. quebradizo
+1118|Suelo ardiente
+1119|Umbral de CWDT
+1120|Tiempo de lanzamiento
+1121|Tiempo de lanzamiento
+1122|Lanzamientos por seg.
+1123|Prob. de sangrado
+1124|Prob. de cegar
+1125|Prob. de quebradizo
+1126|Prob. de atontar
+1127|Prob. de explotar
+1128|Prob. de congelar
+1129|Prob. de ignición
+1130|Prob. de envenenar
+1131|Prob. de rearmar
+1132|Prob. de debilitar
+1133|Prob. de abrasar
+1134|Prob. de electrocutar
+1135|Tiempo de canalización
+1136|Reducc. daño caótico
+1137|Caos ganado/llama
+1138|Reembolso caótico
+1139|Caos recibido como
+1140|Caos:
+1141|% carga al crítico
+1142|Cargas/s
+1143|Límite amuletos menores
+1144|Amuletos menores
+1145|Prob. evitar enfriamiento
+1146|Duración enfriamiento
+1147|Efecto enfriamiento
+1148|Modif. enfriamiento
+1149|Reducc. daño de frío
+1150|Reembolso de frío
+1151|Frío recibido como
+1152|Frío:
+1153|Aliado compañero
+1154|Quebradizo configurado
+1155|Enfriamiento configurado
+1156|Debilitar configurado
+1157|Abrasar configurado
+1158|Electrocución configurada
+1159|Conversión
+1160|Conversiones
+1161|Nivel del cadáver
+1162|Vida del cadáver
+1163|Inmune a sangre corrupta
+1164|Modif. efecto crítico
+1165|Prob. empalar crítico
+1166|Reducción de crítico
+1167|Quebradizo actual
+1168|Enfriamiento actual
+1169|Debilitar actual
+1170|Abrasar actual
+1171|Electrocución actual
+1172|Prob. evitar maldición
+1173|Retraso de maldición
+1174|Modif. efecto maldición
+1175|Efecto maldición en ti
+1176|Límite de maldiciones
+1177|Multiplicador de DPS
+1178|Evasión de daño
+1179|Modif. de daño
+1180|Golpes dañinos
+1181|Mult. dur. perjuicios
+1182|Efecto de perjuicio
+1183|Descomposición
+1184|DPS de descomposición
+1185|Duración descomposición
+1186|Prob. de desviar
+1187|Efecto de desvío
+1188|Desvío
+1189|Índice de desvío
+1190|Daño continuo
+1191|Tiempo de detonación
+1192|Des. requerida
+1193|Regen. por daño mitigado
+1194|Daño de sangrados
+1195|Daño de igniciones
+1196|Daño de venenos
+1197|Daño en el tiempo recibido
+1198|Daño continuo y degeneración
+1199|Modif. de duración
+1200|% de escudo por segundo
+1201|% que ignora escudo
+1202|Coste de escudo
+1203|Ganancia de escudo
+1204|Escudo al matar
+1205|Escudo por golpe
+1206|Tope absorción escudo
+1207|Ritmo absorción escudo
+1208|Absorción escudo/golpe
+1209|Recuperación de escudo
+1210|Escudo al bloquear
+1211|Escudo al bloquear hechizo
+1212|Escudo al suprimir
+1213|Escudo por segundo
+1214|Virotes efectivos
+1215|Recarga efectiva
+1216|Ritmo de origen efectivo
+1217|Efecto de enfriamiento
+1218|Reserva de \"salud\" efectiva
+1219|Modif. DPS efectivo
+1220|Aguante efectivo a DoT
+1221|Eficiencia
+1222|Reembolso elemental
+1223|Acum. de electrocución
+1224|Ataques potenciados
+1225|Estadísticas potenciadas
+1226|Umbral estados enemigo
+1227|Modif. conversión enemiga
+1228|Daño continuo enemigo
+1229|Recup. escudo enemigo
+1230|Modif. evasión enemiga
+1231|Recup. vida enemiga
+1232|Recup. maná enemigo
+1233|Mult. JcJ enemigo
+1234|Prob. de fallo enemigo
+1235|Modificadores del enemigo
+1236|Escudo de energía:
+1237|Evas. como desvío
+1238|Prob. de evadir
+1239|Explosiones /s
+1240|Efecto de exposición
+1241|Reembolso más rápido
+1242|Reembolso rápido
+1243|Reducc. daño de fuego
+1244|Reembolso de fuego
+1245|Fuego recibido como
+1246|Fuego:
+1247|Cadencia
+1248|Puño de guerra
+1249|Nº de bifurcaciones
+1250|Prob. evitar congelación
+1251|Acum. de congelación
+1252|Duración de congelación
+1253|Efecto de congelación
+1254|Calidad de gema
+1255|Modif. requisitos gema
+1256|Cargas genéricas/s
+1257|Efecto frasco genérico
+1258|Recup. frasco genérico
+1259|Base global
+1260|Quebradizos garantizados
+1261|Enfriamientos garantizados
+1262|Debilitaciones garantizadas
+1263|Abrasados garantizados
+1264|Electrocuciones garantizadas
+1265|Inmune a entorpecer
+1266|Media golpe en el tiempo
+1267|Máx. golpe en el tiempo
+1268|Ritmo de golpes
+1269|Golpe recibido
+1270|Mult. golpe recibido
+1271|Golpes antes de morir
+1272|Cantidad en mobs normales
+1273|Rareza en mobs mágicos
+1274|Vida del cristal de hielo
+1275|Prob. evitar ignición
+1276|Duración de ignición
+1277|Efecto de ignición
+1278|Prob. evitar empalar
+1279|Prob. de empalar
+1280|DPS de empalar
+1281|Daño de empalar
+1282|Aum. vel. lanzamiento
+1283|Aum. ganancia de cargas
+1284|Aum. cargas usadas
+1285|Aum. prob. de crítico
+1286|Aum. de duración
+1287|Aum. de efecto
+1288|Aum. cantidad de objetos
+1289|Aum. rareza de objetos
+1290|Aum. efecto mágico
+1291|Aum. efecto de carcaj
+1292|Aum. recuperación
+1293|Aum. ritmo recuperación
+1294|Aum. vel. de recarga
+1295|Aum. del árbol
+1296|Recuperación de escudo aumentada
+1297|Regeneración de escudo aumentada
+1298|Recuperación de vida aumentada
+1299|Regeneración de vida aumentada
+1300|Recuperación de maná aumentada
+1301|Regeneración de furia aumentada
+1302|Recuperación de custodia aumentada
+1303|Grito infernal
+1304|Pérdida de furia inherente
+1305|Int. requerida
+1306|Prob. evitar interrupción
+1307|Grito intimidante
+1308|Cantidad de objetos
+1309|Rareza de objetos
+1310|Modif. requisitos objeto
+1311|Prob. de retroceso
+1312|Dist. de retroceso
+1313|Inmune a retroceso
+1314|Absorción y ganancia al golpe
+1315|Conversión de absorción
+1316|Coste % de vida
+1317|% de vida por segundo
+1318|Coste de vida
+1319|Cargas frasco vida/s
+1320|Recup. frasco de vida
+1321|Frascos de vida
+1322|Ganancia de vida
+1323|Vida al matar
+1324|Vida por golpe
+1325|Tope absorción de vida
+1326|Ritmo absorción vida
+1327|Absorción vida/golpe
+1328|Absorción vida/llama
+1329|Recuperación de vida
+1330|Regen. de vida
+1331|Modif. reserva de vida
+1332|Vida al bloquear
+1333|Vida al suprimir
+1334|Vida por remanente
+1335|Vida por segundo
+1336|Modif. radio de luz
+1337|Reembolso de rayo
+1338|Reducc. daño de rayo
+1339|Rayo recibido como
+1340|Rayo:
+1341|Modif. efecto de enlace
+1342|Precisión MP
+1343|Ataques/s MP
+1344|Golpe medio MP
+1345|Prob. de acierto MP
+1346|Bifurcación crítico MP
+1347|Prob. de crítico MP
+1348|Efecto crítico MP
+1349|Multiplicador crítico MP
+1350|Modif. daño MP
+1351|Modif. DPS efectivo MP
+1352|Daño de golpe MP
+1353|Prob. empalar MP
+1354|Aum. vel. ataque MP
+1355|Aum. prob. crítico MP
+1356|Prob. retroceso MP
+1357|Dist. retroceso MP
+1358|Más vel. ataque MP
+1359|Golpe medio JcJ MP
+1360|Origen caos MP
+1361|Origen frío MP
+1362|Origen fuego MP
+1363|Origen rayo MP
+1364|Origen físico MP
+1365|Daño almacenado MP
+1366|Duración aturd. MP
+1367|Umbral aturd. MP
+1368|Total aumentado MP
+1369|Total \"más\" MP
+1370|Vel. mov. al lanzar
+1371|Efecto frasco útil mágico
+1372|Efecto de magnitud
+1373|Inmune a mutilar
+1374|Mano principal
+1375|Modificadores mano principal
+1376|Coste % de maná
+1377|% de maná por segundo
+1378|Coste de maná
+1379|Cargas frasco maná/s
+1380|Recup. frasco de maná
+1381|Frascos de maná
+1382|Ganancia de maná
+1383|Maná al matar
+1384|Maná por golpe
+1385|Tope absorción de maná
+1386|Ritmo absorción maná
+1387|Absorción maná/golpe
+1388|Absorción maná/llama
+1389|Recuperación de maná
+1390|Modif. reserva de maná
+1391|Maná al bloquear
+1392|Maná por remanente
+1393|Maná por segundo
+1394|Maná:
+1395|Modif. efecto de marca
+1396|Límite de marcas
+1397|Máx. acum. sangrado
+1398|Máx. encadenamientos
+1399|Máx. acum. ignición
+1400|Máx. acum. empalar
+1401|Máx. acum. veneno
+1402|Máx. mechas sostenidas
+1403|Quebradizo máximo
+1404|Enfriamiento máximo
+1405|Golpe máximo recibido
+1406|Debilitar máximo
+1407|Abrasar máximo
+1408|Electrocución máxima
+1409|Prob. evadir c. a c.
+1410|% Mente sobre materia
+1411|Radio aura de mina
+1412|Radio detonación mina
+1413|Ritmo lanz. de minas
+1414|Tiempo lanz. de mina
+1415|Tiempo reaparición esbirro
+1416|Golpes mitigados
+1417|Más vel. de lanzamiento
+1418|Más recuperación de escudo
+1419|Más regeneración de escudo
+1420|Más recuperación de vida
+1421|Más regeneración de vida
+1422|Más recuperación de maná
+1423|Más regeneración de furia
+1424|Más recuperación
+1425|Más vel. de recarga
+1426|Más recuperación de custodia
+1427|Media neta
+1428|Recuperación neta escudo
+1429|Recuperación neta vida
+1430|Recuperación neta maná
+1431|Máx. neto
+1432|No consumir munición
+1433|Estados sin daño
+1434|Golpes normales/lanz.
+1435|Precisión MS
+1436|Ataques/s MS
+1437|Golpe medio MS
+1438|Prob. de acierto MS
+1439|Bifurcación crítico MS
+1440|Prob. de crítico MS
+1441|Efecto crítico MS
+1442|Multiplicador crítico MS
+1443|Modif. daño MS
+1444|Modif. DPS efectivo MS
+1445|Daño de golpe MS
+1446|Prob. empalar MS
+1447|Aum. vel. ataque MS
+1448|Aum. prob. crítico MS
+1449|Prob. retroceso MS
+1450|Dist. retroceso MS
+1451|Más vel. ataque MS
+1452|Golpe medio JcJ MS
+1453|Origen caos MS
+1454|Origen frío MS
+1455|Origen fuego MS
+1456|Origen rayo MS
+1457|Origen físico MS
+1458|Daño almacenado MS
+1459|Duración aturd. MS
+1460|Umbral aturd. MS
+1461|Total aumentado MS
+1462|Total \"más\" MS
+1463|Mano secundaria
+1464|Modificadores mano secundaria
+1465|Otras defensas de estados
+1466|Otras formas de evitar
+1467|Otras defensas
+1468|Otros efectos
+1469|Prob. de superposición
+1470|Duración de parada
+1471|Modif. efecto de parada
+1472|Magnitud de parada
+1473|Alcance de parada
+1474|Alcance parada proy.
+1475|Sincronía perfecta
+1476|Reembolso físico
+1477|Reducc. daño físico
+1478|Físico recibido como
+1479|Físico:
+1480|Nº de atravesados
+1481|Acum. de clavado
+1482|Modificadores del jugador
+1483|Prob. evitar veneno
+1484|Duración de veneno
+1485|Efecto de veneno
+1486|Modif. de presencia
+1487|Pérdida de vida evitada
+1488|Prob. evadir proy.
+1489|Modif. vel. proyectil
+1490|Nº de proyectiles
+1491|Pulsos por trampa
+1492|Daño medio JcJ
+1493|Golpe medio JcJ
+1494|Golpe JcJ recibido
+1495|Multiplicador JcJ
+1496|Multiplicador de cantidad
+1497|Coste de furia
+1498|Efecto de furia
+1499|Retraso pérdida furia
+1500|Regen. de furia
+1501|Furia por segundo
+1502|Modificadores de alcance
+1503|Retraso de recarga
+1504|Ritmo de recarga
+1505|Reembolso
+1506|Reembolso medio
+1507|Reembolso máx.
+1508|Reembolso y golpe en el tiempo
+1509|Modificadores de recuperación
+1510|Reflejo recibido
+1511|Tiempo de recarga
+1512|Modif. efecto remanente
+1513|Nº de repeticiones
+1514|Duración de reserva
+1515|Actividad de reserva
+1516|Resistencias
+1517|Coste % de custodia
+1518|Custodia rúnica / s
+1519|Coste de custodia
+1520|Recuperación de custodia
+1521|Custodia al bloquear
+1522|Prob. evitar debilitar
+1523|Duración de debilitar
+1524|Efecto de debilitar
+1525|Modif. debilitar
+1526|Prob. evitar abrasar
+1527|Duración de abrasar
+1528|Efecto de abrasar
+1529|Modif. abrasar
+1530|Ritmo de sellos
+1531|Duración secundaria
+1532|Radio secundario
+1533|Actividad secundaria
+1534|Grito sísmico
+1535|Daño de golpe propio
+1536|Prob. evitar electrocución
+1537|Duración electrocución
+1538|Efecto electrocución
+1539|Modif. electrocución
+1540|Acum. de electrocución
+1541|Prob. evitar silencio
+1542|Golpe medio de habilidad
+1543|Enfriamiento de habilidad
+1544|DPS de habilidad
+1545|Daño en el tiempo
+1546|DPS en el tiempo
+1547|Duración de habilidad
+1548|Golpe medio JcJ
+1549|DPS JcJ de habilidad
+1550|Ritmo de activación

@@ -1,0 +1,504 @@
+2101|Calculando pesos de mods...
+2102|Calculando...
+2103|Calculando... %d%%
+2104|Admite joyas de umbral de %sDestreza^7
+2105|Admite joyas de umbral de %sInteligencia^7
+2106|Admite joyas de umbral de %sFuerza^7
+2107|No se puede asignar %s: está unido a nodos de set de armas
+2108|No se puede asignar %s con el set de armas %d seleccionado
+2109|No se puede quitar %s global desde el set de armas %d
+2111|Categoría: %s
+2112|Cambiando la clase a
+2113|DPS caótico:
+2114|DPS caótico: %s%.1f
+2115|Cargas: %s%d/%d
+2116|Borra todos los datos importados de la pestaña Grupo
+2117|Pulsa %sImportar...^7 arriba para importar una build con la que comparar.
+2118|Genera nuevos pesos de nodos alternativos y reemplaza los anteriores.
+2119|Clic para centrar el nodo en el árbol
+2120|Clic para generar y copiar una URL de comercio que busca las joyas de esta lista.
+2121|Clic para cambiar el multiplicador de peso de esta estadística.
+2122|Índice de nodo de racimo: %d, tamaño: %d, índice grande: %d, mediano: %d
+2123|Peso combinado del nodo:
+2124|Peso combinado del nodo: %s
+2125|Común:
+2126|Comparar build
+2127|Informe de comparación
+2128|Comparar con:
+2129|Build comparada:
+2130|Build de comparación
+2131|Config.:
+2132|Confirmar borrado
+2133|Confirmar borrado de carpeta
+2134|Conexión: %d, órbita: %d
+2135|Ctrl + clic para abrir en el navegador
+2136|Convertir todo a la versión
+2137|Convertir a
+2138|Convertir a la versión
+2139|Daño convertido
+2140|Copia al portapapeles el susurro de compra del objeto
+2141|Copiar build
+2142|Copiar configuración
+2143|Copiar actual
+2144|Copiar carpeta
+2145|Copiar equipamiento
+2146|Copiar habilidades
+2147|Copiar árbol
+2148|Copiar y usar
+2149|Copiar de la configuración:
+2150|Copiar del conjunto de objetos:
+2151|Copiar del conjunto de habilidades:
+2152|Copiar del árbol:
+2153|Copiar árbol
+2154|Mods corruptos:
+2155|No se pudo copiar la build:
+2156|No se pudo copiar la build: %s
+2157|No se pudo eliminar '
+2158|No se pudo mover '
+2159|No se pudo abrir '%s'.
+2160|No se pudo renombrar '
+2161|No se pudo renombrar '%s' a '%s': %s
+2162|Crear configuración
+2163|Crear equipamiento propio
+2164|Crear conjunto de habilidades
+2165|Crítico: %s%.2f%%
+2166|Ordenado por:
+2167|Maldiciones/perjuicios
+2168|Potencia DPS: %g   Potencia defensiva: %g
+2169|Eliminar configuración
+2170|Eliminar carpeta
+2171|Eliminar equipamiento
+2172|Eliminar conjunto de habilidades
+2173|Eliminar grupo de huecos
+2174|Eliminar árbol
+2175|Desierto
+2176|Destino de Importar/Limpiar\nActualmente las habilidades de enlace no se exportan
+2177|Desactivar efectos de grupo
+2178|Distancia al inicio: %d
+2181|Doble clic para añadir esta joya a tu build.
+2182|Descargando...
+2183|Duración:
+2184|Duración: %s%.2f s
+2185|Escudo:
+2186|Escudo: %s%d
+2187|Cada página trae hasta 10 objetos.
+2188|DPS elem.:
+2189|DPS elem.: %s%.1f
+2191|Emociones:
+2192|Excluye los nodos que no tengas asignados en tu árbol pasivo activo.
+2193|Condiciones del enemigo
+2194|Modificadores del enemigo
+2195|Escribe un código o URL de build:
+2196|Escribe una URL de comercio válida
+2197|Nombre de la nueva configuración:
+2198|Nombre del nuevo conjunto de habilidades:
+2199|Nombre de esta configuración:
+2200|Nombre de este equipamiento:
+2201|Nombre de este conjunto de habilidades:
+2202|Nuevo nombre para
+2203|Nuevo nombre de la build:
+2204|Nuevo nombre de la carpeta:
+2205|Error al crear el enlace:
+2206|Error al obtener las ligas; se usará la liga por defecto
+2207|Multiplicador de evasión: x%.2f
+2208|Evasión: %s%d
+2209|Ejecutar
+2210|Modo ampliado
+2211|Exporta un archivo por equipamiento. El nombre se añade a cada archivo.
+2212|Ciudad ezomita
+2213|No se obtuvo la lista de ligas de PoE
+2214|No se pudieron leer los datos de la build
+2215|Modo de peso alternativo:
+2216|Los pesos alternativos solo se usan si no hay entrada en la lista de nodos deseados, para anular o desactivar pesos automáticos.
+2217|Los pesos alternativos suelen contener pesos generados según tu build actual.
+2218|Ciudad faridun
+2219|Traer páginas
+2220|Buscar mejor
+2221|En nodos con varias stats, este deslizador controla el peso de la primera.
+2222|En nodos con varias stats, este deslizador controla el peso de la segunda.
+2223|Bosque
+2224|Genera un código para compartir esta build con otros usuarios de Path of Building:
+2225|Texto generado para notas de objeto vacías
+2227|Ve a la pestaña Importar/Exportar y elige un personaje primero.
+2228|Hierba
+2229|Grupo: %d
+2230|Ocultar códigos de color
+2231|Importar build a comparar
+2232|Importar objeto
+2233|Importar desde carpeta
+2234|Importar...
+2235|En persona (conectado)
+2236|En persona (conectado en la liga)
+2237|En persona (conectado)
+2238|Incluye los mods implícitos de corrupción en la suma ponderada.\nHay un máximo de filtros, así que otros pesos podrían quedar fuera.
+2239|Compra inmediata
+2240|Inmediata y en persona
+2241|Compra inmediata
+2242|Compra inmediata y en persona
+2243|Código de build no válido
+2244|Objetos:
+2247|Multiplicador de vida: x%.2f
+2248|Vida: %s%d ^x7F7F7F(%.1fs)
+2249|Publicado:
+2250|Iniciando sesión... (%d)
+2251|Maná: %s%d ^x7F7F7F(%.1fs)
+2252|Nivel máx.:
+2253|Precio máx.:
+2255|Métrica:
+2257|Precisión de esbirros
+2258|Objetos reflejados:
+2259|Falta la ranura
+2260|Montaña
+2261|Nombre (opcional)
+2263|Nueva configuración
+2264|Nuevo equipamiento
+2265|Nuevo conjunto
+2266|Nuevo árbol
+2267|Nuevo/copiar propio
+2268|Sin cambios al %s este nodo%s.
+2269|Sin cambios.
+2270|Ningún personaje seleccionado.
+2271|No hay build de comparación.
+2272|No hay opciones que mostrar.
+2273|No hay diferencias.
+2274|Ningún nodo notable coincide con esos filtros.
+2275|Lista de nodos:
+2276|Nombre del nodo
+2277|Efecto de auras no malditas
+2278|Abrir URL
+2279|Abre la página de búsqueda que muestra el objeto
+2280|Órbita: %d, índice: %d
+2281|Otras compras:
+2282|Superponer comparación
+2283|Estadísticas del grupo
+2284|Pega un código o URL para importar como comparación:
+2285|Pega aquí la URL de comercio...
+2286|Por punto
+2287|DPS físico:
+2288|DPS físico: %s%.1f
+2289|Espera
+2290|Acortador PoEURL
+2291|Posición: %d, %d
+2292|Vista previa
+2293|Precio: %s %s
+2294|Opciones de búsqueda
+2296|Límite de peticiones. Reintento en %s segundos...
+2297|Reimportar actual
+2298|Reimportar personaje desde el servidor:
+2299|Reimportar el personaje seleccionado.
+2300|Reasignar este nodo te dará:
+2301|Región:
+2302|Rehacer todo
+2303|Actualiza árbol pasivo, joyas, objetos y habilidades.
+2304|Quita los efectos de los apoyos sin borrar los datos\nUsa \"Rehacer todo\" para volver a aplicarlos
+2305|Renombrar build
+2306|Renombrar configuración
+2307|Renombrar carpeta
+2308|Renombrar equipamiento
+2309|Renombrar conjunto
+2310|Renombrar árbol
+2311|Vuelve a leer las entradas por si se desactivaron o cambiaron desde que cargaste la build o importaste
+2312|Requiere un hueco de joya activo
+2313|Resolviendo enlace PoEURL...
+2314|Obteniendo texto...
+2315|Muestra la ruta absoluta editable.
+2316|Al usar runas:
+2317|Guarda esta build como archivo .build para el planificador del juego.
+2318|Desglose de puntuación:
+2319|Buscar:
+2320|Buscando...
+2321|Ver todo
+2322|Las semillas que no llegan al peso mínimo de un nodo deseado se excluyen.
+2323|Elige una métrica arriba para generar el informe.
+2324|Elige una métrica para calcular el informe
+2325|Objetos compartidos:
+2326|Ver info avanzada
+2327|Ver asignados
+2328|Ver códigos de color
+2329|Ver sin asignar
+2330|Ver sin asignar y racimos
+2331|Ver solo diferencias
+2332|Acortar con PoEURL
+2333|Acortando...
+2334|Gemas de habilidad:
+2335|Tipos de habilidad
+2336|Grupos de huecos:
+2337|Ordenar por:
+2338|Ordenar por vel. de ataque
+2339|Ordenar por daño base
+2340|Ordenar por res. al caos
+2341|Ordenar por res. al frío
+2342|Ordenar por reserva de compañero
+2343|Ordenar por escudo de energía
+2344|Ordenar por res. al fuego
+2345|Ordenar por vida
+2346|Ordenar por vida + escudo
+2347|Ordenar por res. al rayo
+2348|Ordenar por vel. de movimiento
+2349|Ordenar por nombre
+2350|Ordenar por nombres
+2351|Ordenar por reserva de espectro
+2352|Ordenar por resistencia total
+2353|Ordena los pesos por las stats elegidas multiplicadas por un valor
+2354|Aparece: %s
+2355|Máximo de páginas de objetos por búsqueda en PoE Trade.
+2356|Multiplicadores de peso
+2357|Ordenar por stat:
+2358|Gemas de apoyo:
+2359|Pantano
+2360|La URL también se copia al portapapeles.
+2361|La build usa una versión del árbol pasivo no reconocida.\nQuizá debas actualizar el programa antes de cargarla.
+2362|La carpeta no está vacía.
+2363|La carpeta no está vacía.\n¿Seguro que quieres eliminarla:
+2364|La carpeta no está vacía.\n¿Seguro que quieres eliminarla:\n%s\nNo se puede deshacer.
+2365|La web de comercio filtrará anuncios en otras monedas\nsi eliges algo distinto de \"Exalted Orb Equivalent\" e indicas un máximo.
+2366|El árbol se ha convertido a
+2367|Útil si transformar ciertos notables rompería tu build.
+2368|Útil si nunca vas a ir hacia los nodos excluidos y no te importa qué les pase.
+2369|No se puede deshacer.
+2370|Lista de tus nodos deseados con sus pesos principal, secundario y mínimo.
+2371|Lista de tus nodos alternativos con sus pesos principal, secundario y mínimo.
+2372|Máximo de puntos para alcanzar un nodo antes de descartarlo
+2373|Conjuntos de objetos compartidos\nentre todas tus builds.\nAñádelos arrastrándolos\ndesde la lista de la build.
+2374|Objetos compartidos entre todas\ntus builds.\nAñádelos arrastrándolos desde\notra lista.
+2375|Versión antigua del árbol; puede no ser totalmente compatible con la versión actual.
+2376|La lista se puede editar a mano o eligiendo el nodo en el desplegable de búsqueda y moviendo los deslizadores.
+2377|Este nodo lo otorga un objeto. Quitarlo no cambia nada
+2378|Este nodo lo otorga un objeto. Quitarlo te dará:
+2379|Hace que Importar añada a las listas del grupo en vez de reemplazarlas (las maldiciones sí se reemplazan)
+2380|Muestra datos avanzados de cada aura o maldición y permite editarlos sin reexportar\nNo edites nada si no sabes lo que haces; usa copiar/pegar o importar
+2381|Este deslizador controla el peso de esta estadística:
+2382|No se puede eliminar este grupo porque lo crea un objeto equipado.
+2383|Espada de estocada a una mano
+2384|Consejo: quita nodos de set de armas en la ruta para poder asignar
+2385|Consejo: mantén Ctrl para ocultar esta ayuda.
+2386|Consejo: mantén Mayús o Ctrl para ocultar esta ayuda.
+2387|Consejo: pulsa Ctrl+C para copiar el texto del nodo.
+2388|Consejo: clic derecho en el hueco para elegir su joya en la pestaña Objetos.
+2389|Consejo: cambia al árbol principal (Alt+rueda) para asignar %s
+2390|Consejo: cambia al árbol principal (Alt+rueda) para quitar %s
+2391|Consejo: para llegar por otra ruta, mantén Mayús, traza la ruta y haz clic en el nodo
+2392|Precio total:
+2393|Total de %s:
+2394|Conjunto de árbol:
+2395|Quitar este nodo y los que dependen de él te dará:
+2396|Quitar este nodo te dará:
+2397|Usar base concreta:
+2398|Usar base concreta: %s
+2399|Usa patrones de Lua para búsquedas complejas.\nEmpieza con \"oil:\" para buscar por receta de unción.\nPara varios términos: (increased.fire.damage|increased.area.of.effect|etc)
+2400|Ciudad vaal
+2401|Muy grande
+2403|Aviso: reiniciar el árbol pasivo no se puede deshacer.
+2404|Aviso: algunas o todas las pasivas pueden quitarse por cambios en el árbol.
+2405|Aviso:^7 importar en la build actual borrará TODOS sus datos.
+2406|Agua
+2407|Calcula y muestra la fuerza ofensiva y defensiva estimada\nde cada pasiva sin asignar.\nLa ofensiva se ve como %s y la defensiva como %s.
+2408|Susurrar
+2409|Bruja
+2410|Zona no encontrada: %s
+2411|Escribe un solo archivo con los tres conjuntos elegidos arriba.
+2413|Debes iniciar sesión para usar la búsqueda
+2415|^7Multiplicador de armadura: x%.2f
+2416|^7Vel. de ataque base: %.2f
+2417|^7Daño base: x%.2f
+2418|^7Vel. de movimiento base: %.2f
+2419|^7Categoría: %s
+2420|^7Reserva de compañero: %s%s%%
+2421|^7Escudo de energía: %d%% de la vida base
+2422|^7Multiplicador de evasión: x%.2f
+2423|^7Multiplicador de vida: x%.2f
+2424|^7Resistencias: %s%d ^7/ %s%d ^7/ %s%d ^7/ %s%d
+2425|^7Aparece: %s
+2426|^7Reserva de espectro: %s%d
+2427|aurasExtra:
+2428|carpeta:
+2429|otrosEfectos:
+2430|nodos iniciales a tu árbol.
+2431|quitando
+2432|reiniciará tu árbol pasivo.\nPuedes evitarlo conectando uno de los
+2433| Lugares: %s
+2434|Modo de cálculo %s de %s seleccionado, pero no tienes %s equipado
+2436|Aplica aumentos y unciones de tu equipo actual al comparar, si se pueden añadir al nuevo.
+2437|Basado en Path of Building Community Fork (PoE2) y PoB de Openarl
+2438|Las bestias de tu biblioteca deben asignarse a una activa
+2439|Prob. de sangrado
+2440|Mago de sangre
+2441|No se puede leer el archivo.\n\nComprueba que %s esté abierto, reinicia %s y vuelve a intentarlo.%s\nestado: %s\n\n%s
+2442|Cambia los colores de la potencia de nodos en el árbol pasivo.
+2443|Protocolo usado para descargar actualizaciones e importar builds.
+2444|Cambiar la clase a %s reiniciará tu árbol.\nPuedes evitarlo conectando un nodo inicial de %s a tu árbol.
+2445|Cronomante
+2446|Gema de compañero para activar sus beneficios y maldiciones
+2447|No se pudo copiar '
+2448|No se pudo crear '
+2449|No se pudo guardar el archivo de build:
+2450|Tirador letal
+2451|Dirección por defecto:\nRueda arriba = mover a la derecha\nRueda abajo = mover a la izquierda
+2452|Modo desarrollador
+2453|Sin autoguardado (dev):
+2454|Impide cambiar valores de desplegables y campos numéricos con la rueda.
+2455|Discípulo de Varashta
+2456|Muestra los afijos apilados en vez de en desplegables
+2457|Muestra los afijos apilados en vez de en desplegables.
+2458|No autoguardar en la rama de desarrollo
+2459|Druida
+2460|Golpe máx. efectivo recibido
+2461|Absorción de escudo
+2462|Regen. de escudo
+2463|Prob. de congelar
+2464|Ayuda:
+2465|Cazadora
+2468|Si actualizas dentro de una build, vuelve a cargarla tras guardar.
+2469|Prob. de ignición
+2470|Empalar + DPS de golpe
+2471|Infernalista
+2472|Inserta el texto generado en el cursor
+2473|Invocadora
+2474|Absorción de vida
+2475|Regen. de vida
+2476|Absorción de maná
+2477|Regen. de maná
+2478|Prob. de evitar c. a c.
+2479|Mercenario
+2480|Explorador de mods
+2481|Monje
+2482|Vel. de movimiento
+2483|Nota de esta entrada en el archivo .build exportado.\nDéjala vacía para quitarla.\n^8Los botones envuelven el texto elegido en el formato de BuildPlanner.
+2484|Aviso: ^7estás actualizando pob2-i18n (fork chino). Para el inglés oficial usa PathOfBuildingCommunity/PathOfBuilding-PoE2.
+2485|Inglés oficial (GitHub)
+2486|Versión oficial en inglés: ^x4040FFhttps://github.com/PathOfBuildingCommunity/PathOfBuilding-PoE2
+2487|Probar versiones beta semanales:
+2488|Oráculo
+2489|Anula el escalado DPI de Windows dentro de Path of Building.\nElige entre 100% y 250% o vuelve al del sistema.
+2490|Cambia el color hex de nodos resaltados en la búsqueda del árbol. \nFormato 0x000000. Por defecto: %s\nSi actualizas dentro de una build, vuelve a cargarla tras guardar.
+2491|Cambia el color hex de valores negativos en los desgloses. \nFormato 0x000000. Por defecto: %s.\nSi actualizas dentro de una build, vuelve a cargarla tras guardar.
+2492|Cambia el color hex de valores positivos en los desgloses. \nFormato 0x000000. Por defecto: %s.\nSi actualizas dentro de una build, vuelve a cargarla tras guardar.
+2493|Cambia la carpeta donde se guardan las builds.\nLa carpeta por defecto es: '%s'
+2494|Exploradora
+2495|Prob. de evitar proyectiles
+2496|Gema Alzar espectro para activar sus beneficios y maldiciones
+2498|Rareza de objetos encontrados
+2499|Nivel requerido: %d\nProgreso estimado:\nActo: %s\nPuntos extra: %d%s
+2500|Nivel por defecto de tus builds. Si es mayor que 1, las nuevas usan nivel manual.
+2501|Calidad por defecto, que los ajustes de la build pueden sobrescribir en el panel de habilidades.
+2502|Calidad por defecto de los objetos nuevos o pegados.
+2503|Chamán
+2504|Prob. de electrocutar
+2505|Muestra ^8(Aún no compatible con PoB) ^7junto a mods no admitidos\nRequiere reiniciar PoB
+2506|Círculos de búsqueda en los bordes
+2507|Ayuda en mods no admitidos :
+2508|Compara solo en la ranura donde vas a colocar el objeto, no en todas.
+2509|Herrero de Kitava
+2510|Hechicera
+2511|Ordenar por clase
+2512|Ordenar por última edición
+2513|Ordenar por nivel
+2514|Apariciones:
+2515|Los espectros de tu biblioteca deben asignarse a una activa
+2516|Prob. de evitar hechizos
+2517|Caminante espiritual
+2518|Ayudas con estilo y texto de ambiente:
+2519|Daño caótico recibido
+2520|Daño de frío recibido
+2521|Daño de fuego recibido
+2522|Daño de rayo recibido
+2523|Daño físico recibido
+2524|Esta build tiene cambios sin guardar.\n¿Quieres guardarlos?
+2525|Consejo: arrastra objetos desde Objetos a este desplegable para equipar al esbirro.
+2526|Titán
+2527|Atributos totales
+2528|Actualización disponible\nSe ha descargado una actualización\nlista para aplicar.
+2529|No se puede cargar la carpeta de ajustes: %s\nRuta actual: %s\nSi la gestiona OneDrive, ve a esa carpeta e intenta\nabrir Settings.xml en un editor antes de reabrir Path of Building\nSi no, indica otra ubicación para Settings.xml:
+2530|Belicista
+2531|Cazador de brujas
+2532|Tienes demasiadas gemas de apoyo de linaje %s. Máximo %s.%s
+2533|Tienes demasiados grupos de gemas. Máximo %s. Tienes %s grupos que no vienen de objetos.
+2534|Quizá tengas demasiada vel. de lanzamiento o poca reducción de enfriamiento para usar bien la sustitución de %s
+2535|Fork pob2-i18n
+2536|Fork pob2-i18n v%s
+2537|GitHub de pob2-i18n: ^x4040FFhttps://github.com/woolkingx/PathOfBuilding-PoE2-i18n
+2538|tu proveedor de nube
+2539|\"%s\" no es compatible.  Elige una estadística del desplegable.
+2540|Nº de acumulaciones de Piel de corteza:
+2541|%s  ^9(Actual)
+2542|%s (%s, %d puntos)
+2543|Liche abisal
+2544|Acólito de Chayula
+2545|Todas las gemas usan su nivel no corrupto más alto que tu personaje puede usar.\nOculta las gemas que piden más nivel del que tienes.
+2546|Todos los objetos:
+2547|¿Estás Fortificado?
+2548|¿Seguro que quieres eliminar '%s'?\nNo se borrará ningún objeto del conjunto.
+2549|Piel de corteza:
+2550|Basado en Path of Building de Openarl
+2551|Configura el radio de la caja de impacto del enemigo para los efectos de impacto múltiple en área.\n\nPequeño: radio 2.\n\tLa mayoría de monstruos y personajes.\nMediano: radio 3.\n\tLa mayoría de jefes humanoides (The Maven; The Shaper; Izaro)\nGrande: radio 5.\n\tAlgunos jefes mayores (King Kaom; Vaal Oversoul)\nEnorme: radio 11.\n\tLos jefes más grandes (Nucleus of the Maven; Tsoagoth, The Brine King)
+2552|Cómo se usan las unciones en la búsqueda.\n\nCopiar actual: se sustituyen por la actual cuando se puede.\nSuele ser lo mejor para tu build.\n\nConservar: no se cambian.\nIdeal si no puedes añadir una. No se generan pesos de unciones.\n\nQuitar: se ignoran y se eliminan de los objetos.
+2553|Cómo se usan los aumentos en la búsqueda.\n\nCopiar actual: se omiten de los pesos y se sustituyen por los actuales cuando se puede.\nSuele ser lo mejor para tu build.\n\nConservar: entran en los pesos y no se cambian.\nIdeal si valoras mucho un aumento que no puedes añadir.\n\nQuitar: se ignoran y se eliminan de los objetos.
+2554|Las tasas de cambio tienen menos de una hora (%s segundos)
+2555|No se pudo guardar el archivo de build:\n%s\nComprueba que la carpeta exista y permita escribir.
+2556|Crea una búsqueda ponderada de los objetos con mayor valor para esta ranura.\nAunque estés autenticado, puedes volver a pulsar para ver el enlace.\nSi tienes requisitos que la herramienta no cubre,\nañádelos, copia aquí el enlace y pulsa \"Ver precio\" para evaluarlos.
+2557|Monedas sin actualizar: respuesta de PoE Ninja mal formada
+2558|Las tasas de cambio vienen de PoE Ninja
+2559|Las tasas son recientes
+2560|Las tasas son muy recientes
+2561|Borrar sin usar
+2562|Doble clic para cambiar el multiplicador de peso de esta estadística.
+2563|Haz doble clic en un objeto de una lista,\no copia uno del juego\n(pasa el ratón y Ctrl+C) para verlo o editarlo\ny añadirlo a tu build. También puedes\nclonarlo dentro de Path of Building\ncon Ctrl+C y Ctrl+V.\n\nCtrl + clic equipa un objeto, o\narrástralo a la ranura. Así se añade a\ntu build si viene de la lista de únicos.\nSi hay 2 ranuras posibles,\ncon Mayús va a la segunda.
+2564|Reserva de \\\"salud\\\" efectiva
+2565|Activar %s:
+2566|Encantamiento nº%d:
+2567|Error al obtener las ligas: %s
+2568|Error: %s
+2569|No hubo respuesta de PoE Ninja
+2570|Legionaria gemóloga
+2571|Obtener tasas de cambio
+2572|Info:^7 intentas cargar una build de una versión de Path of Exile que\nno admitimos. Debes convertirla a la versión actual para cargarla.\nPara usar una build más nueva, quizá debas actualizar.\nPara una más antigua, es mejor abrirla\nen una versión anterior de Path of Building Community.\n
+2573|PoE Ninja no envió monedas
+2574|No hay objeto en esta ranura.
+2575|Las gemas normales usan su nivel corrupto más alto.\nLas despertadas usan su nivel no corrupto más alto.
+2576|Nota: este grupo está desactivado por estar en el set de armas inactivo.
+2577|Path of Building Community Fork v
+2578|Actualiza las tasas para ordenar por precio. Se ordena por valor.
+2579|Fork de la comunidad de PoB
+2580|Límite de PoE Ninja superado: %s
+2581|Calidad: %s+%d%%%s
+2582|Vuelve a leer las entradas por si se desactivaron o cambiaron desde que cargaste la build o importaste
+2583|Ritualista
+2584|Buscar %s
+2585|Elige el objeto donde está engarzada esta habilidad.
+2586|Ver todas las bestias
+2587|Ver todas las bestias:
+2588|Ver todos los espectros
+2589|Ver todos los espectros:
+2590|Engarzada en:
+2591|Ordenado por %s
+2592|Ordenando... (%d%%)
+2593|El comercio funciona de dos formas según la autorización.\nPulsa este botón para autorizar PoB iniciando sesión.\n\n^2Modo con sesión^7\n- Requiere autorización en pathofexile.com.\n- Buscas, comparas e importas sin salir de Path of Building.\n- Puedes elegir un objeto y buscarlo directamente.\n- Puedes buscar en tus ligas privadas.\n\n^xFF9922Modo sin sesión^7\n- No requiere autorización.\n- No puedes buscar ni comparar en Path of Building.\n- Puedes generar URL ponderadas, pero debes visitar la web e importar a mano.\n- Solo para ligas públicas. (Las búsquedas se pueden cambiar\nen la web para otras ligas y regiones)
+2594|Vida total de tus espectros que puede perderse antes que la tuya (usado por jinxed juju)
+2595|El árbol se convirtió a %s.\nAlgunas o todas las pasivas pueden haberse quitado.\n\nPuedes volver al árbol anterior con el selector de abajo a la izquierda.
+2596|Esta build tiene cambios sin guardar.\n¿Guardarlos antes de salir?
+2597|Esta build tiene cambios sin guardar.\n¿Guardarlos antes de actualizar?
+2598|Esta build tiene cambios sin guardar.\n¿Guardarlos ahora?
+2599|Grupo especial creado para la habilidad '%s^7',\nque proporciona %s.\nNo puedes eliminarlo, pero desaparecerá si quitas el nodo.
+2600|Grupo especial creado para la habilidad '%s^7',\nque proporciona %s.\nNo puedes eliminarlo, pero desaparecerá si desequipas el objeto.
+2601|Grupo especial creado para la explosión de enemigos,\nque proviene de estos orígenes:
+2602|Permite que la habilidad aproveche los modificadores del objeto sobre gemas engarzadas.
+2603|Para importar una build debe exportarse con \"Exportar apoyo\" activado\nTienen prioridad las auras de mayor efecto y tus maldiciones sobre las del apoyo\n\nTodos estos efectos están en la pestaña Cálculos
+2604|Vida total de espectros:
+2605|Actualizar tasas de cambio
+2606|Solo se puede actualizar una vez por hora; no hace falta más de una al día
+2607|Consejos:\n- Copia y pega grupos con Ctrl+C y Ctrl+V.\n- Ctrl + clic para activar o desactivar grupos.\n- Ctrl + clic derecho para incluir o excluir del DPS total.\n- Clic derecho para marcar como grupo principal.\n
+2608|Error al obtener las ligas (alternativa): %s
+2609|Aviso: ^7¡modo desarrollador activo!\nEl programa se ejecuta en modo desarrollador,\nque no es para uso normal.\nSi no lo esperabas, quizá lo instalaste\ndesde el .zip de código en vez de\nun instalador. En ese caso,\nreinstala con un instalador de la\nsección \"Releases\" de GitHub.
+2610|Aviso: algunas o todas las pasivas pueden quitarse por cambios en el árbol.\n\nConvertir reemplazará los árboles que no sean de la versión %s.\nNo se puede deshacer.
+2611|Aviso: algunas o todas las pasivas pueden quitarse por cambios en el árbol.\n\nConvertir reemplazará los árboles que no sean de la versión %s.\nNo se puede deshacer.\n
+2612|Aviso: algunas o todas las pasivas pueden quitarse por cambios en el árbol.\n\nConvertir reemplazará tu árbol actual.\nCopiar y convertir guardará una copia.\n
+2613|Aviso:^7 convertir una build a otra versión del juego puede tener efectos secundarios.\nSi el árbol cambió, algunas pasivas pueden quitarse.\nHaz una copia de la build antes de continuar.\n
+2614|Arma 1 (cambio)
+2615|Arma 2 (cambio)
+2616|Las búsquedas por suma ponderada ordenan de mayor a menor suma\nDespués puedes ordenar por:\nMayor valor: según el cambio al equipar el objeto\nMayor valor / precio: valor estimado por moneda\nMenor precio: del más barato al más caro\nMayor peso: el orden que da la web de comercio
+2617|Susurro para %s
+2618|Cambia atributos más rápido manteniendo teclas al asignar:\n%s\"1\" o \"I\" Inteligencia, %s\"2\" o \"S\" Fuerza, %s\"3\" o \"D\" Destreza\n\n%sClic derecho ^8en un nodo asignado para alternar el atributo, o pone en un\nnodo sin asignar el último usado\n\n
+2619|Usa Ctrl +/- (o Ctrl+rueda) para acercar y alejar y Ctrl+0 para restablecer.\nEste campo admite colores: (^) seguido de un código hex o un número (0-9).\nCódigos comunes de PoB:\t
+2620|No puedes añadir apoyos a este grupo, pero los de\notros grupos engarzados en %s\nse aplican solos a la habilidad.
+2621|No puedes pagar costes de vida con escudo de energía y Vida eterna asignada
+2622|^7Habilidad: %s%s

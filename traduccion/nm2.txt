@@ -1,0 +1,650 @@
+701|Esencia de virtud
+702|Esencia de la montaña
+703|Esencia de la tormenta
+704|Vida eterna
+705|Eterna juventud
+706|Flujo de éter
+707|Evasión
+708|Maestría de evasión
+709|Índice de evasión
+710|Evasión tras golpear
+711|Evasión y movimiento del compañero
+712|Evasión y escudo de energía
+713|Evasión y retraso de escudo
+714|Maestría de evasión y escudo de energía
+715|Evasión y velocidad de movimiento
+716|Evasión y movimiento al esprintar
+717|Evasión y menos penalización de movimiento
+718|Evasión al parar
+719|Evasión tras consumir carga de frenesí
+720|Evasión en movimiento
+721|Evasión al esprintar
+722|Evasión al estar rodeado
+723|Horizonte de sucesos
+724|Florecer eterno
+725|Gloria eterna
+726|Infusiones eternas
+727|Practicante evocador
+728|Agotar todo el poder
+729|Ejército prescindible
+730|Explotar
+731|Explotar los elementos
+732|Brebaje explosivo
+733|Potenciación explosiva
+734|Impacto explosivo
+735|Heridas expuestas
+736|Expuesto al cosmos
+737|Expuesto al infierno
+738|Expuesto a la tormenta
+739|Efecto de exposición
+740|Exposición y ralentización
+741|Exhalación extintora
+742|La fe es una elección
+743|Picado del halcón
+744|Técnica del halcón
+745|Avivar las llamas
+746|Tiro lejano
+747|Vista larga
+748|Toxinas de acción rápida
+749|Metabolismo rápido
+750|Estados más rápidos
+751|Igniciones rápidas e inflamabilidad
+752|Hallar el destino
+753|Final predestinado
+754|Visión fatídica
+755|Probabilidades favorables
+756|Parálisis de miedo
+757|Emplumado
+758|No sentir dolor
+759|Sentir la tierra
+760|Fervor
+761|Andanada final
+762|Finalidad
+763|Delicadeza
+764|Remátalos
+765|Golpes de remate
+766|Daño de fuego
+767|Daño de fuego y área
+768|Daño de fuego y armadura
+769|Daño de fuego y de ataque
+770|Daño de fuego al consumir carga de aguante
+771|Maestría del fuego
+772|Penetración de fuego
+773|Penetración de fuego y aturdimiento
+774|Resistencia al fuego
+775|Maestría de resistencia al fuego
+776|Daño de fuego y frío
+777|Iniciador de fuegos
+778|Primer acercamiento
+779|Primer principio del Hueco
+780|Primer aguijonazo
+781|Primeras enseñanzas del Guardián
+782|Crítico con mayal
+783|Daño con mayal
+784|Maestría de mayales
+785|Guardián de la llama
+786|Caminante de las llamas
+787|Magnitud de inflamabilidad
+788|Inflamabilidad y daño de fuego
+789|Inflamabilidad e ignición
+790|Bengala
+791|Tormenta relámpago
+792|Parada vistosa
+793|Cargas de frasco ganadas
+794|Cargas de frasco usadas
+795|Duración de frascos
+796|Maestría de frascos
+797|Recuperación de frascos
+798|Cargas de frasco y amuleto ganadas
+799|La carne resiste
+800|Moldear carne
+801|Dar la vuelta
+802|Fluir como el agua
+803|Estado de flujo
+804|Flujo de la vida
+805|Flujo del tiempo
+806|Metal fluido
+807|Ráfaga
+808|Escudo de energía del foco
+809|Canalización concentrada
+810|Estocada certera
+811|Huellas en la arena
+812|A la yugular
+813|Camino prohibido
+814|Fuerza de voluntad
+815|Desenlace forzado
+816|Fuerzas de la naturaleza
+817|Onda de fuerza
+818|Forjado en llamas
+819|Proyectiles bifurcados
+820|Venidero
+821|Égida fortificada
+822|Posición fortificada
+823|Maestría de fortificación
+824|Sangre fortificante
+825|Luchador frenético
+826|Alcance frenético
+827|Tajos frenéticos
+828|Exhausto
+829|Libertad de movimiento
+830|Acumulación de congelación
+831|Congelación y daño de frío
+832|Congelación y duración de habilidades
+833|Umbral de congelación
+834|Resistencia a congelación y enfriamiento
+835|Frenético
+836|Duración de cargas de frenesí
+837|Amigo de muchos
+838|Escudo aterrador
+839|Caminante de la escarcha
+840|Garra helada
+841|Límite helado
+842|Recuperación total
+843|Salva completa
+844|Brebaje fulminante
+845|Fulminación
+846|Manantial furioso
+847|Cargas de aguante al máximo al ganarlas
+848|Cargas de frenesí al máximo al ganarlas
+849|Cargas de poder al máximo al ganarlas
+850|Vientos que se reúnen
+851|Entusiasta de las gemas
+852|Tachonado de gemas
+853|Legionario gemado
+854|General eléctrico
+855|Ataduras del general
+856|Sangre de gigante
+857|Matagigantes
+858|Don de las llanuras
+859|Séquito gigantesco
+860|Entrega tu esencia
+861|Glaciación
+862|Golpes de refilón
+863|Desvío de refilón
+864|Carne vidriada
+865|Anticipación gloriosa
+866|Generación de gloria
+867|Gloria y daño de ataque
+868|Púa sangrienta
+869|Cornada
+870|Gracia de los ancestros
+871|Garra del vacío
+872|Heridas que atenazan
+873|Sepulturero
+874|La mejor defensa
+875|Área de granadas
+876|Enfriamiento de granadas
+877|Daño de granadas
+878|Duración de mecha de granada
+879|Granadero
+880|Inmolación sonriente
+881|Garra del mal
+882|Agallas
+883|Arraigado en la tierra
+884|Peligro creciente
+885|Enjambre creciente
+886|Mano guiada
+887|Tripas
+888|Rugido gutural
+889|Cortes hemorrágicos
+890|Granizo
+891|Corazón sano
+892|Viajero robusto
+893|Santificado
+894|Difícil de matar
+895|Madera endurecida
+896|Generador armónico
+897|Armonía interior
+898|Domar los elementos
+899|Invierno crudo
+900|Barrera apresurada
+901|Área de peligros
+902|Daño de peligros
+903|Duración de peligros
+904|Inmovilización de peligros
+905|Rearme de peligros
+906|Tiro a la cabeza
+907|Tejido cardíaco
+908|Desgarrador
+909|Paracorazones
+910|Infartante
+911|Presencia infartante
+912|Calor de la forja
+913|Ignífugo
+914|Aislamiento térmico
+915|Munición pesada
+916|Armadura pesada
+917|Hoja pesada
+918|Amortiguador pesado
+919|Contacto pesado
+920|Gran bebedor
+921|Escarcha intensa
+922|Nevadas intensas
+923|Armamento pesado
+924|Tipo fornido
+925|Su último mordisco
+926|Daño de heraldos
+927|Maestría de heraldos
+928|Reserva de heraldos
+929|Púa oculta
+930|Formas ocultas
+931|Piel del oso
+932|Alerta máxima
+933|Capacidades entorpecidas
+934|Obstáculos entorpecedores
+935|Técnica del foco hueco
+936|Técnica de la forma hueca
+937|Técnica de la palma hueca
+938|Técnica de la resonancia hueca
+939|Protector sagrado
+940|Instintos afinados
+941|Sin honor
+942|Bestia aullante
+943|Forma descomunal
+944|Golpe descomunal
+945|Atrincherarse
+946|Cazador
+947|Talismán del cazador
+948|Compañero de caza
+949|Soy la ventisca...
+950|Soy el trueno...
+951|Tormenta de hielo
+952|Muros de hielo
+953|Rompehielos
+954|Infierno de Ichlotl
+955|Idolatría
+956|Duración de ignición
+957|Efecto de ignición sobre ti
+958|Magnitud de ignición
+959|Magnitud de ignición y veneno
+960|Magnitud de ignición sobre ti
+961|Ignorar el dolor
+962|Corona iluminada
+963|Poder embebido
+964|Inmaterial
+965|Acumulación de inmovilización
+966|Inmolación
+967|Infamia inmortal
+968|Sed inmortal
+969|Área de impacto
+970|Fuerza de impacto
+971|Menoscabo
+972|Probabilidad de empalar
+973|Perdición inminente
+974|Coraza impenetrable
+975|Gemas implantadas
+976|Impactos implosivos
+977|En tu cara
+978|A por la presa
+979|En el fragor
+980|Incendiario
+981|Cacofonía incesante
+982|Incisión
+983|Probabilidad de incisión
+984|Duración aumentada
+985|Duración y umbral de aturdimiento
+986|Frío ineludible
+987|Inevitabilidad
+988|Ruptura inevitable
+989|Límite infernal
+990|Infernalista
+991|Carne infundida
+992|Límites infundidos
+993|Daño de hechizos infundidos
+994|Poder infusor
+995|Probabilidad de infusión
+996|Consumo de infusiones
+997|Duración de infusiones
+998|Maestría de infusiones
+999|Duración de infusiones y cargas de poder
+1000|Infusión de poder
+1001|Ingenio
+1002|Fuerza heredada
+1003|Iniciativa
+1004|Runa innata
+1005|Fe interior
+1006|Tumulto interior
+1007|Perspicacia
+1008|Aliado inspirador
+1009|Líder inspirador
+1010|Inestabilidad
+1011|Instrumentos de poder
+1012|Suelas aislantes
+1013|Piel aislante
+1014|Eficiencia integrada
+1015|Inteligencia
+1016|Dosis intensa
+1017|Llamas intensas
+1018|Hemorragia interna
+1019|Capa interna
+1020|Sigilos intrincados
+1021|Invertir energías
+1022|Arconte vigorizante
+1023|Grandeza vigorizante
+1024|Odio vigorizante
+1025|Ecos invocados
+1026|Eficiencia invocada
+1027|Límite invocado
+1028|Daño crítico de invocación
+1029|Críticos de invocación
+1030|Maestría de invocación
+1031|Daño de hechizos de invocación
+1032|Invocador
+1033|Reflejos de hierro
+1034|Zapatillas de hierro
+1035|Irreparable
+1036|Aprendiz de todo
+1037|Herencia de jade
+1038|Efecto de suelo dentado
+1039|Jabalina
+1040|Hueco de joya
+1041|Juez, jurado y verdugo
+1042|Bendición de Kaom
+1043|Engaño de Kelari
+1044|Juicio de Kelari
+1045|Maledicencia de Kelari
+1046|Mantener a raya
+1047|Instinto asesino
+1048|Grabado kitavano
+1049|Impronta kitavana
+1050|Corredor de cometas
+1051|Caballero de Chitus
+1052|Caballero de Izaro
+1053|Caballero de Tarcus
+1054|Retroceso
+1055|Retroceso y aturdimiento
+1056|Conocido por todos
+1057|Última defensa
+1058|Dones duraderos
+1059|Conjuros duraderos
+1060|Toxinas duraderas
+1061|Trauma duradero
+1062|Pérdida de furia tardía
+1063|Pérdida de furia tardía
+1064|Brebaje de Lavianga
+1065|Poner sitio
+1066|Predicar con el ejemplo
+1067|Guíame por la gracia...
+1068|Emboscada saltarina
+1069|Ataduras de cuero
+1070|Guanteletes encuerados
+1071|Absorción
+1072|Maestría de absorción
+1073|Toxinas absorbentes
+1074|Mano izquierda de la oscuridad
+1075|Ventrículo izquierdo
+1076|Liche
+1077|Lamerse las heridas
+1078|Vida
+1079|Costes de vida
+1080|Costes de vida y daño de caos
+1081|Costes de vida y regeneración
+1082|Generación de cargas de frasco de vida
+1083|Cargas de frasco de vida
+1084|Recuperación de frasco de vida
+1085|Frascos de vida
+1086|Absorción de vida
+1087|Velocidad de absorción de vida
+1088|Absorción de vida y daño del compañero
+1089|Absorción de vida y daño físico
+1090|Absorción de vida más lenta
+1091|Absorción, armadura y evasión al absorber
+1092|Maestría de vida
+1093|Reembolso de vida
+1094|Velocidad de reembolso de vida
+1095|Ritmo de recuperación de vida
+1096|Regeneración de vida
+1097|Ritmo de regeneración de vida
+1098|Regeneración de vida y presencia
+1099|Regeneración de vida y daño
+1100|Regeneración de vida con poca vida
+1101|Regeneración de vida estando quieto
+1102|Costes de hechizos en vida
+1103|Daño de hechizos de vida
+1104|Hechizos de vida: daño y coste
+1105|Recuperación de frascos de vida y maná
+1106|Regeneración de vida y maná
+1107|Vida y maná al matar
+1108|Vida de la muerte
+1109|Vida al matar
+1110|Amigo de por vida
+1111|Ligero de pies
+1112|Daño de rayo
+1113|Daño de rayo y electrocución
+1114|Daño y resistencia al rayo
+1115|Maestría del rayo
+1116|Penetración de rayo
+1117|Rápido como el rayo
+1118|Resistencia al rayo
+1119|Pararrayos
+1120|Encadenamiento de rayo
+1121|Velocidad de habilidades de rayo
+1122|Tormenta eléctrica
+1123|Daño de rayo y frío
+1124|Persecución sin límites
+1125|Horror persistente
+1126|Susurros persistentes
+1127|Muerte en vida
+1128|Arma viviente
+1129|Confinamiento
+1130|Blanco fijado
+1131|Guerrero solitario
+1132|Relación a distancia
+1133|Carne suelta
+1134|Señor de los horrores
+1135|Señor de la borrasca
+1136|Señor de lo salvaje
+1137|Baja tolerancia
+1138|Sabueso infernal leal
+1139|Sueño lúcido
+1140|Lucidez
+1141|Pata de conejo
+1142|Don lunar
+1143|Ansia de poder
+1144|Ansia de sacrificio
+1145|MERODEADOR
+1146|Réplicas con maza
+1147|Daño con maza
+1148|Daño y aturdimiento con maza
+1149|Maestría de mazas
+1150|Aturdimiento con maza
+1151|Hecho para durar
+1152|Locura en los huesos
+1153|Obra maestra
+1154|Golpe mutilador
+1155|Maná
+1156|Bendición de maná
+1157|Eficiencia de coste de maná
+1158|Cargas de frasco de maná
+1159|Cargas de frasco de maná usadas
+1160|Recuperación de frasco de maná
+1161|Frascos de maná
+1162|Absorción de maná
+1163|Absorción de maná y resistencia al frío
+1164|Maestría de maná
+1165|Reembolso de maná
+1166|Regeneración de maná
+1167|Regeneración de maná y velocidad de ataque
+1168|Regeneración de maná y crítico
+1169|Regeneración de maná y velocidad de habilidad
+1170|Regeneración sin poco maná
+1171|Maná al matar
+1172|Método múltiple
+1173|Corredor de maratón
+1174|Duración de marca
+1175|Efecto de marca
+1176|Efecto de marca y ceguera
+1177|Efecto de marca y de ceguera
+1178|Maestría de marcas
+1179|Velocidad de uso de marca
+1180|Agilidad marcada
+1181|Marcado para morir
+1182|Marcado para enfermar
+1183|Adepto marcial
+1184|Artista marcial
+1185|Arte marcial
+1186|Maestro marcial
+1187|Histeria colectiva
+1188|Rejuvenecimiento en masa
+1189|Emplumado magistral
+1190|Maestro de maleficios
+1191|Oscuridad dominada
+1192|Solidificación material
+1193|Aturdimientos brutales
+1194|Bloqueo máximo
+1195|Furia máxima
+1196|Furia máxima al transformarte
+1197|Reciclaje de carne
+1198|Foco meditativo
+1199|Fusión
+1200|Velocidad de ataque c. a c.
+1201|Crítico cuerpo a cuerpo
+1202|Daño cuerpo a cuerpo
+1203|Daño cuerpo a cuerpo
+1204|Daño c. a c. contra inmovilizados
+1205|Daño c. a c. tras golpe de proyectil
+1206|Aturdimiento cuerpo a cuerpo
+1207|Cuerpo a cuerpo y aturdimiento
+1208|Llamas fundentes
+1209|Desvío reparador
+1210|Presteza mental
+1211|Perseverancia mental
+1212|Fortaleza mental
+1213|Mentoría
+1214|Tronco poderoso
+1215|Borramentes
+1216|La mente sobre la materia
+1217|Filacterias mentales
+1218|Conciencia plena
+1219|Área de esbirros
+1220|Velocidad de ataque y lanzamiento de esbirros
+1221|Resistencia al frío de esbirros
+1222|Crítico de esbirros
+1223|Daño crítico de esbirros
+1224|Daño de esbirros
+1225|Daño de esbirros y enfriamiento de órdenes
+1226|Daño y velocidad de órdenes de esbirros
+1227|Daño y duración de esbirros
+1228|Daño y vida de esbirros
+1229|Maestría de defensa de esbirros
+1230|Duración de esbirros
+1231|Resistencia al fuego de esbirros
+1232|Vida de esbirros
+1233|Vida y resistencia al caos de esbirros
+1234|Vida y reanimación de esbirros
+1235|Vida y reducción física de esbirros
+1236|Resistencia al rayo de esbirros
+1237|Maestría de esbirros
+1238|Maestría de ofensiva de esbirros
+1239|Reducción de daño físico de esbirros
+1240|Resistencias de esbirros
+1241|Velocidad de reanimación de esbirros
+1242|Aturdimiento de esbirros
+1243|Tirador espejismo
+1244|Ser fundido
+1245|Caparazón fundido
+1246|Garra fundida
+1247|Símbolo fundido
+1248|La hora de la verdad
+1249|Impulso
+1250|Morgana, la vidente de la tormenta
+1251|Lucero del alba
+1252|Implantes motores
+1253|Hendedor de montañas
+1254|Maestría de movimiento
+1255|Movimiento con escudo alzado
+1256|Velocidad de movimiento
+1257|Velocidad de movimiento
+1258|Movimiento y ralentización sobre ti
+1259|Disparo múltiple
+1260|Borrascas que se multiplican
+1261|Multitarea
+1262|Agilidad de Vientomudo
+1263|Linaje misterioso
+1264|Sintonía mística
+1265|Avalancha mística
+1266|Cosecha mística
+1267|Postura mística
+1268|Furia mística
+1269|Inmunidad natural
+1270|Mordisco de la naturaleza
+1271|Fractura de Navira
+1272|Oasis de Navira
+1273|Pozo de Navira
+1274|Miopía
+1275|A mano
+1276|Conducto nigromántico
+1277|Talismán nigromántico
+1278|Custodia nigromántica
+1279|Toque necrótico
+1280|Carne necrosada
+1281|Implantes neurológicos
+1282|Mordisco de la noche
+1283|Fuerza ágil
+1284|Sin piedad
+1285|Magnitud de estados no dañinos
+1286|Aliado nutritivo
+1287|De vez en cuando
+1288|Guardián protector
+1289|Naturaleza nutricia
+1290|Oasis
+1291|Rituales obsesivos
+1292|Réplica desequilibrante
+1293|Área de ofrenda
+1294|Duración de ofrenda
+1295|Efecto de ofrenda
+1296|Vida de ofrenda
+1297|Uno para todos
+1298|Precisión a una mano
+1299|Estados a una mano
+1300|Velocidad de ataque a una mano
+1301|Crítico a una mano
+1302|Daño a una mano
+1303|Uno con la llama
+1304|Uno con el río
+1305|Uno con la tormenta
+1306|Mente abierta
+1307|Oráculo
+1308|Sobreexposición
+1309|Poder desbordante
+1310|Golpe recalentado
+1311|Sobrecarga
+1312|Abrumar
+1313|Golpe abrumador
+1314|Toxicidad abrumadora
+1315|Exceso de celo
+1316|Ánimo de la manada
+1317|Sintonía con el dolor
+1318|Dechado
+1319|Paranoia
+1320|Magnitud del perjuicio de parada
+1321|Magnitud y duración de parada
+1322|Duración de parada
+1323|Área de parada
+1324|Área y magnitud de parada
+1325|Daño de parada
+1326|Perjuicio de parada
+1327|Aturdimiento al parar
+1328|Punto pasivo
+1329|Puntos pasivos
+1330|Proyectiles atravesadores
+1331|Buscador de caminos
+1332|Senda del renegado
+1333|Senda de la Hechicera
+1334|Senda del Guerrero
+1335|Explorador de sendas
+1336|Barrera paciente
+1337|Penetrar
+1338|Oportunidad perfecta
+1339|Cuchillo bien puesto
+1340|Perforación
+1341|Congelación perpetua
+1342|Toque personal
+1343|Forma desfasada
+1344|Físico
+1345|Daño físico de ataque
+1346|Daño físico
+1347|Daño físico y estados
+1348|Daño físico y crítico
+1349|Daño físico y duración
+1350|Daño físico y reembolso de vida

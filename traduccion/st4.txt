@@ -1,0 +1,383 @@
+1201|{0}% de aumento de ritmo de recuperación de maná durante un frasco de maná
+1202|{0}% de aumento de maná recuperado de frascos
+1203|{0}% de aumento de ritmo de recuperación de maná
+1204|{0}% de aumento de regeneración de maná
+1205|{0}% de aumento de regeneración de maná si has electrocutado a un enemigo recientemente
+1206|{0}% de aumento de regeneración de maná mientras estás transformado
+1207|{0}% de aumento de regeneración de maná mientras estás electrocutado
+1208|{0}% de aumento de regeneración de maná en movimiento
+1209|{0}% de aumento de regeneración de maná si no tienes poco maná
+1210|{0}% de aumento de regeneración de maná con la vida al máximo
+1211|{0}% de aumento de regeneración de maná mientras estás quieto
+1212|{0}% de aumento de vida máxima si tienes al menos {1} apoyos rojos engarzados
+1213|{0}% de aumento de maná máximo si tienes al menos {1} apoyos azules engarzados
+1214|{0}% de aumento de velocidad de ataque cuerpo a cuerpo
+1215|{0}% de aumento de probabilidad de crítico cuerpo a cuerpo
+1216|{0}% de aumento de daño cuerpo a cuerpo
+1217|{0}% de aumento de daño c. a c. contra enemigos muy aturdidos
+1218|{0}% de aumento de daño c. a c. contra enemigos inmovilizados
+1219|{0}% de aumento de daño c. a c. si has golpeado con proyectil en los últimos ocho segundos
+1220|{0}% de aumento de daño c. a c. con la vida al máximo
+1221|{0}% de aumento de daño de golpes c. a c. a corta distancia
+1222|{0}% de aumento de daño c. a c. con lanzas mientras estás rodeado
+1223|{0}% de aumento de daño de esbirros con al menos dos ofrendas distintas activas
+1224|{0}% de aumento de duración de esbirros
+1225|{0}% de aumento de velocidad de movimiento
+1226|{0}% de aumento de velocidad de movimiento por cada bloqueo en los últimos {1} segundos
+1227|{0}% de aumento de velocidad de movimiento si tienes al menos {1} apoyos verdes engarzados
+1228|{0}% de aumento de velocidad de movimiento si has matado recientemente
+1229|{0}% de aumento de velocidad de movimiento si has clavado a un enemigo recientemente
+1230|{0}% de aumento de velocidad de movimiento si has parado con éxito recientemente
+1231|{0}% de aumento de velocidad de movimiento si has usado una marca recientemente
+1232|{0}% de aumento de velocidad de movimiento con dos armas
+1233|{0}% de aumento de velocidad de movimiento mientras esprintas
+1234|{0}% de aumento de velocidad de movimiento mientras estás rodeado
+1235|{0}% de aumento de velocidad de movimiento con un enemigo con debilidad abierta en tu presencia
+1236|{0}% de aumento de velocidad de movimiento mientras tienes escudo de energía
+1237|{0}% de aumento de velocidad de movimiento con un amuleto menor activo
+1238|{0}% de aumento de duración del perjuicio Parada
+1239|{0}% de aumento de magnitud del perjuicio Parada
+1240|{0}% de aumento de daño de parada
+1241|{0}% de aumento de área de golpe de parada
+1242|{0}% de aumento de alcance de parada
+1243|{0}% de aumento de daño físico
+1244|{0}% de aumento de daño físico mientras estás transformado
+1245|{0}% de aumento de daño físico con Heraldo de la sangre
+1246|{0}% de aumento de daño físico con arcos
+1247|{0}% de aumento de acumulación de clavado
+1248|{0}% de aumento de duración de clavado
+1249|{0}% de aumento de duración del veneno
+1250|{0}% de aumento de duración del veneno por cada veneno infligido recientemente, hasta {1}%
+1251|{0}% de aumento de duración de cargas de poder
+1252|{0}% de aumento de área de presencia
+1253|{0}% de aumento de daño de proyectiles
+1254|{0}% de aumento de daño de proyectiles si has golpeado c. a c. en los últimos ocho segundos
+1255|{0}% de aumento de daño de proyectiles con lanzas sin enemigos a menos de {1} m
+1256|{0}% de aumento de velocidad de proyectiles
+1257|{0}% de aumento de velocidad de proyectiles de hechizos
+1258|{0}% de aumento de acumulación de aturdimiento de proyectiles
+1259|{0}% de aumento de eficiencia de reserva de habilidades de compañero
+1260|{0}% de aumento de eficiencia de reserva de heraldos
+1261|{0}% de aumento de eficiencia de reserva de habilidades de esbirros
+1262|{0}% de aumento de eficiencia de reserva de habilidades por ídolo en tu equipo
+1263|{0}% de aumento de probabilidad de electrocución contra enemigos electrocutados
+1264|{0}% de aumento de duración de electrocución
+1265|{0}% de aumento de duración del efecto de habilidades
+1266|{0}% de aumento de duración del efecto por enemigo congelado en los últimos {1} segundos, hasta {2}%
+1267|{0}% de aumento de velocidad de habilidad
+1268|{0}% de aumento de velocidad de habilidad si has consumido una carga de frenesí recientemente
+1269|{0}% de aumento de velocidad de habilidad mientras estás transformado
+1270|{0}% de aumento de velocidad de habilidad con un enemigo con debilidad abierta en tu presencia
+1271|{0}% de aumento de velocidad de habilidades canalizadas
+1272|{0}% de aumento de daño de área de hechizos
+1273|{0}% de aumento de daño de hechizos
+1274|{0}% de aumento de daño de hechizos por cada ataque no instantáneo distinto usado en los últimos {1} segundos
+1275|{0}% de aumento de daño de hechizos si ha muerto un esbirro tuyo recientemente
+1276|{0}% de aumento de daño de hechizos si has vuelto a forma humana recientemente
+1277|{0}% de aumento de daño de hechizos si has consumido una infusión elemental recientemente
+1278|{0}% de aumento de daño de hechizos por cada {1} de fuerza
+1279|{0}% de aumento de daño de hechizos por cada {1} de maná máximo
+1280|{0}% de aumento de daño de hechizos con el escudo de energía al máximo
+1281|{0}% de aumento de daño de hechizos con un arma c. a c.
+1282|{0}% de aumento de daño de hechizos mientras tienes Oleada arcana
+1283|{0}% de aumento de daño de hechizos que cuestan vida
+1284|{0}% de aumento de espíritu
+1285|{0}% de aumento de eficiencia de reserva de espíritu
+1286|{0}% de aumento de fuerza
+1287|{0}% de aumento de acumulación de aturdimiento
+1288|{0}% de aumento de acumulación de aturdimiento contra enemigos con poca vida
+1289|{0}% de aumento de acumulación de aturdimiento contra enemigos a menos de {1} metros
+1290|{0}% de aumento de acumulación de aturdimiento con mazas
+1291|{0}% de aumento de acumulación de aturdimiento con daño c. a c.
+1292|{0}% de aumento de acumulación de aturdimiento con bastones de combate
+1293|{0}% de aumento de recuperación de aturdimiento
+1294|{0}% de aumento de umbral de aturdimiento
+1295|{0}% de aumento de umbral de aturdimiento durante ataques potenciados
+1296|{0}% de aumento de umbral de aturdimiento por cada golpe enemigo reciente, hasta {1}%
+1297|{0}% de aumento de umbral de aturdimiento por cada aturdimiento reciente
+1298|{0}% de aumento de umbral de aturdimiento si no te han aturdido recientemente
+1299|{0}% de aumento de umbral de aturdimiento mientras canalizas
+1300|{0}% de aumento de umbral de aturdimiento mientras paras
+1301|{0}% de aumento de umbral de aturdimiento mientras estás transformado
+1302|{0}% de aumento de umbral de aturdimiento con la vida al máximo
+1303|{0}% de aumento de acumulación de aturdimiento si te has transformado en animal recientemente
+1304|{0}% de aumento de acumulación de aturdimiento mientras estás transformado
+1305|{0}% de aumento del área para estar rodeado
+1306|{0}% de aumento de bonificación de daño crítico de espinas
+1307|{0}% de aumento de daño de espinas
+1308|{0}% de aumento de daño de espinas si has bloqueado recientemente
+1309|{0}% de aumento de daño de tótems
+1310|{0}% de aumento de duración de tótems
+1311|{0}% de aumento de vida de tótems
+1312|{0}% de aumento de alcance de colocación de tótems
+1313|{0}% de aumento de velocidad de colocación de tótems
+1314|{0}% de aumento de daño de trampas
+1315|{0}% de aumento de velocidad de lanzamiento de trampas
+1316|{0}% de aumento del retraso de explosión de volatilidad
+1317|{0}% de aumento de recuperación de enfriamiento de gritos de guerra
+1318|{0}% de aumento de velocidad de grito de guerra
+1319|{0}% de aumento de magnitud de marchitamiento
+1320|{0}% de aumento de vida absorbida
+1321|{0}% de aumento de vida absorbida mientras estás transformado
+1322|{0}% de aumento de maná absorbido
+1323|{0}% de aumento de bonificaciones del carcaj equipado
+1324|{0}% de aumento de bonificaciones de anillos y amuletos equipados
+1325|{0}% de aumento de probabilidad de electrocutar
+1326|{0}% de aumento de probabilidad de infligir estados
+1327|{0}% de aumento de probabilidad de infligir estados a enemigos con exposición
+1328|{0}% de aumento de probabilidad de infligir estados a enemigos raros o únicos
+1329|{0}% de aumento de probabilidad de infligir estados con proyectiles
+1330|{0}% de aumento de daño contra enemigos no muertos
+1331|{0}% de aumento de duración de estados en enemigos malditos
+1332|{0}% de aumento de efecto de Oleada arcana sobre ti
+1333|{0}% de aumento de efecto de beneficios de Arconte sobre ti
+1334|{0}% de aumento de efecto de la armadura totalmente rota
+1335|{0}% de aumento de efecto de incisión
+1336|{0}% de aumento de efecto de las pasivas pequeñas
+1337|{0}% de aumento de oscuridad máxima
+1338|{0}% de aumento de oscuridad máxima por cada {1}% de resistencia al caos
+1339|{0}% de aumento de escudo de energía máximo
+1340|{0}% de aumento de escudo de energía máximo si has consumido una carga de poder recientemente
+1341|{0}% de aumento de vida máxima
+1342|{0}% de aumento de vida, maná y escudo de energía máximos
+1343|{0}% de aumento de maná máximo
+1344|{0}% de aumento de penalización de precisión a distancia
+1345|{0}% de aumento de velocidad de efectos de reembolso
+1346|{0}% de aumento de poder total contado por gritos de guerra
+1347|menos {0} apoyos rojos, verdes y azules engarzados
+1348|{0}% menos de armadura e índice de evasión
+1349|{0}% menos de atributos
+1350|{0}% menos de bonificación de daño crítico con la vida al máximo
+1351|{0}% menos de daño recibido de cada tipo elemental por adaptación correspondiente
+1352|{0}% menos de daño elemental recibido
+1353|{0}% menos de índice de evasión
+1354|{0}% menos de retroceso por golpes bloqueados
+1355|{0}% menos de vida recuperada de frascos
+1356|{0}% menos de magnitud del enfriamiento que infliges
+1357|{0}% menos de magnitud de la electrocución que infliges
+1358|{0}% menos de ritmo de recuperación de maná
+1359|{0}% menos penalización de movimiento al usar habilidades en movimiento
+1360|{0}% menos de duración del veneno
+1361|{0}% menos de eficiencia de reserva de habilidades que no son de compañero
+1362|{0}% menos de espíritu
+1363|{0}% menos de vida máxima
+1364|{0}% menos de maná máximo
+1365|{0} de furia máxima si has usado una habilidad con gloria en los últimos {1} segundos
+1366|{0} acumulaciones máximas de Titiritero
+1367|{0} metros a la distancia de rodar mientras estás rodeado
+1368|{0} metros al alcance de golpe cuerpo a cuerpo
+1369|{0} metros al alcance c. a c. si has golpeado con proyectil en los últimos ocho segundos
+1370|{0}% más de armadura de la pechera equipada
+1371|{0}% más de velocidad de ataque por cada {1} de evasión de las piezas equipadas
+1372|{0}% más de cargas de amuleto menor ganadas
+1373|{0}% más de bonificación de daño crítico
+1374|{0}% más de bonificación de daño crítico con poca vida
+1375|{0}% más de daño contra enemigos afectados por Hervor de sangre
+1376|{0}% más de daño contra enemigos muy aturdidos
+1377|{0}% más de daño contra enemigos muy aturdidos con mazas
+1378|{0}% más de recarga de escudo de energía con poco escudo de energía
+1379|{0}% más de acumulación de inmovilización
+1380|{0}% más de magnitud del sangrado que infliges
+1381|{0}% más de coste de maná si no tienes escudo de energía
+1382|{0}% más de vida máxima
+1383|{0}% más de daño de rayo máximo
+1384|{0}% más de furia máxima
+1385|{0}% más de recuperación de frascos
+1386|{0}% más de eficiencia de reserva de habilidades de compañero
+1387|{0}% más de velocidad de habilidad con la mano secundaria vacía y
+1388|{0}% más de acumulación de aturdimiento con críticos
+1389|{0}% más de vida absorbida
+1390|{0}% más de daño contra enemigos con debilidad abierta
+1391|{0}% de la armadura se aplica también al daño de caos
+1392|{0}% de la armadura se aplica también al daño de frío
+1393|{0}% de la armadura se aplica también al daño elemental
+1394|{0}% de la armadura se aplica también al daño elemental mientras estás transformado
+1395|{0}% de la armadura se aplica también al daño de fuego
+1396|{0}% de la armadura se aplica también al daño de rayo
+1397|{0}% del daño de frío se recibe como daño de fuego
+1398|{0}% del daño se convierte en daño de fuego
+1399|{0}% del daño recibido se reembolsa como vida, maná y escudo de energía
+1400|{0}% del daño de golpes se resta de la vida de tu compañero antes que de la tuya
+1401|{0}% del daño de golpes se resta de la vida del tótem más cercano antes que de la tuya
+1402|{0}% del daño se resta del maná antes que de la vida
+1403|{0}% del daño recibido se reembolsa como vida
+1404|{0}% del daño recibido se reembolsa como vida mientras canalizas
+1405|{0}% del daño recibido se reembolsa como maná
+1406|{0}% del daño recibido ignora el escudo de energía
+1407|{0}% del daño de golpes desviados se reembolsa como vida
+1408|{0}% del daño elemental se resta del maná antes que de la vida
+1409|{0}% del daño elemental recibido se reembolsa como escudo de energía
+1410|{0}% del daño elemental recibido se reembolsa como vida
+1411|{0}% del índice de evasión otorga además reducción de daño elemental
+1412|Pierdes {0}% de llama infernal por segundo si no has ganado en los últimos {1} segundos
+1413|Se evita el {0}% de la vida perdida por golpes, que se pierde durante {1} segundos
+1414|{0}% del daño de rayo se recibe como daño de fuego
+1415|{0}% de la vida máxima se convierte en escudo de energía
+1416|{0}% del daño físico de golpes se recibe como daño de un elemento al azar
+1417|{0}% del daño físico evitado se reembolsa como escudo de energía por poder del enemigo
+1418|{0}% del daño físico evitado se reembolsa como vida
+1419|{0}% del daño físico recibido se reembolsa como vida
+1420|{0}% del daño físico se recibe como daño de caos
+1421|{0}% del daño físico se recibe como daño de frío
+1422|{0}% del daño físico se recibe como daño de fuego
+1423|{0}% del daño físico se recibe como daño de rayo
+1424|{0}% del coste de maná de habilidades se convierte en coste de vida
+1425|{0}% del coste de maná se convierte en coste de vida durante un frasco de vida
+1426|{0}% del daño de hechizos se absorbe como vida
+1427|{0}% del coste de maná de hechizos se convierte en coste de vida
+1428|{0}% del daño de espinas se absorbe como vida
+1429|de su vida máxima como daño físico
+1430|{0}% de tu escudo de energía actual se añade a tu armadura contra
+1431|{0}% de reducción de índice de precisión
+1432|{0}% de reducción de índice de precisión mientras estás rodeado
+1433|{0}% de reducción de índice de precisión en movimiento
+1434|{0}% de reducción de área de efecto
+1435|{0}% de reducción de armadura
+1436|{0}% de reducción de rotura de armadura recibida
+1437|{0}% de reducción de armadura, evasión y escudo de energía
+1438|{0}% de reducción de velocidad de ataque
+1439|{0}% de reducción de velocidad de ataque con ballestas
+1440|{0}% de reducción de velocidad de lanzamiento
+1441|{0}% de reducción de velocidad de lanzamiento con la vida al máximo
+1442|{0}% de reducción de cargas de amuleto menor usadas
+1443|{0}% de reducción de bonificación de daño crítico
+1444|{0}% de reducción de probabilidad de crítico
+1445|{0}% de reducción de duración de maldiciones
+1446|{0}% de reducción de daño
+1447|{0}% de reducción de duración de estados sobre ti
+1448|{0}% de reducción de duración del sangrado sobre ti
+1449|{0}% de reducción de efecto del enfriamiento sobre ti
+1450|{0}% de reducción de efecto de estados no dañinos sobre ti
+1451|{0}% de reducción de ritmo de recarga del escudo de energía
+1452|{0}% de reducción de índice de evasión si te han golpeado recientemente
+1453|{0}% de reducción de índice de evasión si no te han golpeado recientemente
+1454|{0}% de reducción de cargas de frasco usadas
+1455|{0}% de reducción de cargas usadas de frascos de maná
+1456|{0}% de reducción de duración de congelación en enemigos
+1457|{0}% de reducción de duración de congelación sobre ti
+1458|{0}% de reducción de daño de granadas
+1459|{0}% de reducción de tiempo de detonación de granadas
+1460|{0}% de reducción de daño de peligros
+1461|{0}% de reducción de vida de cristales de hielo
+1462|{0}% de reducción de duración de ignición sobre ti
+1463|{0}% de reducción de regeneración de vida
+1464|{0}% de reducción de radio de luz
+1465|{0}% de reducción de magnitud del sangrado sobre ti
+1466|{0}% de reducción de magnitud de la ignición sobre ti
+1467|{0}% de reducción de magnitud del veneno que infliges
+1468|{0}% de reducción de regeneración de maná mientras estás quieto
+1469|{0}% menos penalización de movimiento al usar habilidades de frío en movimiento
+1470|{0}% menos penalización de movimiento al usar habilidades de fuego en movimiento
+1471|{0}% menos penalización de movimiento al usar habilidades en movimiento
+1472|{0}% menos penalización de movimiento mientras bloqueas activamente
+1473|{0}% de reducción de duración del veneno
+1474|{0}% de reducción de duración del veneno sobre ti
+1475|{0}% de reducción de área de presencia
+1476|{0}% de reducción de velocidad de proyectiles
+1477|{0}% de reducción de velocidad de proyectiles de hechizos
+1478|{0}% de reducción de eficiencia de reserva de habilidades de esbirros
+1479|{0}% de reducción de duración de electrocución sobre ti
+1480|{0}% de reducción de duración del efecto de habilidades
+1481|{0}% de reducción de velocidad de habilidad
+1482|{0}% de reducción de potencia de ralentización de perjuicios sobre ti
+1483|{0}% de reducción de daño de área de hechizos
+1484|{0}% de reducción de daño de hechizos
+1485|{0}% de reducción de espíritu
+1486|{0}% de reducción del retraso de explosión de volatilidad
+1487|{0}% de reducción de bonificaciones del foco equipado
+1488|{0}% de reducción de efecto de beneficios de Arconte sobre ti
+1489|{0}% de reducción de efecto de maldiciones sobre ti
+1490|{0}% de reducción de efecto de la electrocución sobre ti
+1491|{0}% de reducción de efecto del marchitamiento sobre ti
+1492|{0}% de reducción de escudo de energía máximo
+1493|{0}% de reducción de vida máxima
+1494|{0}% de reducción de maná máximo
+1495|{0}% de reducción de penalización de precisión a distancia
+1496|{0} segundo al retraso base de recarga del escudo de energía
+1497|{0} segundos después de recibir un golpe enemigo, sufres daño igual al {1}% del daño del golpe
+1498|{0} segundos al retraso actual de recarga del escudo por combo gastado al usar habilidades
+1499|La recarga de escudo de energía empieza {0}% más tarde
+1500|un décimo de su vida máxima como daño de fuego
+1501|sus modificadores explícitos se transforman en modificadores afines más potentes
+1502|{0} al índice de precisión
+1503|{0} a la precisión contra enemigos sangrando
+1504|{0} al umbral de estados por destreza
+1505|{0} a la armadura
+1506|{0} a la armadura por cada pasiva notable conectada asignada
+1507|{0} a la armadura por cada {1} de escudo de energía de las botas equipadas
+1508|{0} a la armadura mientras estás congelado
+1509|{0}% a la resistencia al caos
+1510|{0}% a la resistencia al frío
+1511|{0}% a la bonificación de daño crítico contra enemigos aturdidos
+1512|{0}% a la probabilidad de crítico de heraldos
+1513|{0}% a la probabilidad de crítico por cada {1} de escudo de energía de las piezas equipadas
+1514|{0} a la destreza
+1515|{0} a la destreza e inteligencia
+1516|{0} al índice de evasión
+1517|{0} al índice de evasión por cada {1} de armadura de los guantes equipados
+1518|{0} al índice de evasión por cada {1} de escudo de energía del casco equipado
+1519|{0}% a la resistencia al fuego
+1520|{0} a la inteligencia
+1521|{0} al nivel de todas las habilidades de caos
+1522|{0} al nivel de todas las habilidades de frío
+1523|{0} al nivel de todas las habilidades con requisito de destreza
+1524|{0} al nivel de todas las habilidades con requisito de fuerza
+1525|{0} al nivel de todas las habilidades con requisito de inteligencia
+1526|{0}% a la resistencia al rayo
+1527|{0} al límite de habilidades elementales
+1528|{0}% a la resistencia máxima al caos
+1529|{0}% a la resistencia máxima al frío
+1530|{0}% a la resistencia máxima al frío si tienes al menos {1} apoyos azules engarzados
+1531|{0}% a la resistencia máxima al frío por cada {1} apoyos azules engarzados
+1532|{0}% a la resistencia máxima al frío mientras estás transformado
+1533|{0} a la oscuridad máxima por nivel
+1534|{0} al máximo de cargas de aguante
+1535|{0} al escudo de energía máximo por cada {1} de armadura del casco equipado
+1536|{0} al escudo de energía máximo por cada {1} de evasión de la pechera equipada
+1537|{0} al escudo de energía máximo por cada {1} de vida máxima
+1538|{0}% a la resistencia máxima al fuego si tienes al menos {1} apoyos rojos engarzados
+1539|{0}% a la resistencia máxima al fuego por cada {1} apoyos rojos engarzados
+1540|{0}% a la resistencia máxima al fuego mientras ardes
+1541|{0}% a la resistencia máxima al fuego mientras estás transformado
+1542|{0} al máximo de cargas de frenesí
+1543|{0}% a la resistencia máxima al rayo
+1544|{0}% a la resistencia máxima al rayo si tienes al menos {1} apoyos verdes engarzados
+1545|{0}% a la resistencia máxima al rayo por cada {1} apoyos verdes engarzados
+1546|{0}% a la resistencia máxima al rayo mientras estás transformado
+1547|{0} al maná máximo por cada {1} de vida máxima
+1548|{0} al máximo de cargas de poder
+1549|{0} a la furia máxima
+1550|{0} a la furia máxima mientras empuñas un hacha
+1551|{0}% a las resistencias máximas de cada tipo elemental con el que te hayan golpeado recientemente
+1552|{0} al espíritu máximo por cada {1} de vida máxima
+1553|{0}% a la calidad de todas las habilidades
+1554|{0} al espíritu
+1555|{0} al espíritu por cada ranura de amuleto menor vacía
+1556|{0} al espíritu por cada {1} de índice de evasión de la pechera equipada
+1557|{0} al espíritu por cada {1} de escudo de energía de la pechera equipada
+1558|{0} a la fuerza
+1559|{0} a la fuerza y destreza
+1560|{0} a la fuerza e inteligencia
+1561|{0} al umbral de aturdimiento por destreza
+1562|{0} al umbral de aturdimiento por fuerza
+1563|{0}% a la probabilidad de crítico de espinas
+1564|{0} a todos los atributos
+1565|{0}% a todas las resistencias elementales
+1566|{0}% a todas las resistencias elementales por aumento que no sea ídolo en tu equipo
+1567|{0}% a todas las resistencias elementales máximas si tienes al
+1568|{0}% al daño evitado por desvío
+1569|{0} a un atributo cualquiera
+1570|{0}% a la probabilidad máxima de bloqueo
+1571|{0} al máximo de infusiones de frío
+1572|{0} al escudo de energía máximo
+1573|{0} al máximo de infusiones de fuego
+1574|{0} a la vida máxima
+1575|{0} al máximo de infusiones de rayo
+1576|{0} al maná máximo
+1577|{0} a la furia máxima mientras estás transformado
+1578|{0} al número máximo de infusiones elementales
+1579|{0} al número máximo de tótems invocados
+1580|{0} al número máximo de estandartes colocados
+1581|al {0}% del índice de precisión del arma
+1582|al {0}% del daño del arma de tu mano principal
+1583|tu número máximo de cargas de poder
